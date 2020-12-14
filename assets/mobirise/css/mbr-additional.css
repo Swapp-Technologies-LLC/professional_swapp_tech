@@ -317,8 +317,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -954,7 +954,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -967,11 +967,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  /*
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */
-  */ 
-}
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -3689,8 +3686,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -4326,7 +4323,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -4339,8 +4336,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -5844,8 +5841,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -6481,7 +6478,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -6494,8 +6491,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -8299,8 +8296,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -8936,7 +8933,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -8949,8 +8946,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -10649,8 +10646,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -11286,7 +11283,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -11299,8 +11296,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -13316,8 +13313,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -13953,7 +13950,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -13966,8 +13963,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -15774,8 +15771,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -16411,7 +16408,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -16424,8 +16421,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -18351,8 +18348,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -18988,7 +18985,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -19001,11 +18998,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  /*
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ 
-  */
-}
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -20705,8 +20699,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -21342,7 +21336,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -21355,8 +21349,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -22690,8 +22684,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -23327,7 +23321,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -23340,8 +23334,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -25146,8 +25140,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -25783,7 +25777,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -25796,8 +25790,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -27599,8 +27593,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -28236,7 +28230,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -28249,8 +28243,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -30177,8 +30171,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -30814,7 +30808,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -30827,8 +30821,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -32855,8 +32849,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -33492,7 +33486,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -33505,8 +33499,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -35533,8 +35527,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -36170,7 +36164,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -36183,8 +36177,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -37958,8 +37952,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -38595,7 +38589,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -38608,8 +38602,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -40053,8 +40047,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -40690,7 +40684,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -40703,8 +40697,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -42508,8 +42502,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -43145,7 +43139,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -43158,8 +43152,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -44929,8 +44923,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -45566,7 +45560,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -45579,8 +45573,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -47634,8 +47628,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -48271,7 +48265,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -48284,8 +48278,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -49420,8 +49414,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -50057,7 +50051,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -50070,8 +50064,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -52010,8 +52004,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -52647,7 +52641,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -52660,8 +52654,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -54157,8 +54151,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -54794,7 +54788,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -54807,8 +54801,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -56124,8 +56118,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -56761,7 +56755,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -56774,8 +56768,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -58420,8 +58414,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -59057,7 +59051,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -59070,8 +59064,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -59169,31 +59163,31 @@ pre {
   z-index: 1000 !important; }
 
 /*# sourceMappingURL=style.css.map */
-.cid-sj7Sh1sMd1 {
-  background-image: url("../../../assets/images/carrepair-2000x3000.jpg");
+.cid-sj8cst0bBx {
+  background-color: #efeeee;
 }
-.cid-sj7Sh1sMd1 h1 {
+.cid-sj8cst0bBx h1 {
   color: #616161;
 }
-.cid-sj7Sh1sMd1 h2,
-.cid-sj7Sh1sMd1 h3,
-.cid-sj7Sh1sMd1 p {
+.cid-sj8cst0bBx h2,
+.cid-sj8cst0bBx h3,
+.cid-sj8cst0bBx p {
   color: #767676;
 }
-.cid-sj7Sh1sMd1 .mbr-section-subtitle {
-  font-style: italic;
+.cid-sj8cst0bBx .mbr-section-title {
+  text-shadow: -0.5px -0.5px 0 #149dcc, 0.5px -0.5px 0 #149dcc, -0.5px 0.5px 0 #149dcc, 0.5px 0.5px 0 #149dcc;
 }
-.cid-sj7Sh1sMd1 .mbr-section-title {
-  text-shadow: -0.5px -0.5px 0 #ffffff, 0.5px -0.5px 0 #ffffff, -0.5px 0.5px 0 #ffffff, 0.5px 0.5px 0 #ffffff;
+.cid-sj8cst0bBx H1 {
+  color: #767676;
 }
-.cid-sj7Sh1sMd1 H1 {
-  color: #0a67a3;
+.cid-sj8cst0bBx P {
+  color: #282124;
 }
-.cid-sj7Sh1sMd1 P {
-  color: #ffffff;
+.cid-sj8cst0bBx H3 {
+  color: #55b4d4;
 }
-.cid-sj7Sh1sMd1 H3 {
-  color: #fa9231;
+.cid-sj8cst0bBx ol {
+  color: #282124;
 }
 .cid-sj7RXSdgUS {
   padding-top: 90px;
@@ -60326,8 +60320,8 @@ nav .mbr-section-btn {
   z-index: 5000;
   color: #ffffff;
   font-size: 32px;
- /* transform: rotate(180deg);
-  -webkit-transform: rotate(180deg); */ 
+  /*transform: rotate(180deg);
+  -webkit-transform: rotate(180deg);*/
 }
 
 .mbr-arrow-up a {
@@ -60963,7 +60957,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-   background: #fff;
+  //background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -60976,8 +60970,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
- /* transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); */ }
+  transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -61076,7 +61070,7 @@ pre {
 
 /*# sourceMappingURL=style.css.map */
 .cid-sj7SiDFNgS {
-  background-image: url("../../../assets/images/carrepair-2000x3000.jpg");
+  background-color: #efeeee;
 }
 .cid-sj7SiDFNgS h1 {
   color: #616161;
@@ -61090,16 +61084,19 @@ pre {
   font-style: italic;
 }
 .cid-sj7SiDFNgS .mbr-section-title {
-  text-shadow: -0.5px -0.5px 0 #ffffff, 0.5px -0.5px 0 #ffffff, -0.5px 0.5px 0 #ffffff, 0.5px 0.5px 0 #ffffff;
+  text-shadow: -0.5px -0.5px 0 #149dcc, 0.5px -0.5px 0 #149dcc, -0.5px 0.5px 0 #149dcc, 0.5px 0.5px 0 #149dcc;
 }
 .cid-sj7SiDFNgS H1 {
-  color: #0a67a3;
+  color: #767676;
 }
 .cid-sj7SiDFNgS P {
-  color: #ffffff;
+  color: #282124;
 }
 .cid-sj7SiDFNgS H3 {
-  color: #fa9231;
+  color: #55b4d4;
+}
+.cid-sj7SiDFNgS ol {
+  color: #282124;
 }
 .cid-sj7SiEavcU {
   padding-top: 90px;
