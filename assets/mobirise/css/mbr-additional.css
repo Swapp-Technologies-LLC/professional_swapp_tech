@@ -967,8 +967,11 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
+  /*
   transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+  -webkit-transform: rotate(135deg);
+  */ 
+}
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -18998,8 +19001,11 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
+  /*
   transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+  -webkit-transform: rotate(135deg); 
+  */
+}
 
 /* Others*/
 .note-check a[data-value=Rubik] {
