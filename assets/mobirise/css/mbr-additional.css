@@ -954,7 +954,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -968,8 +968,8 @@ form .btn .mbr-iconfont {
   left: 30%;
   bottom: 30%;
   /*
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg);
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */
   */ 
 }
 
@@ -4326,7 +4326,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -4339,8 +4339,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -6481,7 +6481,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -6494,8 +6494,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -8936,7 +8936,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -8949,8 +8949,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -11286,7 +11286,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -11299,8 +11299,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -13953,7 +13953,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -13966,8 +13966,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -16411,7 +16411,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -16424,8 +16424,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+  /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -18988,7 +18988,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -19002,8 +19002,8 @@ form .btn .mbr-iconfont {
   left: 30%;
   bottom: 30%;
   /*
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); 
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ 
   */
 }
 
@@ -21342,7 +21342,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -21355,8 +21355,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -23327,7 +23327,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -23340,8 +23340,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -25783,7 +25783,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -25796,8 +25796,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -28236,7 +28236,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -28249,8 +28249,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -30814,7 +30814,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -30827,8 +30827,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -33492,7 +33492,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+  background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -33505,8 +33505,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -36170,7 +36170,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -36183,8 +36183,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -38595,7 +38595,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -38608,8 +38608,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -40690,7 +40690,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -40703,8 +40703,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -43145,7 +43145,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -43158,8 +43158,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -45566,7 +45566,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -45579,8 +45579,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -48271,7 +48271,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -48284,8 +48284,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -50057,7 +50057,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+  background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -50070,8 +50070,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -52647,7 +52647,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+  background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -52660,8 +52660,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -54794,7 +54794,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+  background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -54807,8 +54807,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -56761,7 +56761,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+  background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -56774,8 +56774,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -59057,7 +59057,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -59070,8 +59070,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
@@ -60963,7 +60963,7 @@ form .btn .mbr-iconfont {
   position: absolute;
   height: 40%;
   top: 25%;
-  //background: #fff;
+   background: #fff;
   width: 2px;
   left: calc(50% - 1px); }
 #scrollToTop a i:after {
@@ -60976,8 +60976,8 @@ form .btn .mbr-iconfont {
   height: 40%;
   left: 30%;
   bottom: 30%;
-  transform: rotate(135deg);
-  -webkit-transform: rotate(135deg); }
+ /* transform: rotate(135deg);
+  -webkit-transform: rotate(135deg); */ }
 
 /* Others*/
 .note-check a[data-value=Rubik] {
