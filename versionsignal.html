@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>VersionSignal case study | Swapp Technologies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Swapp Technologies is building VersionSignal, a self-hosted app that watches GitHub, GitLab and vendor download pages for new versions.">
+  <link rel="canonical" href="https://www.swapp.solutions/versionsignal.html">
+  <meta property="og:title" content="VersionSignal case study | Swapp Technologies">
+  <meta property="og:description" content="How Swapp Technologies is building VersionSignal, a self-hosted app that watches GitHub, GitLab and vendor download pages for new versions.">
+  <meta property="og:url" content="https://www.swapp.solutions/versionsignal.html">
+  <meta property="og:image" content="https://www.swapp.solutions/images/site/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#4abbe0">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/1-looks.css"> <!-- colors and fonts -->
+  <link rel="stylesheet" href="css/2-blocks.css"> <!-- menu, contact and footer -->
+  <link rel="stylesheet" href="css/3-pages.css"> <!-- what all case studies share -->
+  <link rel="stylesheet" href="css/versionsignal.css"> <!-- VersionSignal’s own look, used only on this page -->
+  <script defer src="js/menu.js"></script> <!-- closes the phone menu after a tap on a link -->
+</head>
+<body>
+<!-- ========== MENU ========== -->
+<header class="menu">
+  <a class="logo" href="index.html" aria-label="Swapp Technologies, home"><svg class="swapp-logo" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 123.47 37.08"><g><g><path d="M10.23,28.67v.49a3.27,3.27,0,0,0,1.85,2.41L39.18,47.15l.1,0a5,5,0,0,0,1.39.21,3.27,3.27,0,0,0,1.85-.54,4.4,4.4,0,0,0,1.7-2.94V13.79a4.4,4.4,0,0,0-1.7-2.94,3.74,3.74,0,0,0-3.24-.32l-.1,0-.09,0-27,15.52a3.27,3.27,0,0,0-1.85,2.41Zm1.76.08a1.56,1.56,0,0,1,.84-1l.09-.05L39.87,12.19a2,2,0,0,1,1.67.12A2.61,2.61,0,0,1,42.46,14v14.2H35.91a2.24,2.24,0,1,0,0,1.41h6.55V43.75a2.59,2.59,0,0,1-.92,1.64,2,2,0,0,1-1.67.12L12.88,30l-.05,0A1.53,1.53,0,0,1,12,29ZM33.78,30a1.19,1.19,0,0,1,0-2.38,1.19,1.19,0,0,1,0,2.38Z" transform="translate(-10.23 -10.31)"/><path d="M16,28.85a1.88,1.88,0,0,0,1,1.65L38.3,42.79a1.88,1.88,0,0,0,1.91,0,1.9,1.9,0,0,0,.95-1.65V32.08H37.68l-2.14,2.14H30.61a1.42,1.42,0,1,0,0,.7h5.23L38,32.78h2.48v8.36a1.2,1.2,0,0,1-1.8,1L17.28,29.89a1.18,1.18,0,0,1-.55-.69h9.41a2.07,2.07,0,1,0,0-.7H16.73a1.21,1.21,0,0,1,.55-.69L38.65,15.52a1.22,1.22,0,0,1,1.2,0,1.19,1.19,0,0,1,.6,1V25.3H38l-2.3-2.48h-5a1.4,1.4,0,0,0-1.37-1.09,1.42,1.42,0,1,0,0,2.83,1.41,1.41,0,0,0,1.36-1h4.74L37.64,26h3.52V16.56a1.91,1.91,0,0,0-2.86-1.65L16.93,27.2A1.88,1.88,0,0,0,16,28.85Zm14-5.7a.71.71,0,1,1-.71-.72A.71.71,0,0,1,30,23.15Zm-3.14,5.7a1.37,1.37,0,1,1,1.37,1.37A1.36,1.36,0,0,1,26.81,28.85ZM30,34.56a.71.71,0,1,1-.71-.72A.71.71,0,0,1,30,34.56Z" transform="translate(-10.23 -10.31)"/></g><g><g><path d="M52.43,30.21a11.82,11.82,0,0,0,6,1.5c2.11,0,3.47-.64,3.47-1.78,0-1.39-1.33-1.94-3.86-2.5-2.8-.72-6.46-2-6.46-6.05S55,16.25,58.4,16.25A13.54,13.54,0,0,1,65.45,18L64,21.19a10.45,10.45,0,0,0-5.61-1.47c-1.63,0-3.11.41-3.11,1.66,0,1.58,2.25,1.92,3.45,2.31,4.6,1.24,6.88,2.8,6.88,6.24,0,4.53-4.22,5.25-7.22,5.25A15.09,15.09,0,0,1,51,33.37Z" transform="translate(-10.23 -10.31)"/><path d="M73.17,30.07,76,20.85h3.75l2.8,9.22,2.8-9.22h3.75L84.42,34.73H80.64l-2.8-8.3-2.78,8.3H71.29L66.62,20.85h3.75Z" transform="translate(-10.23 -10.31)"/><path d="M102.44,33.9a14.12,14.12,0,0,1-6.25,1.28c-3,0-6.11-1.56-6.11-4.94v-.17c0-2.72,2.45-4.25,6.75-4.36l2-.05v-.53c0-1-1.11-1.31-2.83-1.31a10.64,10.64,0,0,0-4.2.87L90.61,21.8a11.38,11.38,0,0,1,5.66-1.39c3.5,0,6.17,1.36,6.17,5.27Zm-3.61-5.44-2,0c-2,0-3.14.58-3.14,1.58v.17c0,1.08,1.17,1.52,2.58,1.52a9.14,9.14,0,0,0,2.56-.3Z" transform="translate(-10.23 -10.31)"/><path d="M105.94,21.69a12.39,12.39,0,0,1,5.63-1.28c4,0,6.75,2.44,6.75,7.22V28c0,4.94-2.89,7.22-6.75,7.22a5.54,5.54,0,0,1-2-.34v6.83h-3.61Zm8.74,5.94c0-3.11-1.19-3.81-3.25-3.81a4,4,0,0,0-1.88.37V31.4a3.47,3.47,0,0,0,1.74.36c2,0,3.39-.61,3.39-3.8Z" transform="translate(-10.23 -10.31)"/><path d="M121.32,21.69A12.39,12.39,0,0,1,127,20.41c4,0,6.75,2.44,6.75,7.22V28c0,4.94-2.89,7.22-6.75,7.22a5.54,5.54,0,0,1-2-.34v6.83h-3.61Zm8.74,5.94c0-3.11-1.19-3.81-3.25-3.81a4,4,0,0,0-1.88.37V31.4a3.49,3.49,0,0,0,1.75.36c2,0,3.38-.61,3.38-3.8Z" transform="translate(-10.23 -10.31)"/></g><g><path d="M51,38h3v.67H52.86v2.82h-.73V38.7H51Z" transform="translate(-10.23 -10.31)"/><path d="M57.33,40.43H55.65v0c0,.25.25.45.62.45a1.84,1.84,0,0,0,.86-.22l.21.61a2,2,0,0,1-1.07.27,1.2,1.2,0,0,1-1.33-1.36v-.07c0-1,.48-1.39,1.19-1.39s1.2.4,1.2,1.39Zm-1.68-.51h1v0a.45.45,0,0,0-.48-.48.45.45,0,0,0-.48.48Z" transform="translate(-10.23 -10.31)"/><path d="M58.42,40.14a1.21,1.21,0,0,1,1.31-1.39,1.84,1.84,0,0,1,1,.26l-.25.62a1.31,1.31,0,0,0-.72-.22c-.36,0-.61.17-.61.73v0c0,.55.25.73.61.73a1.39,1.39,0,0,0,.72-.22l.25.61a1.76,1.76,0,0,1-1,.27,1.21,1.21,0,0,1-1.31-1.39Z" transform="translate(-10.23 -10.31)"/><path d="M61.79,37.76h.7v1a4.07,4.07,0,0,1,.5,0c.68,0,1.19.44,1.19,1.39v1.38h-.69V40.09c0-.52-.22-.68-.56-.68a1.18,1.18,0,0,0-.44.06v2.05h-.7Z" transform="translate(-10.23 -10.31)"/><path d="M65.41,39a2.81,2.81,0,0,1,1.2-.24c.68,0,1.19.44,1.19,1.39v1.38h-.69V40.09c0-.52-.22-.68-.56-.68a1.18,1.18,0,0,0-.44.06v2.05h-.7Z" transform="translate(-10.23 -10.31)"/><path d="M68.94,40.14c0-1,.52-1.39,1.2-1.39s1.19.4,1.19,1.39v0c0,1-.52,1.39-1.19,1.39s-1.2-.41-1.2-1.39Zm1.69,0c0-.57-.18-.73-.49-.73s-.5.16-.5.73v0c0,.57.18.73.5.73s.49-.16.49-.73Z" transform="translate(-10.23 -10.31)"/><path d="M72.56,37.76h.7v2.79c0,.27.14.36.34.36A.66.66,0,0,0,74,40.8l.21.61a1.26,1.26,0,0,1-.67.16c-.53,0-.93-.27-.93-1Z" transform="translate(-10.23 -10.31)"/><path d="M75.05,40.14c0-1,.52-1.39,1.2-1.39s1.19.4,1.19,1.39v0c0,1-.52,1.39-1.19,1.39s-1.2-.41-1.2-1.39Zm1.69,0c0-.57-.18-.73-.49-.73s-.5.16-.5.73v0c0,.57.18.73.5.73s.49-.16.49-.73Z" transform="translate(-10.23 -10.31)"/><path d="M81,41.68a1.12,1.12,0,0,1-1.24,1.18,2.21,2.21,0,0,1-1.1-.26l.21-.61a1.83,1.83,0,0,0,.89.21.48.48,0,0,0,.54-.52v-.16a1,1,0,0,1-.44.08c-.72,0-1.25-.47-1.25-1.42v0a1.24,1.24,0,0,1,1.26-1.39A2.33,2.33,0,0,1,81,39Zm-1.69-1.5c0,.63.26.76.66.76a.57.57,0,0,0,.33-.08V39.48a.65.65,0,0,0-.33-.07c-.4,0-.66.13-.66.73Z" transform="translate(-10.23 -10.31)"/><path d="M82.66,37.71a.42.42,0,1,1-.41.42A.42.42,0,0,1,82.66,37.71Zm-.34,1.12H83v2.69h-.69Z" transform="translate(-10.23 -10.31)"/><path d="M86.65,40.43H85v0c0,.25.24.45.61.45a1.84,1.84,0,0,0,.86-.22l.21.61a2,2,0,0,1-1.07.27,1.2,1.2,0,0,1-1.33-1.36v-.07c0-1,.48-1.39,1.2-1.39s1.19.4,1.19,1.39ZM85,39.92h1v0a.48.48,0,1,0-1,0Z" transform="translate(-10.23 -10.31)"/><path d="M88,40.69a1.91,1.91,0,0,0,.89.22c.21,0,.49,0,.49-.18s-.25-.22-.5-.26c-.42-.07-1-.2-1-.86s.59-.86,1.15-.86A2.1,2.1,0,0,1,90,39l-.21.62a1.53,1.53,0,0,0-.83-.22c-.23,0-.44.05-.44.17s.28.17.43.2c.77.13,1.1.47,1.1,1,0,.71-.72.81-1.2.81a2.25,2.25,0,0,1-1.1-.27Z" transform="translate(-10.23 -10.31)"/><path d="M93.12,38h.72v2.82H95.4v.67H93.12Z" transform="translate(-10.23 -10.31)"/><path d="M96.44,38h.72v2.82h1.56v.67H96.44Z" transform="translate(-10.23 -10.31)"/><path d="M100.38,39.89c0,.77.36,1,.91,1a1.45,1.45,0,0,0,.88-.29l.27.62a2,2,0,0,1-1.15.34,1.5,1.5,0,0,1-1.63-1.71v-.23a1.5,1.5,0,0,1,1.63-1.72,2.06,2.06,0,0,1,1.15.34l-.27.62a1.74,1.74,0,0,0-.88-.29c-.55,0-.91.28-.91,1Z" transform="translate(-10.23 -10.31)"/></g></g></g></svg></a>
+  <nav aria-label="Main">
+    <button class="menu-button" type="button" popovertarget="menu-links" aria-controls="menu-links" aria-label="Menu"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="bars" d="M3 7H25M3 14H25M3 21H25"/><path class="cross" d="M5 5 23 23M23 5 5 23"/></svg></button> <!-- phones only -->
+    <ul id="menu-links" popover>
+      <li><a href="Case_Studies.html">Case Studies</a></li>
+      <li><a href="https://blog.swapp.solutions">News</a></li>
+      <li><a href="FAQs.html">FAQs</a></li>
+      <li><a href="index.html#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+  <a class="portal" href="https://swapptech-client-portal.hbportal.co/app/">Client Portal</a>
+</header>
+
+<main class="vsignal">
+
+<!-- ========== TITLE ==========
+     The big picture is VersionSignal's mark, a tap that drips a parcel, with its pipe run out to the edge of the page. -->
+<section class="vs-title">
+  <svg class="vs-tap" viewBox="0 0 100 100" aria-hidden="true">
+    <defs><clipPath id="below-spout"><path d="M60 60.5H100V100H60Z"/></clipPath></defs>
+    <path class="ink" d="M-3000 24H50V13H62V24H70A26 26 0 0 1 96 50V60H72V52A4 4 0 0 0 68 48H-3000ZM33 3H79V14.5H33Z"/>
+    <g clip-path="url(#below-spout)"><path class="parcel" d="M71 71H97V79H71ZM71 82H97V97H71Z"/></g>
+  </svg>
+  <div class="vs-words">
+    <p class="vs-name">VersionSignal</p>
+    <h1>Catch upstream releases, even when there’s no RSS feed</h1>
+    <p>VersionSignal watches GitHub, GitLab and vendors’ download pages for new versions, and is built to alert you when one lands. It runs in one container on your own machine.</p>
+    <p class="vs-status">Swapp is building it now. It hasn’t been released yet.</p>
+  </div>
+</section>
+
+<!-- ========== WHY ========== -->
+<section class="vs-why">
+  <h2>Nobody tells you about the thing you built yourself</h2>
+  <div class="vs-gap">
+    <p>Update bots read the package files in your code. Scanners look for known security problems. Both are good at it, and VersionSignal works alongside them. It covers what they weren’t made to watch.</p>
+    <ul>
+      <li>Software you compiled from source</li>
+      <li>A download from a vendor’s own page</li>
+      <li>A faster build with no security notice attached</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== THE APP ========== -->
+<section class="vs-app">
+  <div class="vs-text">
+    <h2>The first line is the answer</h2>
+    <p>The app opens with a sentence, not a wall of charts. Below it is a plain list: what you run, what’s out now, and when support ends.</p>
+    <p>Amber marks what has moved or is about to change. A bar shows how long each new version has been waiting for you.</p>
+  </div>
+  <picture><source media="(max-width: 640px)" srcset="images/versionsignal/packages-phone.webp" width="390" height="654"><img src="images/versionsignal/packages.webp" alt="The packages screen in VersionSignal. Its heading says one package has moved upstream. A table lists four sample packages with the version you run, the newest version, the last 12 weeks and the date support ends." width="1195" height="762"></picture>
+  <p class="vs-note">This is the real app with sample packages.</p>
+</section>
+
+<!-- ========== A CHECK ========== -->
+<section class="vs-check">
+  <ol aria-label="Three checks of one package, sample data">
+    <li><span>09:00</span><b>304</b> Not modified</li>
+    <li><span>10:00</span><b>304</b> Not modified</li>
+    <li class="moved"><span>11:00</span><b>200</b> 8.4.28 is now 8.4.29</li>
+  </ol>
+  <div class="vs-text">
+    <h2>Most checks find nothing, and stay quiet</h2>
+    <p>Each check asks the source whether anything has changed. If it hasn’t, the source can answer with a short “not modified” and the check ends there.</p>
+    <p>If a project ships several versions side by side, a pattern keeps you on yours. The first check of a new package is silent, so adding ten doesn’t send ten alerts.</p>
+  </div>
+</section>
+
+<!-- ========== THE LOGO ========== -->
+<section class="vs-logo">
+  <div class="vs-text">
+    <h2>A tap that drips releases</h2>
+    <p>The tap is the source. The parcel is a new version. One everyday object shows all three things the app has to say.</p>
+  </div>
+  <ul class="vs-states">
+    <li><img src="images/versionsignal/mark-light.svg" alt="The tap with a cyan parcel dropping from it" width="280" height="280"><b>A new release</b></li>
+    <li><img src="images/versionsignal/mark-critical-light.svg" alt="The tap with a red parcel dropping from it" width="280" height="280"><b>A critical release</b></li>
+    <li><img src="images/versionsignal/mark-up-to-date-light.svg" alt="The tap with only gray dust falling from it" width="280" height="280"><b>Up to date</b></li>
+  </ul>
+  <div class="vs-how">
+    <p>We followed the logo process that <a href="https://www.petersdesigncompany.com">Allan Peters</a> teaches: list real objects, join two ideas in one shape, draw 15 marks in black and white, then color only the best three. The tap came out of two rounds of 15. Peters wasn’t involved in this project.</p>
+    <p>The dust started as round dots, but those looked like water. Now it’s gray and jagged, and at small sizes it disappears.</p>
+  </div>
+</section>
+
+<!-- ========== THE ONES WE DIDN'T PICK ==========
+     Real drawings from the two rounds, in the black and white they were judged in. -->
+<section class="vs-unpicked">
+  <div class="vs-text">
+    <h2>Six that weren’t chosen</h2>
+    <p>These come from the same two rounds as the tap, in the black and white we judged them in. The tag was dropped because its waves looked like an RSS symbol. The pin reached the last three. The rest just weren’t picked.</p>
+  </div>
+  <ul>
+    <li><img src="images/versionsignal/unpicked-tag.svg" alt="A price tag with two curved signal waves" width="200" height="200" loading="lazy"><b>Tag and signal</b>A version tag that broadcasts.</li>
+    <li><img src="images/versionsignal/unpicked-pin.svg" alt="An open safety pin in the shape of a V" width="200" height="200" loading="lazy"><b>Safety pin</b>Open, it’s a V. Closed means fixed.</li>
+    <li><img src="images/versionsignal/unpicked-jar.svg" alt="A beetle inside a closed jar" width="200" height="200" loading="lazy"><b>Bug in a jar</b>A bug, caught.</li>
+    <li><img src="images/versionsignal/unpicked-lighthouse.svg" alt="A lighthouse shaped like the number 1" width="200" height="200" loading="lazy"><b>Lighthouse</b>It’s also the number 1.</li>
+    <li><img src="images/versionsignal/unpicked-needle.svg" alt="A needle with its thread curved into an S" width="200" height="200" loading="lazy"><b>Needle and thread</b>A patch in progress. The thread draws an S.</li>
+    <li><img src="images/versionsignal/unpicked-parcel.svg" alt="A square parcel with a bandage across it" width="200" height="200" loading="lazy"><b>Patched parcel</b>A package sealed with a bandage.</li>
+  </ul>
+</section>
+
+<!-- ========== WAITING ========== -->
+<section class="vs-waits">
+  <h2>Two kinds of waiting</h2>
+  <ul>
+    <li><img src="images/versionsignal/loader-version-dark.svg" alt="" width="112" height="112"><b>Comparing versions</b>A number tile flips.</li>
+    <li><img src="images/versionsignal/loader-long-dark.svg" alt="" width="112" height="112"><b>A first scan</b>A box opens.</li>
+  </ul>
+</section>
+
+<!-- ========== THE REPORT ========== -->
+<section class="vs-report">
+  <div class="vs-text">
+    <h2>You can read this report from its picture</h2>
+    <p>The report email opens with a mailbox. A parcel and a raised flag mean updates are waiting. When something is critical, the parcel is taped shut and the bugs are out.</p>
+    <p class="vs-note">This is a finished design. VersionSignal doesn’t send email yet.</p>
+  </div>
+  <div class="vs-mail">
+    <img src="images/versionsignal/mail-update.webp" alt="An open mailbox with a cyan parcel inside and its flag up" width="1244" height="840" loading="lazy">
+    <img src="images/versionsignal/mail-critical.webp" alt="The same mailbox marked critical, with a red flag, a taped parcel and red bugs crawling over it" width="1244" height="840" loading="lazy">
+  </div>
+</section>
+
+<!-- ========== THE WEBSITE ========== -->
+<section class="vs-site">
+  <div class="vs-text">
+    <h2>The website argues with real dates</h2>
+    <p>Near the top of VersionSignal’s site is a date you can drag. It shows what six well-known projects released after you last updated. Between October 28 and December 23, 2026, that was 12 releases.</p>
+    <p class="vs-note">The site is still a private draft.</p>
+  </div>
+  <picture><source media="(max-width: 640px)" srcset="images/versionsignal/site-timeline-phone.webp" width="390" height="1038"><img src="images/versionsignal/site-timeline.webp" alt="A timeline from October 28 to December 23. php is 2 releases behind, nginx 3, nodejs 3, redis 2, proxmox-ve 1 and postgresql 1. Support for postgresql 14 ended on November 12." width="1240" height="686" loading="lazy"></picture>
+</section>
+
+<!-- ========== OUR OWN USE ========== -->
+<section class="vs-own">
+  <p class="vs-sixty"><b>60</b> packages on our own watch list</p>
+  <div class="vs-text">
+    <h2>Swapp is its first user</h2>
+    <p>We’ve run VersionSignal on software Swapp depends on since November 2026. That’s how we found that some failed checks gave no reason. Now a failed check says what went wrong.</p>
+    <p>A list of what you run, and how far behind it is, deserves care. VersionSignal encrypts it on disk with a key you set, and won’t start without one.</p>
+  </div>
+</section>
+
+<!-- ========== WHERE IT STANDS ========== -->
+<section class="vs-state">
+  <div>
+    <h2>Working now</h2>
+    <ul>
+      <li>Watching GitHub, GitLab and vendors’ download pages</li>
+      <li>Support end dates, from endoflife.date</li>
+      <li>Test alerts to Discord. The first one arrived on December 23, 2026</li>
+      <li>Encrypted storage, with a daily encrypted backup you can turn on</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Still to come</h2>
+    <ul>
+      <li>The first alert from a real release</li>
+      <li>A first test message to Slack</li>
+      <li>Email, text and Microsoft Teams alerts</li>
+      <li>The license, the prices and the first public release</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== BUILT WITH ==========
+     One <li> per tool: a logo from images/tools, then the name.
+     Show a logo only where the company allows it, and write the other tools as text. -->
+<section class="built-with" id="built-with">
+  <h2>Built with</h2>
+  <ul>
+    <li><img src="images/tools/typescript.svg" alt="" width="64" height="64" loading="lazy">TypeScript</li>
+    <li><img src="images/tools/postcss.svg" alt="" width="64" height="64" loading="lazy">PostCSS</li>
+    <li><img src="images/tools/html5.svg" alt="" width="64" height="64">HTML5</li>
+    <li><img src="images/tools/css.svg" alt="" width="64" height="64">CSS</li>
+    <li><img src="images/tools/javascript.svg" alt="" width="64" height="64">JavaScript</li>
+  </ul>
+  <p>Also React, Node.js, Express, Vite, Tailwind CSS, Lucide icons, node-semver, node-rss and Docker. Support dates come from endoflife.date. The typefaces are IBM Plex Sans and IBM Plex Mono.</p>
+  <p class="credit">HTML5 Logo by W3C. TypeScript is a trademark of Microsoft. PostCSS logo by the PostCSS project, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. VersionSignal isn’t affiliated with or endorsed by the makers of these tools.</p>
+</section>
+
+<!-- ========== NEXT CASE STUDY ========== -->
+<nav class="next next-usher" aria-label="More case studies">
+  <a class="next-one" href="usherwick.html"><span>Next case study</span><b>UsherWick</b><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M1 1 19 12 1 23Z"/></svg></a>
+  <a class="next-all" href="Case_Studies.html">All case studies</a>
+</nav>
+
+</main>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+  <div>
+    <h2>Work on a solution with Swapp</h2>
+    <p class="ways"><a href="mailto:hello@swapp.solutions">hello@swapp.solutions</a><a href="tel:+14433129832">(443) 312-9832</a></p>
+  </div>
+  <div class="ola">
+    <img src="images/ola.png" alt="Illustration of Ola Bamisaiye" width="198" height="283">
+    <p><b>You’ll work with Ola Bamisaiye,</b> who founded Swapp Technologies and is an AACC Ratcliffe Entrepreneurship Scholar, programmer and problem-solver. <a href="https://www.linkedin.com/in/ola-bamisaiye/">Ola on LinkedIn</a></p>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <nav aria-label="Social and legal">
+    <a href="https://www.instagram.com/swapp_tech_llc/">Instagram</a>
+    <a href="https://www.linkedin.com/company/swapp-technologies-llc/">LinkedIn</a>
+    <a href="https://www.facebook.com/swappTech/">Facebook</a>
+    <a href="https://twitter.com/SwappTechLLC">X</a>
+    <a href="terms.html">Terms</a>
+    <a href="policy.html">Privacy</a>
+  </nav>
+  <p>© 2026 Swapp Technologies LLC. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

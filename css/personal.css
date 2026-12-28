@@ -1,0 +1,47 @@
+/* The personal site's own look. Only the ¡Hola, I'm Ola! case study uses this file.
+   The ribbon: rb-left comes down the left side and crosses to the right at the bottom,
+   rb-right does the opposite, and rb-end comes down the right side and finishes with a swallowtail.
+   Each section must start on the side where the one above it ended. */
+@font-face { font-family: "Space Mono"; src: url(../fonts/space-mono.woff2) format("woff2"); font-display: swap; }
+.personal { --ground: #faf7f2; --ink: #201c18; --deep: #f15a24; --deep-ink: #201c18; --head: Comfortaa, sans-serif; --weight: 600; --tight: -.03em; --body: Comfortaa, sans-serif; color: var(--ink); background: var(--ground); font-family: var(--body); font-size: 19px; font-weight: 500;
+  --w: clamp(26px, 4.4vw, 64px); --side: calc(max(10px, 2vw)); --room: calc(var(--side) + var(--w) + clamp(18px, 4vw, 64px)); }
+.personal h2 { font-size: clamp(34px, 4.8vw, 72px); }
+.personal .button { background: var(--deep); color: var(--ink); }
+.personal .button:hover { background: var(--ink); color: #fff; box-shadow: none; }
+
+.personal > section[class*="rb-"] { position: relative; padding: clamp(56px, 6vw, 96px) var(--gutter) calc(clamp(56px, 6vw, 96px) + var(--w)); }
+.personal > .rb-left { padding-left: var(--room) !important; }
+.personal > .rb-right, .personal > .rb-end { padding-right: var(--room) !important; }
+/* down the side */
+[class*="rb-"]::before { content: ""; position: absolute; top: 0; bottom: 0; width: var(--w); background: linear-gradient(#b84a22, #f4703f 90px, #f15a24 40%, #ffab87 58%, #f4703f 72%, #f15a24 calc(100% - 110px), #b84a22); }
+.rb-left::before { left: var(--side); clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - var(--w))); }
+.rb-right::before, .rb-end::before { right: var(--side); clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--w)), 0 100%); }
+/* across the bottom */
+.rb-left::after, .rb-right::after { content: ""; position: absolute; bottom: 0; left: var(--side); right: var(--side); height: var(--w); background: linear-gradient(90deg, #a8411c, #f15a24 120px, #f4703f 40%, #ffb597 52%, #f4703f 62%, #f15a24 calc(100% - 120px), #a8411c); }
+.rb-left::after { clip-path: polygon(0 0, calc(100% - var(--w)) 0, 100% 100%, var(--w) 100%); }
+.rb-right::after { clip-path: polygon(var(--w) 0, 100% 0, calc(100% - var(--w)) 100%, 0 100%); }
+.personal > .rb-end { padding-bottom: clamp(72px, 8vw, 128px); }
+/* the end: down the right side, one twist to the ribbon's darker back, then the swallowtail.
+   --at is how far down the twist starts, --twist is how long it is. */
+.rb-end { --at: 27%; --twist: calc(var(--w) * 4.4); }
+.rb-end::before { bottom: auto; height: calc(var(--at) + 1px); clip-path: none; background: linear-gradient(#b84a22, #f4703f 90px, #f15a24); }
+.twist { position: absolute; top: var(--at); right: var(--side); width: var(--w); height: var(--twist); }
+.rb-end::after { content: ""; position: absolute; top: calc(var(--at) + var(--twist) - 1px); bottom: clamp(24px, 3vw, 48px); right: var(--side); width: var(--w); background: linear-gradient(#c4633f, #d98a6b 45%, #c4633f 75%, #9c4527); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - var(--w) * .8), 0 100%); }
+
+.ob-title { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px clamp(24px, 4vw, 72px); align-items: center; }
+.ob-title img { order: 2; width: 100%; }
+.ob-title > div { display: grid; justify-items: start; gap: 26px; }
+.ob-title h1 { font-size: clamp(40px, 6.2vw, 100px); line-height: 1.02; }
+.ob-title p { max-width: 34em; font-size: 21px; }
+.ob-site p { max-width: 44em; margin: 22px 0 36px; }
+.ob-logo { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 32px clamp(24px, 4vw, 72px); align-items: center; }
+.ob-logo > div { display: grid; gap: 20px; }
+.ob-parts dl { margin-top: 36px; }
+.ob-parts dl > div { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 8px clamp(24px, 4vw, 72px); padding-block: 24px; border-top: 2px solid #d9cfc0; }
+.ob-parts dt { font-size: clamp(24px, 2.7vw, 40px); font-weight: 600; line-height: 1.12; letter-spacing: -.03em; }
+.ob-parts dd { font: 17px/1.6 "Space Mono", monospace; }
+
+@media (max-width: 1000px) {
+  .ob-title, .ob-logo, .ob-parts dl > div { grid-template-columns: minmax(0, 1fr); }
+  .ob-title img { order: 0; width: min(60%, 320px); }
+}

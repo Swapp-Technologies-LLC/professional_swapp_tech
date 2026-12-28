@@ -1,0 +1,156 @@
+/* Egalilo's own look. Only its case study uses this file.
+   Colors and type come from egalilo.com: a dark dashboard, one brass accent, and
+   paper wherever money is explained. */
+@font-face { font-family: "Instrument Sans"; src: url(../fonts/instrument-sans.woff2) format("woff2"); font-weight: 400 700; font-stretch: 75% 100%; font-display: swap; }
+@font-face { font-family: "Plex Mono"; src: url(../fonts/plex-mono-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Plex Mono"; src: url(../fonts/plex-mono-600.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+
+.egalilo {
+  --dash: #110c08; --plate: #1e1813; --line: #38312c; --light: #ebe7e2; --soft: #aaa69e; --brass: #e5ac4c;
+  --paper: #fdfaf4; --desk: #f0ece4; --dark: #241e1a; --faded: #5d5a54;
+  --gap: clamp(28px, 5vw, 88px);
+  --head: "Instrument Sans", Arial, sans-serif; --weight: 700; --wide: 88%; --tight: -.03em; --body: "Instrument Sans", Arial, sans-serif;
+  color: var(--light); background: var(--dash); font-family: var(--body); font-size: 21px;
+}
+.egalilo > section { padding-block: var(--band-space); }
+.egalilo h2 { font-size: clamp(38px, 5vw, 80px); line-height: 1; text-wrap: balance; }
+.egalilo .button { background: var(--brass); color: var(--dash); }
+.egalilo .button:hover { background: var(--light); color: var(--dash); }
+.egalilo .button.outline { background: transparent; border-color: var(--light); color: var(--light); }
+.egalilo .button.outline:hover { background: var(--light); color: var(--dash); }
+.eg-text { display: grid; gap: 20px; align-content: center; }
+.eg-text p { max-width: 33em; }
+.egalilo figcaption { margin-top: 14px; font-size: 18px; color: var(--soft); max-width: 40em; }
+.egalilo picture { display: block; }
+.egalilo figure img { width: 100%; }
+/* Words for screen readers only */
+.said, .egalilo legend { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- Title ---------- */
+.eg-title { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px var(--gap); align-items: center; }
+.egalilo > .eg-title { padding-block: clamp(32px, 4vw, 64px); }
+.eg-words { display: grid; gap: 22px; justify-items: start; }
+.eg-title h1 { font-size: clamp(54px, 6.5vw, 124px); line-height: .92; }
+.eg-words p { max-width: 24em; font-size: 23px; line-height: 1.4; }
+.eg-words .eg-status { font-size: 20px; font-weight: 600; color: var(--brass); }
+
+/* The paper statement, torn along the bottom */
+.eg-demo { position: relative; }
+.eg-paper { position: relative; padding: clamp(18px, 2vw, 30px) clamp(16px, 2.2vw, 34px) 12px; background: var(--paper); color: var(--dark); }
+.eg-paper::after { content: ""; position: absolute; inset: calc(100% - 1px) 0 auto; height: 10px; background: conic-gradient(from -45deg at 50% 100%, var(--paper) 90deg, #0000 0) 0 0 / 20px 10px; }
+.eg-paper-head { display: grid; gap: 6px; padding-bottom: 14px; border-bottom: 2px solid; }
+.egalilo .eg-paper h2 { font-size: 30px; }
+.eg-paper-head p { font-size: 18px; line-height: 1.35; color: var(--faded); }
+.eg-paper fieldset { display: grid; grid-template-columns: 3.6em minmax(0, 1fr) auto 3.4em; gap: 4px 16px; align-items: center; margin: 0; padding: 9px 0; border: 0; border-bottom: 1px dashed #b9b3a8; font-size: 18px; line-height: 1.25; }
+.eg-paper fieldset:last-child { border-bottom: 0; }
+.eg-paper .day { font: 400 15px/1.2 "Plex Mono", monospace; }
+.eg-paper .place { font-weight: 600; }
+.eg-paper small { display: block; font-size: 15px; font-weight: 400; color: var(--faded); }
+.eg-paper .price { grid-column: 4; grid-row: 1; justify-self: end; font: 600 17px/1.2 "Plex Mono", monospace; }
+.eg-paper .who { grid-column: 3; grid-row: 1; display: flex; }
+.eg-paper label { position: relative; display: grid; place-items: center; min-height: 44px; padding-inline: 11px; border: 1px solid #b9b3a8; margin-left: -1px; font-size: 16px; cursor: pointer; }
+.eg-paper input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.eg-paper label:hover { background: #efe8da; }
+.eg-paper label:has(:checked) { background: var(--dark); border-color: var(--dark); color: var(--paper); }
+.eg-paper label:has(:focus-visible) { z-index: 1; outline: 3px solid #603800; outline-offset: 2px; }
+.eg-paper .changed small { font-weight: 600; color: #603800; }
+.eg-paper .unmatched small { font-weight: 600; color: #991b1b; }
+
+/* The shares, on odometer drums. Each drum only ever rolls forward. */
+.eg-shares { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; padding: 34px 2px 0; }
+.eg-shares dt { margin-bottom: 8px; font-size: 18px; font-weight: 600; }
+.eg-shares dd { margin: 0; }
+.drums { display: flex; align-items: center; font: 600 clamp(20px, 1.9vw, 30px)/1.6 "Plex Mono", monospace; }
+.drums i { position: relative; display: block; width: 1.02em; height: 1.6em; margin-left: 2px; overflow: hidden; background: #0b0705; box-shadow: 0 0 0 1px var(--line); font-style: normal; text-align: center; }
+.drums i.c { background: #991b1b; color: #fff; }
+.drums i::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 .32em .28em -.12em #000, inset 0 -.32em .28em -.12em #000; }
+.drums b { margin-left: 2px; }
+.drums .strip { display: block; transform: translateY(calc(var(--at, 0) * -1.6em)); }
+.drums .strip u { display: block; height: 1.6em; text-decoration: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .drums .strip.rolls { transition: transform calc(.35s + var(--steps, 1) * .09s) cubic-bezier(.3, .1, .2, 1); }
+}
+.eg-note { margin-top: 22px; font-size: 16px; color: var(--soft); }
+.eg-note button { min-height: 32px; padding: 0 4px; border: 0; background: none; color: var(--brass); font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+
+/* ---------- Why ---------- */
+.eg-why { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px var(--gap); align-items: center; background: var(--brass); color: var(--dash); }
+.egalilo .eg-why h2 { font-size: clamp(44px, 6.8vw, 112px); line-height: .94; }
+
+/* ---------- How people use it ---------- */
+.eg-use { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(36px, 4.5vw, 72px) var(--gap); background: var(--desk); color: var(--dark); }
+.eg-use ol { counter-reset: step; }
+.eg-use li { counter-increment: step; display: grid; grid-template-columns: 1.6em minmax(0, 1fr); padding-block: 14px; border-top: 1px dashed #a39c90; }
+.eg-use li::before { content: counter(step); font: 600 21px/1.5 "Plex Mono", monospace; color: #603800; }
+.eg-use figure { grid-column: 1 / -1; }
+.eg-use .totals { display: grid; grid-template-columns: subgrid; align-items: center; }
+.eg-use .totals picture { grid-column: 2; grid-row: 1; }
+.eg-use figcaption { color: var(--faded); }
+.eg-use .totals figcaption { margin: 0; font-size: 21px; }
+.eg-use figcaption b { display: block; margin-bottom: 12px; color: var(--dark); font-size: clamp(26px, 2.6vw, 40px); font-stretch: 88%; letter-spacing: -.02em; line-height: 1.1; text-wrap: balance; }
+
+/* ---------- It asks ---------- */
+.eg-asks { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px var(--gap); align-items: center; background: var(--plate); }
+
+/* ---------- At home ---------- */
+.eg-home .eg-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px var(--gap); align-items: start; }
+.eg-home .eg-text div { display: grid; gap: 20px; }
+.eg-switch { display: inline-flex; align-items: center; gap: 16px; min-height: 48px; margin-block: clamp(28px, 3.4vw, 48px) 20px; font-weight: 600; cursor: pointer; }
+.eg-switch input { appearance: none; position: relative; flex: none; width: 60px; height: 32px; margin: 0; border: 2px solid var(--soft); background: #0b0705; cursor: pointer; }
+.eg-switch input::before { content: ""; position: absolute; inset: 4px auto 4px 4px; width: 22px; background: var(--soft); transition: translate .2s; }
+.eg-switch input:checked { border-color: var(--brass); }
+.eg-switch input:checked::before { translate: 26px 0; background: var(--brass); }
+.eg-screens img { width: 100%; }
+.eg-home .covered, .eg-home:has(#eg-sanitize:checked) .plain { display: none; }
+.eg-home:has(#eg-sanitize:checked) .covered { display: block; }
+
+/* ---------- The cars ---------- */
+.eg-cars { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px var(--gap); align-items: center; background: var(--desk); color: var(--dark); }
+
+/* ---------- The logo ---------- */
+.eg-logo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px var(--gap); align-items: center; }
+.eg-mark { width: 100%; max-width: 480px; height: auto; justify-self: center; }
+.eg-lockup { width: min(100%, 300px); margin-top: 20px; }
+@media (prefers-reduced-motion: no-preference) {
+  .eg-arm.rolls { animation: eg-roll 1.1s cubic-bezier(.3, .1, .2, 1) backwards; }
+  @keyframes eg-roll { from { transform: translateY(-46px); } }
+}
+
+/* ---------- Logos that weren't chosen ---------- */
+.eg-unused { display: grid; gap: clamp(36px, 4.5vw, 64px); background: var(--plate); }
+.eg-unused .eg-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 16px var(--gap); align-items: center; }
+.eg-unused ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(24px, 4vw, 72px); }
+.eg-unused li svg { display: block; width: 100%; height: clamp(150px, 17vw, 260px); margin-bottom: 26px; }
+.eg-unused b { display: block; margin-bottom: 8px; padding-top: 16px; border-top: 1px solid #6b6259; font-size: 24px; line-height: 1.2; }
+.eg-unused li p { color: var(--soft); font-size: 19px; }
+
+/* ---------- Where it stands ---------- */
+.eg-state { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px var(--gap); background: var(--brass); color: var(--dash); }
+.eg-state li { padding-block: 16px; border-top: 2px solid; }
+
+@media (max-width: 1100px) {
+  .eg-title { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 1000px) {
+  .eg-why, .eg-use, .eg-asks, .eg-cars, .eg-state, .eg-home .eg-text, .eg-unused .eg-text { grid-template-columns: minmax(0, 1fr); }
+  .eg-use .totals { display: block; }
+  .eg-use .totals figcaption { margin-top: 14px; font-size: 18px; }
+  .eg-asks img { max-width: 640px; }
+}
+@media (max-width: 760px) {
+  .egalilo { font-size: 19px; }
+  .eg-words p { font-size: 20px; }
+  .eg-logo { grid-template-columns: minmax(0, 1fr); }
+  .eg-mark { max-width: 220px; justify-self: start; }
+  .eg-unused ul { grid-template-columns: minmax(0, 1fr); }
+  .eg-unused li svg { width: auto; height: 150px; }
+}
+@media (max-width: 640px) {
+  .eg-paper fieldset { grid-template-columns: 3.4em minmax(0, 1fr) auto; gap: 8px 10px; padding-block: 12px; }
+  .eg-paper .price { grid-column: 3; }
+  .eg-paper .who { grid-column: 1 / -1; grid-row: 2; }
+  .eg-paper label { flex: 1; }
+  .eg-shares { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 16px; }
+  .drums { font-size: 25px; }
+  .eg-screens picture { max-width: 440px; }
+}

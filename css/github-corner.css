@@ -1,0 +1,21 @@
+/* GitHub corner for open source projects. Drawing by Tim Holman, MIT License (github-corner-license.txt),
+   Copyright (c) 2025 Tim Holman, https://github.com/tholman/github-corners
+   The block it sits in needs position: relative. */
+:root { --corner-size: 80px; }
+@media (max-width: 640px) { :root { --corner-size: 56px; } }
+/* Keeps the first line of text clear of the corner. --pad is the space between the text and the edge of its block.
+   This holds a small empty square where the corner reaches in; a word that doesn't fit beside it moves below it. */
+.github-corner + * :is(.kind, h2):first-child::before { content: ""; float: right; width: max(0px, var(--corner-size) + 10px - 2 * var(--pad)); height: max(0px, var(--corner-size) + 10px - 2 * var(--pad)); }
+.github-corner + * h2 { overflow-wrap: anywhere; }   /* very large text: the name breaks instead of running under the corner */
+.github-corner + .tile { --pad: clamp(24px, 6cqw, 56px); }   /* Case Studies */
+.work .github-corner + div { --pad: clamp(24px, 3vw, 44px); }   /* homepage */
+.github-corner { position: absolute; z-index: 2; top: 0; right: 0; width: var(--corner-size); height: var(--corner-size); margin: 0; clip-path: polygon(0 0, 100% 0, 100% 100%); }
+.github-corner svg { display: block; width: 100%; height: 100%; fill: var(--cat, #ffffff); }
+.github-corner .corner { fill: var(--corner, #151513); }
+.github-corner .arm { transform-origin: 130px 106px; }
+.github-corner:hover .arm, .github-corner:focus-visible .arm { animation: cat-wave .56s ease-in-out; }
+.github-corner:focus-visible { outline: 0; }
+.github-corner:focus-visible .corner { stroke: var(--cat, #ffffff); stroke-width: 10; }
+@keyframes cat-wave { 0%, 100% { transform: rotate(0); } 20%, 60% { transform: rotate(-25deg); } 40%, 80% { transform: rotate(10deg); } }
+@media (hover: none) { .github-corner .arm { animation: cat-wave .56s 1s ease-in-out; } }   /* phones: one wave */
+@media (prefers-reduced-motion: reduce) { .github-corner .arm, .github-corner:hover .arm, .github-corner:focus-visible .arm { animation: none; } }

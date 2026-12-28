@@ -1,0 +1,157 @@
+/* THE INSIDE PAGES: what the case studies, FAQs, legal pages and 404 share.
+   Each case study also has its own file with its project's look. */
+:root { --gutter: max(20px, 4vw); --page-width: 1320px; --band-space: clamp(56px, 7vw, 112px); }
+.inside { max-width: var(--page-width); margin-inline: auto; }
+main .button { border: 2px solid transparent; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+.button.outline { background: transparent; border-color: currentColor; color: inherit; }
+.button.outline:hover { background: var(--ink); border-color: var(--ink); color: var(--ground); box-shadow: none; }
+
+/* ---------- Page title, with the triangle from Swapp's logo ---------- */
+.page-title { position: relative; overflow: hidden; padding-block: clamp(40px, 6vw, 96px) clamp(40px, 5vw, 72px); }
+.page-title::before { content: ""; position: absolute; inset: 0 0 0 auto; width: 44vw; background: #1f93d1; clip-path: polygon(0 50%, 100% -30%, 100% 130%); }
+.page-title > * { position: relative; }
+.page-title h1 { font-size: clamp(46px, 8.4vw, 136px); line-height: .95; max-width: 9em; }
+
+/* ---------- Case Studies: filters and tiles ---------- */
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: clamp(28px, 4vw, 56px); }
+.filters button { min-height: 48px; padding: 8px 16px; border: 2px solid var(--ink); background: var(--ground); color: var(--ink); font: 600 18px/1.2 var(--body); cursor: pointer; }
+.filters button:hover { background: #fff; }
+.filters button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.studies { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 0; }
+.study-tile { position: relative; overflow: hidden; container-type: inline-size; grid-column: auto; min-height: 0; display: grid; }
+.study-tile.wide { grid-column: 1 / -1; }
+.study-tile[hidden] { display: none; }
+.tile { display: grid; grid-template-rows: auto 1fr; gap: 32px; padding: clamp(24px, 6cqw, 56px); padding-bottom: 0; }
+.tile-words { display: grid; justify-items: start; align-content: start; gap: 14px; }
+.tile h2 { margin: 0; font-size: clamp(34px, 7cqw, 60px); }
+.tile p { max-width: 34em; }
+.tile .kind { font-size: 17px; }
+.tile .links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 4px; }
+.tile .links a { padding-block: 6px; font-weight: 700; }
+.tile-picture { align-self: end; }
+.tile-picture img { width: 100%; height: auto; margin: 0; position: static; }
+@container (min-width: 900px) {
+  .tile { grid-template: auto / minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5cqw, 80px); align-items: center; padding: clamp(40px, 5cqw, 80px); }
+  .tile h2 { font-size: clamp(48px, 5.4cqw, 88px); }
+  .tile-picture { align-self: center; }
+}
+.study-tile.t-fragile .tile { color: #2a1d18; }
+.t-fragile { background: #ffd25e; font-family: Nunito; }
+.t-fragile h2 { font-family: "Lilita One"; font-weight: 400; letter-spacing: 0; }
+.t-staticghost { background: #0c1829; color: #fff; font-family: Inter; }
+.t-staticghost h2 { font-family: Inter; }
+.t-dalnet { background: #951d19; color: #fff; font-family: Poppins; }
+.t-dalnet h2 { font-family: Poppins; }
+.t-tips { background: #f15a24; color: #16130f; font-family: Fraunces; }
+.t-tips h2 { font-family: Fraunces; }
+.t-personal { background: #faf7f2; color: #201c18; font-family: Comfortaa; font-weight: 500; }
+.t-personal h2 { font-family: Comfortaa; font-weight: 700; padding-left: .26em; text-indent: -.26em; } /* on two lines, the "I" steps right of the ¡ above it */
+.t-agape { background: #2d4198; color: #fff; font-family: Poppins; }
+.study-tile.t-agape h2 { font-family: Poppins; color: #fff; }
+.t-mundry { background: #005363; color: #fff; font-family: "Instrument Sans"; }
+.t-mundry h2 { font-family: Bricolage; font-weight: 800; font-stretch: 100%; letter-spacing: -.03em; }
+.t-mundry .tile-picture img { border-radius: 3.4% / 4.4%; }
+.t-vsignal { background: #0b0f19; color: #e6eaf2; font-family: "Plex Sans"; }
+.t-vsignal h2 { font-family: "Plex Sans"; font-weight: 700; letter-spacing: -.03em; }
+.t-usher { background: #0b6f9e; color: #fff; font-family: Barlow; }
+.t-usher h2 { font-family: Barlow; font-weight: 600; letter-spacing: -.015em; }
+.t-lift { background: #10110f; color: #ecebe6; font-family: Barlow; }
+.t-lift h2 { font-family: Barlow; font-weight: 700; letter-spacing: -.025em; }
+.study-tile.t-lift .tile-picture img { width: auto; height: clamp(260px, 52cqw, 420px); margin: 0 auto clamp(24px, 6cqw, 56px); }
+.t-egalilo { background: #110c08; color: #ebe7e2; font-family: "Instrument Sans"; }
+.t-egalilo h2 { font-family: "Instrument Sans"; font-weight: 700; font-stretch: 88%; letter-spacing: -.03em; }
+.t-egalilo .links a { color: #e5ac4c; }
+.t-ribbon { background: #0c3441; color: #fff; font-family: Barlow; }
+.t-ribbon h2 { font-family: "Chakra Petch"; font-weight: 600; letter-spacing: -.03em; }
+.study-tile.t-ribbon .tile-picture img { margin-bottom: clamp(48px, 14cqw, 130px); }
+.t-trainer { background: #101115; color: #f4f4f6; font-family: Inter; }
+.t-trainer h2 { font-family: Inter; }
+.tile .fine { font-size: 16px; color: #c9cbd3; }
+.t-swappcast { background: #0b6a93; color: #fff; }
+.study-tile.t-swappcast .tile-picture img { max-width: 560px; margin-inline: auto; }
+
+/* ---------- Built with ---------- */
+.built-with { padding-block: var(--band-space); background: #fff; color: #0d1a22; font-family: Archivo, Arial, sans-serif; font-size: 19px; }
+main .built-with h2 { font: 800 clamp(34px, 4.4vw, 64px)/1 Archivo; font-stretch: 112%; letter-spacing: -.035em; }
+.built-with ul { display: flex; flex-wrap: wrap; gap: 28px clamp(36px, 6vw, 96px); margin-block: 36px 32px; }
+.built-with li { display: flex; align-items: center; gap: 14px; font-size: 22px; font-weight: 700; }
+.built-with img { width: 56px; height: 56px; object-fit: contain; }
+/* Tool logos that already spell out the name. Never recolor or stretch them. */
+.built-with .wide { width: auto; height: 58px; }
+.built-with .wide[src*="pytest"] { height: 92px; margin-block: -17px; } /* its file has a wide empty edge */
+.built-with p { max-width: 46em; }
+.built-with .credit { margin-top: 10px; font-size: 16px; color: var(--quiet); }
+
+/* ---------- Next case study, in the next project's colors ---------- */
+.next { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+.next a { display: flex; align-items: center; padding: clamp(28px, 4vw, 56px) var(--gutter); text-decoration: none; }
+.next-one { gap: 8px clamp(18px, 2.4vw, 36px); background: var(--n-ground); color: var(--n-ink); font-family: var(--n-font); }
+.next-one span { font-size: 18px; }
+.next-one b { font-weight: var(--n-weight, 800); font-size: clamp(28px, 4vw, 60px); line-height: 1.05; }
+.next-one svg { flex: none; width: clamp(20px, 2.4vw, 34px); fill: currentColor; transition: translate .25s; }
+.next-one:hover svg { translate: 10px 0; }
+.next-all { background: #4abbe0; font-family: Archivo, Arial, sans-serif; color: #0d1a22; font-weight: 700; font-size: 20px; }
+.next-all:hover { text-decoration: underline; }
+.next-fragile { --n-ground: #ffd25e; --n-ink: #2a1d18; --n-font: "Lilita One"; --n-weight: 400; }
+.next-staticghost { --n-ground: #0c1829; --n-ink: #fff; --n-font: Inter; }
+.next-dalnet { --n-ground: #951d19; --n-ink: #fff; --n-font: Poppins; }
+.next-tips { --n-ground: #f15a24; --n-ink: #16130f; --n-font: Fraunces; }
+.next-personal { --n-ground: #faf7f2; --n-ink: #201c18; --n-font: Comfortaa; --n-weight: 700; }
+.next-agape { --n-ground: #2d4198; --n-ink: #fff; --n-font: Poppins; }
+.next-vsignal { --n-ground: #0b0f19; --n-ink: #e6eaf2; --n-font: "Plex Sans"; --n-weight: 700; }
+.next-usher { --n-ground: #0b6f9e; --n-ink: #fff; --n-font: Barlow; --n-weight: 600; }
+.next-lift { --n-ground: #10110f; --n-ink: #ecebe6; --n-font: Barlow; --n-weight: 700; }
+.next-egalilo { --n-ground: #110c08; --n-ink: #ebe7e2; --n-font: "Instrument Sans"; --n-weight: 700; }
+.next-ribbon { --n-ground: #0c3441; --n-ink: #fff; --n-font: "Chakra Petch"; --n-weight: 600; }
+.next-mundry { --n-ground: #005363; --n-ink: #fff; --n-font: Bricolage; }
+@font-face { font-family: Bricolage; src: url(../fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url(../fonts/instrument-sans-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url(../fonts/instrument-sans-latin-600-normal.woff2) format("woff2"); font-weight: 600 700; font-display: swap; }
+/* The narrower cut, for Egalilo's name */
+@font-face { font-family: "Instrument Sans"; src: url(../fonts/instrument-sans.woff2) format("woff2"); font-weight: 400 700; font-stretch: 75% 99%; font-display: swap; }
+@font-face { font-family: "Chakra Petch"; src: url(../fonts/chakra-petch-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Plex Sans"; src: url(../fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Plex Sans"; src: url(../fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Plex Sans"; src: url(../fonts/ibm-plex-sans-latin-700-normal.woff2) format("woff2"); font-weight: 700 800; font-display: swap; }
+@font-face { font-family: Barlow; src: url(../fonts/barlow-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Barlow; src: url(../fonts/barlow-600.woff2) format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: Barlow; src: url(../fonts/barlow-700.woff2) format("woff2"); font-weight: 700 800; font-display: swap; }
+@font-face { font-family: Comfortaa; src: url(../fonts/comfortaa.woff2) format("woff2"); font-weight: 300 700; font-display: swap; }
+
+/* ---------- A plain note ---------- */
+.study-note { padding-block: clamp(32px, 4vw, 56px); background: #e9f5fa; color: #0d1a22; font-family: Archivo, Arial, sans-serif; }
+.study-note p { max-width: 60ch; }
+
+/* ---------- FAQs ---------- */
+.faqs { background: #fff; color: #0d1a22; padding-block: clamp(32px, 4vw, 64px) var(--band-space); }
+.faqs dl > div { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 10px clamp(28px, 5vw, 88px); padding-block: clamp(22px, 2.6vw, 38px); border-bottom: 2px solid; }
+.faqs dt { font: 800 clamp(26px, 3vw, 46px)/1.08 var(--head); font-stretch: 108%; letter-spacing: -.03em; text-wrap: balance; }
+.faqs dd { padding-top: .3em; font-size: 20px; overflow-wrap: anywhere; }
+.faqs a, .legal a { color: var(--link); }
+.faqs a[href^="tel"] { white-space: nowrap; }
+
+/* ---------- Terms and privacy ---------- */
+.legal { background: #fff; color: #0d1a22; padding-block: clamp(32px, 4vw, 64px) var(--band-space); }
+.legal > * { max-width: 42em; }
+.legal h2 { margin: 1.7em 0 .5em; font-size: clamp(25px, 2.2vw, 32px); line-height: 1.15; }
+.legal h2:first-child { margin-top: 0; }
+.legal p + p { margin-top: 1em; }
+.legal ul { margin: 1em 0; padding-left: 1.3em; list-style: disc; }
+.legal li { margin-block: .4em; }
+
+/* ---------- Page not found ---------- */
+.lost p { margin: 28px 0 20px; font-size: 22px; max-width: 26em; }
+.lost li { font: 800 clamp(26px, 3.2vw, 46px)/1.35 var(--head); font-stretch: 108%; letter-spacing: -.03em; }
+
+@media (max-width: 1000px) {
+  .studies { grid-template-columns: minmax(0, 1fr); }
+  .faqs dl > div { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .page-title::before { width: 60vw; inset-block: 0 auto; height: 220px; }
+  .next { grid-template-columns: minmax(0, 1fr); }
+  .next-one { flex-wrap: wrap; }
+  .next-one span { width: 100%; }
+  .next .next-all { padding-block: 20px; }
+}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LiftDrift case study | Swapp Technologies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Swapp Technologies is building LiftDrift, a launch-day system that a model rocketry club can run on its own hardware at the field.">
+  <link rel="canonical" href="https://www.swapp.solutions/liftdrift.html">
+  <meta property="og:title" content="LiftDrift case study | Swapp Technologies">
+  <meta property="og:description" content="How Swapp Technologies is building LiftDrift, a launch-day system that a model rocketry club can run on its own hardware at the field.">
+  <meta property="og:url" content="https://www.swapp.solutions/liftdrift.html">
+  <meta property="og:image" content="https://www.swapp.solutions/images/site/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#4abbe0">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/1-looks.css"> <!-- colors and fonts -->
+  <link rel="stylesheet" href="css/2-blocks.css"> <!-- menu, contact and footer -->
+  <link rel="stylesheet" href="css/3-pages.css"> <!-- what all case studies share -->
+  <link rel="stylesheet" href="css/liftdrift.css"> <!-- LiftDrift’s own look, used only on this page -->
+  <script defer src="js/menu.js"></script> <!-- closes the phone menu after a tap on a link -->
+</head>
+<body>
+<!-- ========== MENU ========== -->
+<header class="menu">
+  <a class="logo" href="index.html" aria-label="Swapp Technologies, home"><svg class="swapp-logo" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 123.47 37.08"><g><g><path d="M10.23,28.67v.49a3.27,3.27,0,0,0,1.85,2.41L39.18,47.15l.1,0a5,5,0,0,0,1.39.21,3.27,3.27,0,0,0,1.85-.54,4.4,4.4,0,0,0,1.7-2.94V13.79a4.4,4.4,0,0,0-1.7-2.94,3.74,3.74,0,0,0-3.24-.32l-.1,0-.09,0-27,15.52a3.27,3.27,0,0,0-1.85,2.41Zm1.76.08a1.56,1.56,0,0,1,.84-1l.09-.05L39.87,12.19a2,2,0,0,1,1.67.12A2.61,2.61,0,0,1,42.46,14v14.2H35.91a2.24,2.24,0,1,0,0,1.41h6.55V43.75a2.59,2.59,0,0,1-.92,1.64,2,2,0,0,1-1.67.12L12.88,30l-.05,0A1.53,1.53,0,0,1,12,29ZM33.78,30a1.19,1.19,0,0,1,0-2.38,1.19,1.19,0,0,1,0,2.38Z" transform="translate(-10.23 -10.31)"/><path d="M16,28.85a1.88,1.88,0,0,0,1,1.65L38.3,42.79a1.88,1.88,0,0,0,1.91,0,1.9,1.9,0,0,0,.95-1.65V32.08H37.68l-2.14,2.14H30.61a1.42,1.42,0,1,0,0,.7h5.23L38,32.78h2.48v8.36a1.2,1.2,0,0,1-1.8,1L17.28,29.89a1.18,1.18,0,0,1-.55-.69h9.41a2.07,2.07,0,1,0,0-.7H16.73a1.21,1.21,0,0,1,.55-.69L38.65,15.52a1.22,1.22,0,0,1,1.2,0,1.19,1.19,0,0,1,.6,1V25.3H38l-2.3-2.48h-5a1.4,1.4,0,0,0-1.37-1.09,1.42,1.42,0,1,0,0,2.83,1.41,1.41,0,0,0,1.36-1h4.74L37.64,26h3.52V16.56a1.91,1.91,0,0,0-2.86-1.65L16.93,27.2A1.88,1.88,0,0,0,16,28.85Zm14-5.7a.71.71,0,1,1-.71-.72A.71.71,0,0,1,30,23.15Zm-3.14,5.7a1.37,1.37,0,1,1,1.37,1.37A1.36,1.36,0,0,1,26.81,28.85ZM30,34.56a.71.71,0,1,1-.71-.72A.71.71,0,0,1,30,34.56Z" transform="translate(-10.23 -10.31)"/></g><g><g><path d="M52.43,30.21a11.82,11.82,0,0,0,6,1.5c2.11,0,3.47-.64,3.47-1.78,0-1.39-1.33-1.94-3.86-2.5-2.8-.72-6.46-2-6.46-6.05S55,16.25,58.4,16.25A13.54,13.54,0,0,1,65.45,18L64,21.19a10.45,10.45,0,0,0-5.61-1.47c-1.63,0-3.11.41-3.11,1.66,0,1.58,2.25,1.92,3.45,2.31,4.6,1.24,6.88,2.8,6.88,6.24,0,4.53-4.22,5.25-7.22,5.25A15.09,15.09,0,0,1,51,33.37Z" transform="translate(-10.23 -10.31)"/><path d="M73.17,30.07,76,20.85h3.75l2.8,9.22,2.8-9.22h3.75L84.42,34.73H80.64l-2.8-8.3-2.78,8.3H71.29L66.62,20.85h3.75Z" transform="translate(-10.23 -10.31)"/><path d="M102.44,33.9a14.12,14.12,0,0,1-6.25,1.28c-3,0-6.11-1.56-6.11-4.94v-.17c0-2.72,2.45-4.25,6.75-4.36l2-.05v-.53c0-1-1.11-1.31-2.83-1.31a10.64,10.64,0,0,0-4.2.87L90.61,21.8a11.38,11.38,0,0,1,5.66-1.39c3.5,0,6.17,1.36,6.17,5.27Zm-3.61-5.44-2,0c-2,0-3.14.58-3.14,1.58v.17c0,1.08,1.17,1.52,2.58,1.52a9.14,9.14,0,0,0,2.56-.3Z" transform="translate(-10.23 -10.31)"/><path d="M105.94,21.69a12.39,12.39,0,0,1,5.63-1.28c4,0,6.75,2.44,6.75,7.22V28c0,4.94-2.89,7.22-6.75,7.22a5.54,5.54,0,0,1-2-.34v6.83h-3.61Zm8.74,5.94c0-3.11-1.19-3.81-3.25-3.81a4,4,0,0,0-1.88.37V31.4a3.47,3.47,0,0,0,1.74.36c2,0,3.39-.61,3.39-3.8Z" transform="translate(-10.23 -10.31)"/><path d="M121.32,21.69A12.39,12.39,0,0,1,127,20.41c4,0,6.75,2.44,6.75,7.22V28c0,4.94-2.89,7.22-6.75,7.22a5.54,5.54,0,0,1-2-.34v6.83h-3.61Zm8.74,5.94c0-3.11-1.19-3.81-3.25-3.81a4,4,0,0,0-1.88.37V31.4a3.49,3.49,0,0,0,1.75.36c2,0,3.38-.61,3.38-3.8Z" transform="translate(-10.23 -10.31)"/></g><g><path d="M51,38h3v.67H52.86v2.82h-.73V38.7H51Z" transform="translate(-10.23 -10.31)"/><path d="M57.33,40.43H55.65v0c0,.25.25.45.62.45a1.84,1.84,0,0,0,.86-.22l.21.61a2,2,0,0,1-1.07.27,1.2,1.2,0,0,1-1.33-1.36v-.07c0-1,.48-1.39,1.19-1.39s1.2.4,1.2,1.39Zm-1.68-.51h1v0a.45.45,0,0,0-.48-.48.45.45,0,0,0-.48.48Z" transform="translate(-10.23 -10.31)"/><path d="M58.42,40.14a1.21,1.21,0,0,1,1.31-1.39,1.84,1.84,0,0,1,1,.26l-.25.62a1.31,1.31,0,0,0-.72-.22c-.36,0-.61.17-.61.73v0c0,.55.25.73.61.73a1.39,1.39,0,0,0,.72-.22l.25.61a1.76,1.76,0,0,1-1,.27,1.21,1.21,0,0,1-1.31-1.39Z" transform="translate(-10.23 -10.31)"/><path d="M61.79,37.76h.7v1a4.07,4.07,0,0,1,.5,0c.68,0,1.19.44,1.19,1.39v1.38h-.69V40.09c0-.52-.22-.68-.56-.68a1.18,1.18,0,0,0-.44.06v2.05h-.7Z" transform="translate(-10.23 -10.31)"/><path d="M65.41,39a2.81,2.81,0,0,1,1.2-.24c.68,0,1.19.44,1.19,1.39v1.38h-.69V40.09c0-.52-.22-.68-.56-.68a1.18,1.18,0,0,0-.44.06v2.05h-.7Z" transform="translate(-10.23 -10.31)"/><path d="M68.94,40.14c0-1,.52-1.39,1.2-1.39s1.19.4,1.19,1.39v0c0,1-.52,1.39-1.19,1.39s-1.2-.41-1.2-1.39Zm1.69,0c0-.57-.18-.73-.49-.73s-.5.16-.5.73v0c0,.57.18.73.5.73s.49-.16.49-.73Z" transform="translate(-10.23 -10.31)"/><path d="M72.56,37.76h.7v2.79c0,.27.14.36.34.36A.66.66,0,0,0,74,40.8l.21.61a1.26,1.26,0,0,1-.67.16c-.53,0-.93-.27-.93-1Z" transform="translate(-10.23 -10.31)"/><path d="M75.05,40.14c0-1,.52-1.39,1.2-1.39s1.19.4,1.19,1.39v0c0,1-.52,1.39-1.19,1.39s-1.2-.41-1.2-1.39Zm1.69,0c0-.57-.18-.73-.49-.73s-.5.16-.5.73v0c0,.57.18.73.5.73s.49-.16.49-.73Z" transform="translate(-10.23 -10.31)"/><path d="M81,41.68a1.12,1.12,0,0,1-1.24,1.18,2.21,2.21,0,0,1-1.1-.26l.21-.61a1.83,1.83,0,0,0,.89.21.48.48,0,0,0,.54-.52v-.16a1,1,0,0,1-.44.08c-.72,0-1.25-.47-1.25-1.42v0a1.24,1.24,0,0,1,1.26-1.39A2.33,2.33,0,0,1,81,39Zm-1.69-1.5c0,.63.26.76.66.76a.57.57,0,0,0,.33-.08V39.48a.65.65,0,0,0-.33-.07c-.4,0-.66.13-.66.73Z" transform="translate(-10.23 -10.31)"/><path d="M82.66,37.71a.42.42,0,1,1-.41.42A.42.42,0,0,1,82.66,37.71Zm-.34,1.12H83v2.69h-.69Z" transform="translate(-10.23 -10.31)"/><path d="M86.65,40.43H85v0c0,.25.24.45.61.45a1.84,1.84,0,0,0,.86-.22l.21.61a2,2,0,0,1-1.07.27,1.2,1.2,0,0,1-1.33-1.36v-.07c0-1,.48-1.39,1.2-1.39s1.19.4,1.19,1.39ZM85,39.92h1v0a.48.48,0,1,0-1,0Z" transform="translate(-10.23 -10.31)"/><path d="M88,40.69a1.91,1.91,0,0,0,.89.22c.21,0,.49,0,.49-.18s-.25-.22-.5-.26c-.42-.07-1-.2-1-.86s.59-.86,1.15-.86A2.1,2.1,0,0,1,90,39l-.21.62a1.53,1.53,0,0,0-.83-.22c-.23,0-.44.05-.44.17s.28.17.43.2c.77.13,1.1.47,1.1,1,0,.71-.72.81-1.2.81a2.25,2.25,0,0,1-1.1-.27Z" transform="translate(-10.23 -10.31)"/><path d="M93.12,38h.72v2.82H95.4v.67H93.12Z" transform="translate(-10.23 -10.31)"/><path d="M96.44,38h.72v2.82h1.56v.67H96.44Z" transform="translate(-10.23 -10.31)"/><path d="M100.38,39.89c0,.77.36,1,.91,1a1.45,1.45,0,0,0,.88-.29l.27.62a2,2,0,0,1-1.15.34,1.5,1.5,0,0,1-1.63-1.71v-.23a1.5,1.5,0,0,1,1.63-1.72,2.06,2.06,0,0,1,1.15.34l-.27.62a1.74,1.74,0,0,0-.88-.29c-.55,0-.91.28-.91,1Z" transform="translate(-10.23 -10.31)"/></g></g></g></svg></a>
+  <nav aria-label="Main">
+    <button class="menu-button" type="button" popovertarget="menu-links" aria-controls="menu-links" aria-label="Menu"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="bars" d="M3 7H25M3 14H25M3 21H25"/><path class="cross" d="M5 5 23 23M23 5 5 23"/></svg></button> <!-- phones only -->
+    <ul id="menu-links" popover>
+      <li><a href="Case_Studies.html">Case Studies</a></li>
+      <li><a href="https://blog.swapp.solutions">News</a></li>
+      <li><a href="FAQs.html">FAQs</a></li>
+      <li><a href="index.html#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+  <a class="portal" href="https://swapptech-client-portal.hbportal.co/app/">Client Portal</a>
+</header>
+
+<main class="liftdrift">
+
+<!-- ========== TITLE ==========
+     The big picture is LiftDrift's own wordmark. It flies once when the page opens. -->
+<section class="ld-title">
+  <svg class="ld-flight" viewBox="-46 -128 466 136" role="img" aria-label="LiftDrift. A flame climbs over the word Lift, and a parachute drifts down past the word Drift.">
+    <mask id="ld-climb" maskUnits="userSpaceOnUse" x="-70" y="-152" width="260" height="190"><path class="ld-climb" pathLength="100" d="M-34 14C-32 -60 14 -118 152 -122"/></mask>
+    <clipPath id="ld-drift"><rect class="ld-drift" x="162" y="-140" width="226" height="80" style="transform-origin: 162px 0"/></clipPath>
+    <g mask="url(#ld-climb)"><path d="M-24.5 3.29C-24.31 0.16 -24.27 -9.4 -23.33 -15.51C-22.38 -21.63 -20.89 -27.62 -18.83 -33.41C-16.77 -39.21 -14.17 -44.86 -10.97 -50.29C-7.77 -55.71 -4.01 -60.97 0.4 -65.96C4.8 -70.95 9.79 -75.75 15.44 -80.22C21.09 -84.69 27.36 -88.93 34.31 -92.78C41.25 -96.63 48.83 -100.2 57.09 -103.33C65.35 -106.46 74.26 -109.25 83.85 -111.57C93.44 -113.88 103.69 -115.81 114.62 -117.21C125.55 -118.62 143.63 -119.54 149.43 -120A2 2 0 0 0 149.37 -124C143.48 -123.76 125.2 -123.52 114.04 -122.54C102.88 -121.56 92.36 -120.07 82.41 -118.14C72.47 -116.22 63.15 -113.81 54.4 -110.99C45.65 -108.17 37.5 -104.9 29.92 -101.24C22.33 -97.58 15.34 -93.48 8.91 -89.03C2.49 -84.57 -3.37 -79.7 -8.63 -74.5C-13.9 -69.3 -18.59 -63.7 -22.68 -57.82C-26.77 -51.93 -30.28 -45.68 -33.18 -39.19C-36.09 -32.71 -38.38 -25.9 -40.1 -18.91C-41.81 -11.93 -42.93 -0.89 -43.5 2.71A9.5 9.5 0 0 0 -24.5 3.29Z" fill="#f5a524"/><path d="M-30.39 3.11C-30.08 -0.17 -29.71 -10.18 -28.52 -16.57C-27.34 -22.95 -25.6 -29.2 -23.28 -35.21C-20.96 -41.21 -18.08 -47.05 -14.6 -52.62C-11.12 -58.19 -7.07 -63.55 -2.4 -68.61C2.27 -73.67 7.52 -78.49 13.42 -82.95C19.31 -87.42 25.8 -91.61 32.94 -95.4C40.08 -99.19 47.85 -102.67 56.26 -105.7C64.67 -108.74 73.71 -111.41 83.41 -113.61C93.1 -115.8 103.44 -117.59 114.44 -118.87C125.44 -120.14 143.58 -120.84 149.41 -121.24A0.76 0.76 0 0 0 149.39 -122.76C143.53 -122.45 125.31 -122 114.22 -120.89C103.13 -119.78 92.69 -118.15 82.86 -116.11C73.03 -114.06 63.83 -111.53 55.23 -108.61C46.64 -105.7 38.66 -102.33 31.28 -98.61C23.89 -94.9 17.12 -90.76 10.93 -86.3C4.75 -81.84 -0.84 -76.99 -5.83 -71.85C-10.83 -66.72 -15.23 -61.22 -19.05 -55.48C-22.87 -49.74 -26.09 -43.67 -28.73 -37.4C-31.37 -31.13 -33.42 -24.57 -34.9 -17.86C-36.38 -11.14 -37.16 -0.57 -37.61 2.89A3.61 3.61 0 0 0 -30.39 3.11Z" fill="#ffffff"/></g>
+    <g clip-path="url(#ld-drift)"><path d="M166.4 -122C250.4 -123 315.7 -112 382.7 -79" fill="none" stroke="#4abbe0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 9"/></g>
+    <path class="ld-top" d="M151.4 -122a5 5 0 1 0 10 0a5 5 0 1 0 -10 0Z" fill="#ecebe6"/>
+    <g class="ld-chute"><g transform="rotate(9 394.7 -58)"><path d="M374.7 -58A20 20 0 0 1 414.7 -58Q408.03 -66 401.37 -58Q394.7 -66 388.03 -58Q381.37 -66 374.7 -58Z" fill="#4abbe0"/><path d="M374.7 -58L394.7 -34M388 -60L394.7 -34M401.4 -60L394.7 -34M414.7 -58L394.7 -34" fill="none" stroke="#ecebe6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M390.1 -33a4.6 4.6 0 1 0 9.2 0a4.6 4.6 0 1 0 -9.2 0Z" fill="#ecebe6"/></g></g>
+    <path d="M6.1 -1.2V-68.8Q6.1 -69.3 6.45 -69.65Q6.8 -70 7.3 -70H19Q19.5 -70 19.85 -69.65Q20.2 -69.3 20.2 -68.8V-12.6Q20.2 -12.1 20.7 -12.1H53.4Q53.9 -12.1 54.25 -11.75Q54.6 -11.4 54.6 -10.9V-1.2Q54.6 -0.7 54.25 -0.35Q53.9 0 53.4 0H7.3Q6.8 0 6.45 -0.35Q6.1 -0.7 6.1 -1.2ZM62.1 -65.1Q62.1 -68.6 64.3 -70.8Q66.5 -73 70 -73Q73.5 -73 75.7 -70.8Q77.9 -68.6 77.9 -65.1Q77.9 -61.7 75.65 -59.45Q73.4 -57.2 70 -57.2Q66.6 -57.2 64.35 -59.45Q62.1 -61.7 62.1 -65.1ZM62.8 -1.2V-50.3Q62.8 -50.8 63.15 -51.15Q63.5 -51.5 64 -51.5H75.7Q76.2 -51.5 76.55 -51.15Q76.9 -50.8 76.9 -50.3V-1.2Q76.9 -0.7 76.55 -0.35Q76.2 0 75.7 0H64Q63.5 0 63.15 -0.35Q62.8 -0.7 62.8 -1.2ZM118.4 -50.3V-40.8Q118.4 -40.3 118.05 -39.95Q117.7 -39.6 117.2 -39.6H107.5Q107 -39.6 107 -39.1V-1.2Q107 -0.7 106.65 -0.35Q106.3 0 105.8 0H94.1Q93.6 0 93.25 -0.35Q92.9 -0.7 92.9 -1.2V-39.1Q92.9 -39.6 92.4 -39.6H86.5Q86 -39.6 85.65 -39.95Q85.3 -40.3 85.3 -40.8V-50.3Q85.3 -50.8 85.65 -51.15Q86 -51.5 86.5 -51.5H92.4Q92.9 -51.5 92.9 -52V-54.2Q92.9 -60.4 94.8 -63.85Q96.7 -67.3 100.95 -68.75Q105.2 -70.2 112.7 -70H116.5Q117 -70 117.35 -69.65Q117.7 -69.3 117.7 -68.8V-60.7Q117.7 -60.2 117.35 -59.85Q117 -59.5 116.5 -59.5H113.2Q109.7 -59.4 108.35 -58.05Q107 -56.7 107 -53.1V-52Q107 -51.5 107.5 -51.5H117.2Q117.7 -51.5 118.05 -51.15Q118.4 -50.8 118.4 -50.3ZM154.9 -40.1H145.3Q144.8 -40.1 144.8 -39.6V-18.4Q144.8 -15.1 146.15 -13.5Q147.5 -11.9 150.5 -11.9H153.8Q154.3 -11.9 154.65 -11.55Q155 -11.2 155 -10.7V-1.2Q155 -0.1 153.8 0.1Q149.6 0.3 147.8 0.3Q139.5 0.3 135.4 -2.45Q131.3 -5.2 131.2 -12.8V-39.6Q131.2 -40.1 130.7 -40.1H125Q124.5 -40.1 124.15 -40.45Q123.8 -40.8 123.8 -41.3V-50.2Q123.8 -50.7 124.15 -51.05Q124.5 -51.4 125 -51.4H130.7Q131.2 -51.4 131.2 -51.9V-63.8Q131.2 -64.3 131.55 -64.65Q131.9 -65 132.4 -65H143.6Q144.1 -65 144.45 -64.65Q144.8 -64.3 144.8 -63.8V-51.9Q144.8 -51.4 145.3 -51.4H154.9Q155.4 -51.4 155.75 -51.05Q156.1 -50.7 156.1 -50.2V-41.3Q156.1 -40.8 155.75 -40.45Q155.4 -40.1 154.9 -40.1ZM165.5 -1.2V-68.8Q165.5 -69.3 165.85 -69.65Q166.2 -70 166.7 -70H191.7Q199.2 -70 204.85 -67.35Q210.5 -64.7 213.6 -59.9Q216.7 -55.1 216.7 -48.8V-21.2Q216.7 -14.9 213.6 -10.1Q210.5 -5.3 204.85 -2.65Q199.2 0 191.7 0H166.7Q166.2 0 165.85 -0.35Q165.5 -0.7 165.5 -1.2ZM180.1 -12.1H192.2Q196.8 -12.1 199.65 -15.2Q202.5 -18.3 202.6 -23.5V-46.5Q202.6 -51.7 199.75 -54.8Q196.9 -57.9 192.1 -57.9H180.1Q179.6 -57.9 179.6 -57.4V-12.6Q179.6 -12.1 180.1 -12.1ZM257.7 -50.7Q258.5 -50.3 258.3 -49.2L256.2 -37.8Q256.1 -36.6 254.8 -37.1Q253.3 -37.6 251.3 -37.6Q250.5 -37.6 249.1 -37.4Q245.5 -37.1 243 -34.75Q240.5 -32.4 240.5 -28.5V-1.2Q240.5 -0.7 240.15 -0.35Q239.8 0 239.3 0H227.6Q227.1 0 226.75 -0.35Q226.4 -0.7 226.4 -1.2V-50.2Q226.4 -50.7 226.75 -51.05Q227.1 -51.4 227.6 -51.4H239.3Q239.8 -51.4 240.15 -51.05Q240.5 -50.7 240.5 -50.2V-46.4Q240.5 -46.1 240.7 -46Q240.9 -45.9 241 -46.1Q245.1 -52.1 252 -52.1Q255.6 -52.1 257.7 -50.7ZM264.4 -65.1Q264.4 -68.6 266.6 -70.8Q268.8 -73 272.3 -73Q275.8 -73 278 -70.8Q280.2 -68.6 280.2 -65.1Q280.2 -61.7 277.95 -59.45Q275.7 -57.2 272.3 -57.2Q268.9 -57.2 266.65 -59.45Q264.4 -61.7 264.4 -65.1ZM265.1 -1.2V-50.3Q265.1 -50.8 265.45 -51.15Q265.8 -51.5 266.3 -51.5H278Q278.5 -51.5 278.85 -51.15Q279.2 -50.8 279.2 -50.3V-1.2Q279.2 -0.7 278.85 -0.35Q278.5 0 278 0H266.3Q265.8 0 265.45 -0.35Q265.1 -0.7 265.1 -1.2ZM320.7 -50.3V-40.8Q320.7 -40.3 320.35 -39.95Q320 -39.6 319.5 -39.6H309.8Q309.3 -39.6 309.3 -39.1V-1.2Q309.3 -0.7 308.95 -0.35Q308.6 0 308.1 0H296.4Q295.9 0 295.55 -0.35Q295.2 -0.7 295.2 -1.2V-39.1Q295.2 -39.6 294.7 -39.6H288.8Q288.3 -39.6 287.95 -39.95Q287.6 -40.3 287.6 -40.8V-50.3Q287.6 -50.8 287.95 -51.15Q288.3 -51.5 288.8 -51.5H294.7Q295.2 -51.5 295.2 -52V-54.2Q295.2 -60.4 297.1 -63.85Q299 -67.3 303.25 -68.75Q307.5 -70.2 315 -70H318.8Q319.3 -70 319.65 -69.65Q320 -69.3 320 -68.8V-60.7Q320 -60.2 319.65 -59.85Q319.3 -59.5 318.8 -59.5H315.5Q312 -59.4 310.65 -58.05Q309.3 -56.7 309.3 -53.1V-52Q309.3 -51.5 309.8 -51.5H319.5Q320 -51.5 320.35 -51.15Q320.7 -50.8 320.7 -50.3ZM357.2 -40.1H347.6Q347.1 -40.1 347.1 -39.6V-18.4Q347.1 -15.1 348.45 -13.5Q349.8 -11.9 352.8 -11.9H356.1Q356.6 -11.9 356.95 -11.55Q357.3 -11.2 357.3 -10.7V-1.2Q357.3 -0.1 356.1 0.1Q351.9 0.3 350.1 0.3Q341.8 0.3 337.7 -2.45Q333.6 -5.2 333.5 -12.8V-39.6Q333.5 -40.1 333 -40.1H327.3Q326.8 -40.1 326.45 -40.45Q326.1 -40.8 326.1 -41.3V-50.2Q326.1 -50.7 326.45 -51.05Q326.8 -51.4 327.3 -51.4H333Q333.5 -51.4 333.5 -51.9V-63.8Q333.5 -64.3 333.85 -64.65Q334.2 -65 334.7 -65H345.9Q346.4 -65 346.75 -64.65Q347.1 -64.3 347.1 -63.8V-51.9Q347.1 -51.4 347.6 -51.4H357.2Q357.7 -51.4 358.05 -51.05Q358.4 -50.7 358.4 -50.2V-41.3Q358.4 -40.8 358.05 -40.45Q357.7 -40.1 357.2 -40.1Z" fill="#ecebe6"/>
+  </svg>
+  <div class="ld-words">
+    <h1>Launch day, boxed up</h1>
+    <div>
+      <p>LiftDrift is a launch-day system for model rocketry clubs. A club runs it on its own hardware at the field, and it’s built to work without the internet.</p>
+      <p class="ld-status">It’s a working prototype. It hasn’t been released or used at a real launch.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHY ========== -->
+<section class="ld-why">
+  <h2>One day of flying takes a lot of volunteers</h2>
+  <div class="ld-text">
+    <p>Swapp’s founder, Ola, went to a model rocket launch. Kids, adults and college students were flying rockets they’d bought, been given or 3D-printed themselves.</p>
+    <p>Lost rockets were common, and it took many people to run the day. LiftDrift is meant to box up that work, so a launch is easier to put on.</p>
+    <p>One rule was there from the start: nobody should be able to pay to win.</p>
+  </div>
+</section>
+
+<!-- ========== THE QUEUE ========== -->
+<section class="ld-queue">
+  <div class="ld-text">
+    <h2>One board shows who’s up next</h2>
+    <p>Flight cards load into a single queue. Each one shows its pad, its motor and whether the safety check is done. The board refreshes itself every two seconds.</p>
+    <p>Rockets go by a flight ID, like F-0142. The boards never show a flyer’s name, and the spectator page doesn’t ask for any personal details.</p>
+  </div>
+  <picture><source media="(max-width: 640px)" srcset="images/liftdrift/queue-phone.webp" width="780" height="1120"><img src="images/liftdrift/queue.webp" alt="The live board in LiftDrift. It counts 40 registrations and 40 queue cards. One list shows five flight results, led by F-0142 at 402.5 meters. The other shows the launch queue, with flights marked landed, launched, approved by the Safety Monitor or waiting for a safety check." width="2168" height="1296"></picture>
+  <p class="ld-note on-paper">This is the real prototype with made-up flights.</p>
+</section>
+
+<!-- ========== HELP ========== -->
+<section class="ld-help">
+  <img class="form" src="images/liftdrift/help-form.webp" alt="The help form on a phone. It asks for a category, set here to lost rocket, then an optional flight ID and an optional short note." width="780" height="1078" loading="lazy">
+  <div class="ld-text">
+    <h2>“I Need Help” is on every page</h2>
+    <p>Someone at the field picks what’s wrong: a lost rocket, registration, rentals, first aid or safety, or something else. They don’t have to sign in or leave a phone number.</p>
+    <p>First aid and safety requests always go to both the Safety Monitor and the Site Coordinator, and nobody can switch that off. The page also says to find the nearest staff member or call 911, because an app can’t replace either.</p>
+    <picture class="urgent"><source media="(max-width: 640px)" srcset="images/liftdrift/help-urgent-phone.webp" width="780" height="660"><img src="images/liftdrift/help-urgent.webp" alt="An urgent first aid or safety request in the staff queue, about a loose tent stake near the pad walkway. Staff can claim it, reply, resolve it or pass it on." width="1960" height="755" loading="lazy"></picture>
+    <p class="ld-note">Made-up requests in the real prototype.</p>
+  </div>
+</section>
+
+<!-- ========== WHAT IT REFUSES ========== -->
+<section class="ld-refuse">
+  <ul aria-label="Four words LiftDrift refuses in tracker data">
+    <li><s>command</s></li>
+    <li><s>arm</s></li>
+    <li><s>ignite</s></li>
+    <li><s>steer</s></li>
+  </ul>
+  <div class="ld-text">
+    <h2>It listens to rockets. It can’t control them</h2>
+    <p>LiftDrift only takes in tracker data. If a record contains a field with one of these names, the system refuses it.</p>
+    <p>People make the safety calls. Only a Safety Monitor can approve a flight, and LiftDrift never does it for them.</p>
+    <p class="ld-note">Tracker data is simulated for now. No real tracker is connected yet.</p>
+  </div>
+</section>
+
+<!-- ========== POWER ========== -->
+<section class="ld-power">
+  <p class="ld-count"><b>15</b> of 15 confirmed records survived</p>
+  <div class="ld-text">
+    <h2>We cut it off <span class="ld-keep">mid-save</span>, three times</h2>
+    <p>Power at a field can’t be taken for granted. So on December 6, 2026 we force-stopped the database three times while it was writing. Each time it came back with every record it had confirmed.</p>
+    <p>We ran that test on a computer. Pulling the plug on real field hardware is still to come.</p>
+  </div>
+</section>
+
+<!-- ========== THE LOGO ========== -->
+<section class="ld-logo">
+  <img class="ld-mark" src="images/liftdrift/mark.svg" alt="LiftDrift’s mark: a blue parachute with an orange flame hanging below it" width="104" height="154">
+  <div class="ld-text">
+    <h2>Orange goes up. Blue drifts down</h2>
+    <p>The wordmark draws a whole flight over the name: a flame climbs, tips over at the top, and comes home under a parachute. The mark folds that flight into one shape.</p>
+    <p>They came from two different sketches in a set of nine. Ola chose one for the mark and the other for the wordmark.</p>
+    <figure>
+      <img src="images/liftdrift/sticker.svg" alt="Another LiftDrift logo study: an orange stroke going up and a line of blue dots coming down" width="472" height="140">
+      <figcaption class="ld-note">A third sketch was kept for stickers.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ========== LOGOS THAT WEREN'T CHOSEN ========== -->
+<section class="ld-unused">
+  <div class="ld-text">
+    <h2>Three that stayed on the pad</h2>
+    <p>These came from the same set of nine and weren’t picked. The problems below are from the notes we made at the time.</p>
+  </div>
+  <ul>
+    <li><img src="images/liftdrift/unused-monogram.svg" alt="A LiftDrift logo with a tall letter L, a flame along its foot and a blue parachute in its corner" width="441" height="132" loading="lazy"><b>The letters L and D</b>The parachute was meant to be the D, but it just looks like a parachute.</li>
+    <li><img src="images/liftdrift/unused-circuit.svg" alt="A LiftDrift logo with an orange stroke going up and a blue circuit line stepping down to the ground" width="450" height="146" loading="lazy"><b>The circuit</b>The way down looked like a staircase, not a drift.</li>
+    <li><img src="images/liftdrift/unused-chevron.svg" alt="A LiftDrift logo with a blue rocket above three thin orange lines that run under the name" width="469" height="196" loading="lazy"><b>The streaks</b>The thin lines disappeared at small sizes, and nothing in it drifts.</li>
+  </ul>
+</section>
+
+<!-- ========== PATCHES ========== -->
+<section class="ld-patches">
+  <div class="ld-text">
+    <h2>Patches you fly for, not buy</h2>
+    <p>We drew a set of patches for flyers to earn. Each club would set its own rules for them.</p>
+    <p class="ld-note on-paper">These are draft designs, planned as raised prints that look like embroidery.</p>
+  </div>
+  <ul>
+    <li><img src="images/liftdrift/patch-first-flight.svg" alt="" width="400" height="400" loading="lazy">A first flight</li>
+    <li><img src="images/liftdrift/patch-height.svg" alt="" width="400" height="400" loading="lazy">A height reached</li>
+    <li><img src="images/liftdrift/patch-team.svg" alt="" width="400" height="400" loading="lazy">A rocket built as a team</li>
+  </ul>
+</section>
+
+<!-- ========== WHERE IT STANDS ========== -->
+<section class="ld-state">
+  <div>
+    <h2>In the prototype now</h2>
+    <ul>
+      <li>Flight cards, the launch queue and the results boards</li>
+      <li>The help desk, with requests sent to the right staff</li>
+      <li>Six roles, from Site Coordinator to spectator</li>
+      <li>A practice run of a three-day event, with 40 invented flyers</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Still to come</h2>
+    <ul>
+      <li>Running on field hardware, outdoors</li>
+      <li>A club’s permission, and a first real launch</li>
+      <li>Live tracker data, to help find lost rockets</li>
+      <li>Announcements, kits and rentals</li>
+      <li>A published log format, so flyers can bring their own altimeter</li>
+      <li>The license, the price and the first release</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== BUILT WITH ==========
+     One <li> per tool: a logo from images/tools, then the name.
+     Show a logo only where the company allows it, and write the other tools as text. -->
+<section class="built-with" id="built-with">
+  <h2>Built with</h2>
+  <ul>
+    <li><img class="wide" src="images/tools/python.svg" alt="Python" loading="lazy"></li>
+    <li><a href="https://www.djangoproject.com/"><img class="wide" src="images/tools/django.svg" alt="Django" loading="lazy"></a></li>
+    <li><img src="images/tools/html5.svg" alt="" width="64" height="64">HTML5</li>
+    <li><img src="images/tools/css.svg" alt="" width="64" height="64">CSS</li>
+    <li><img src="images/tools/javascript.svg" alt="" width="64" height="64">JavaScript</li>
+  </ul>
+  <p>Also Django Channels, Uvicorn, PostgreSQL, Redis, Caddy, MediaMTX, Docker, dnsmasq, hostapd, SeaweedFS, Mailpit, Docusaurus and React. The typeface is Barlow.</p>
+  <p class="credit">HTML5 Logo by W3C. “Python” and the Python logos are trademarks of the Python Software Foundation. The Django logo is a trademark of the Django Software Foundation. LiftDrift isn’t affiliated with or endorsed by the makers of these tools.</p>
+</section>
+
+<!-- ========== NEXT CASE STUDY ========== -->
+<nav class="next next-egalilo" aria-label="More case studies">
+  <a class="next-one" href="egalilo.html"><span>Next case study</span><b>Egalilo</b><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M1 1 19 12 1 23Z"/></svg></a>
+  <a class="next-all" href="Case_Studies.html">All case studies</a>
+</nav>
+
+</main>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+  <div>
+    <h2>Work on a solution with Swapp</h2>
+    <p class="ways"><a href="mailto:hello@swapp.solutions">hello@swapp.solutions</a><a href="tel:+14433129832">(443) 312-9832</a></p>
+  </div>
+  <div class="ola">
+    <img src="images/ola.png" alt="Illustration of Ola Bamisaiye" width="198" height="283">
+    <p><b>You’ll work with Ola Bamisaiye,</b> who founded Swapp Technologies and is an AACC Ratcliffe Entrepreneurship Scholar, programmer and problem-solver. <a href="https://www.linkedin.com/in/ola-bamisaiye/">Ola on LinkedIn</a></p>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <nav aria-label="Social and legal">
+    <a href="https://www.instagram.com/swapp_tech_llc/">Instagram</a>
+    <a href="https://www.linkedin.com/company/swapp-technologies-llc/">LinkedIn</a>
+    <a href="https://www.facebook.com/swappTech/">Facebook</a>
+    <a href="https://twitter.com/SwappTechLLC">X</a>
+    <a href="terms.html">Terms</a>
+    <a href="policy.html">Privacy</a>
+  </nav>
+  <p>© 2026 Swapp Technologies LLC. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

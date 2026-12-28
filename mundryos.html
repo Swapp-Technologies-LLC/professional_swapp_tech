@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MundryOS case study | Swapp Technologies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Swapp Technologies is building MundryOS, a household memory for chores, pantry labels, receipts and house rules that runs on a computer in your home.">
+  <link rel="canonical" href="https://www.swapp.solutions/mundryos.html">
+  <meta property="og:title" content="MundryOS case study | Swapp Technologies">
+  <meta property="og:description" content="How Swapp Technologies is building MundryOS, a household memory for chores, pantry labels, receipts and house rules that runs on a computer in your home.">
+  <meta property="og:url" content="https://www.swapp.solutions/mundryos.html">
+  <meta property="og:image" content="https://www.swapp.solutions/images/site/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#4abbe0">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/1-looks.css"> <!-- colors and fonts -->
+  <link rel="stylesheet" href="css/2-blocks.css"> <!-- menu, contact and footer -->
+  <link rel="stylesheet" href="css/3-pages.css"> <!-- what all case studies share -->
+  <link rel="stylesheet" href="css/mundryos.css"> <!-- MundryOS’s own look, used only on this page -->
+  <script defer src="js/menu.js"></script> <!-- closes the phone menu after a tap on a link -->
+</head>
+<body>
+<!-- ========== MENU ========== -->
+<header class="menu">
+  <a class="logo" href="index.html" aria-label="Swapp Technologies, home"><svg class="swapp-logo" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 123.47 37.08"><g><g><path d="M10.23,28.67v.49a3.27,3.27,0,0,0,1.85,2.41L39.18,47.15l.1,0a5,5,0,0,0,1.39.21,3.27,3.27,0,0,0,1.85-.54,4.4,4.4,0,0,0,1.7-2.94V13.79a4.4,4.4,0,0,0-1.7-2.94,3.74,3.74,0,0,0-3.24-.32l-.1,0-.09,0-27,15.52a3.27,3.27,0,0,0-1.85,2.41Zm1.76.08a1.56,1.56,0,0,1,.84-1l.09-.05L39.87,12.19a2,2,0,0,1,1.67.12A2.61,2.61,0,0,1,42.46,14v14.2H35.91a2.24,2.24,0,1,0,0,1.41h6.55V43.75a2.59,2.59,0,0,1-.92,1.64,2,2,0,0,1-1.67.12L12.88,30l-.05,0A1.53,1.53,0,0,1,12,29ZM33.78,30a1.19,1.19,0,0,1,0-2.38,1.19,1.19,0,0,1,0,2.38Z" transform="translate(-10.23 -10.31)"/><path d="M16,28.85a1.88,1.88,0,0,0,1,1.65L38.3,42.79a1.88,1.88,0,0,0,1.91,0,1.9,1.9,0,0,0,.95-1.65V32.08H37.68l-2.14,2.14H30.61a1.42,1.42,0,1,0,0,.7h5.23L38,32.78h2.48v8.36a1.2,1.2,0,0,1-1.8,1L17.28,29.89a1.18,1.18,0,0,1-.55-.69h9.41a2.07,2.07,0,1,0,0-.7H16.73a1.21,1.21,0,0,1,.55-.69L38.65,15.52a1.22,1.22,0,0,1,1.2,0,1.19,1.19,0,0,1,.6,1V25.3H38l-2.3-2.48h-5a1.4,1.4,0,0,0-1.37-1.09,1.42,1.42,0,1,0,0,2.83,1.41,1.41,0,0,0,1.36-1h4.74L37.64,26h3.52V16.56a1.91,1.91,0,0,0-2.86-1.65L16.93,27.2A1.88,1.88,0,0,0,16,28.85Zm14-5.7a.71.71,0,1,1-.71-.72A.71.71,0,0,1,30,23.15Zm-3.14,5.7a1.37,1.37,0,1,1,1.37,1.37A1.36,1.36,0,0,1,26.81,28.85ZM30,34.56a.71.71,0,1,1-.71-.72A.71.71,0,0,1,30,34.56Z" transform="translate(-10.23 -10.31)"/></g><g><g><path d="M52.43,30.21a11.82,11.82,0,0,0,6,1.5c2.11,0,3.47-.64,3.47-1.78,0-1.39-1.33-1.94-3.86-2.5-2.8-.72-6.46-2-6.46-6.05S55,16.25,58.4,16.25A13.54,13.54,0,0,1,65.45,18L64,21.19a10.45,10.45,0,0,0-5.61-1.47c-1.63,0-3.11.41-3.11,1.66,0,1.58,2.25,1.92,3.45,2.31,4.6,1.24,6.88,2.8,6.88,6.24,0,4.53-4.22,5.25-7.22,5.25A15.09,15.09,0,0,1,51,33.37Z" transform="translate(-10.23 -10.31)"/><path d="M73.17,30.07,76,20.85h3.75l2.8,9.22,2.8-9.22h3.75L84.42,34.73H80.64l-2.8-8.3-2.78,8.3H71.29L66.62,20.85h3.75Z" transform="translate(-10.23 -10.31)"/><path d="M102.44,33.9a14.12,14.12,0,0,1-6.25,1.28c-3,0-6.11-1.56-6.11-4.94v-.17c0-2.72,2.45-4.25,6.75-4.36l2-.05v-.53c0-1-1.11-1.31-2.83-1.31a10.64,10.64,0,0,0-4.2.87L90.61,21.8a11.38,11.38,0,0,1,5.66-1.39c3.5,0,6.17,1.36,6.17,5.27Zm-3.61-5.44-2,0c-2,0-3.14.58-3.14,1.58v.17c0,1.08,1.17,1.52,2.58,1.52a9.14,9.14,0,0,0,2.56-.3Z" transform="translate(-10.23 -10.31)"/><path d="M105.94,21.69a12.39,12.39,0,0,1,5.63-1.28c4,0,6.75,2.44,6.75,7.22V28c0,4.94-2.89,7.22-6.75,7.22a5.54,5.54,0,0,1-2-.34v6.83h-3.61Zm8.74,5.94c0-3.11-1.19-3.81-3.25-3.81a4,4,0,0,0-1.88.37V31.4a3.47,3.47,0,0,0,1.74.36c2,0,3.39-.61,3.39-3.8Z" transform="translate(-10.23 -10.31)"/><path d="M121.32,21.69A12.39,12.39,0,0,1,127,20.41c4,0,6.75,2.44,6.75,7.22V28c0,4.94-2.89,7.22-6.75,7.22a5.54,5.54,0,0,1-2-.34v6.83h-3.61Zm8.74,5.94c0-3.11-1.19-3.81-3.25-3.81a4,4,0,0,0-1.88.37V31.4a3.49,3.49,0,0,0,1.75.36c2,0,3.38-.61,3.38-3.8Z" transform="translate(-10.23 -10.31)"/></g><g><path d="M51,38h3v.67H52.86v2.82h-.73V38.7H51Z" transform="translate(-10.23 -10.31)"/><path d="M57.33,40.43H55.65v0c0,.25.25.45.62.45a1.84,1.84,0,0,0,.86-.22l.21.61a2,2,0,0,1-1.07.27,1.2,1.2,0,0,1-1.33-1.36v-.07c0-1,.48-1.39,1.19-1.39s1.2.4,1.2,1.39Zm-1.68-.51h1v0a.45.45,0,0,0-.48-.48.45.45,0,0,0-.48.48Z" transform="translate(-10.23 -10.31)"/><path d="M58.42,40.14a1.21,1.21,0,0,1,1.31-1.39,1.84,1.84,0,0,1,1,.26l-.25.62a1.31,1.31,0,0,0-.72-.22c-.36,0-.61.17-.61.73v0c0,.55.25.73.61.73a1.39,1.39,0,0,0,.72-.22l.25.61a1.76,1.76,0,0,1-1,.27,1.21,1.21,0,0,1-1.31-1.39Z" transform="translate(-10.23 -10.31)"/><path d="M61.79,37.76h.7v1a4.07,4.07,0,0,1,.5,0c.68,0,1.19.44,1.19,1.39v1.38h-.69V40.09c0-.52-.22-.68-.56-.68a1.18,1.18,0,0,0-.44.06v2.05h-.7Z" transform="translate(-10.23 -10.31)"/><path d="M65.41,39a2.81,2.81,0,0,1,1.2-.24c.68,0,1.19.44,1.19,1.39v1.38h-.69V40.09c0-.52-.22-.68-.56-.68a1.18,1.18,0,0,0-.44.06v2.05h-.7Z" transform="translate(-10.23 -10.31)"/><path d="M68.94,40.14c0-1,.52-1.39,1.2-1.39s1.19.4,1.19,1.39v0c0,1-.52,1.39-1.19,1.39s-1.2-.41-1.2-1.39Zm1.69,0c0-.57-.18-.73-.49-.73s-.5.16-.5.73v0c0,.57.18.73.5.73s.49-.16.49-.73Z" transform="translate(-10.23 -10.31)"/><path d="M72.56,37.76h.7v2.79c0,.27.14.36.34.36A.66.66,0,0,0,74,40.8l.21.61a1.26,1.26,0,0,1-.67.16c-.53,0-.93-.27-.93-1Z" transform="translate(-10.23 -10.31)"/><path d="M75.05,40.14c0-1,.52-1.39,1.2-1.39s1.19.4,1.19,1.39v0c0,1-.52,1.39-1.19,1.39s-1.2-.41-1.2-1.39Zm1.69,0c0-.57-.18-.73-.49-.73s-.5.16-.5.73v0c0,.57.18.73.5.73s.49-.16.49-.73Z" transform="translate(-10.23 -10.31)"/><path d="M81,41.68a1.12,1.12,0,0,1-1.24,1.18,2.21,2.21,0,0,1-1.1-.26l.21-.61a1.83,1.83,0,0,0,.89.21.48.48,0,0,0,.54-.52v-.16a1,1,0,0,1-.44.08c-.72,0-1.25-.47-1.25-1.42v0a1.24,1.24,0,0,1,1.26-1.39A2.33,2.33,0,0,1,81,39Zm-1.69-1.5c0,.63.26.76.66.76a.57.57,0,0,0,.33-.08V39.48a.65.65,0,0,0-.33-.07c-.4,0-.66.13-.66.73Z" transform="translate(-10.23 -10.31)"/><path d="M82.66,37.71a.42.42,0,1,1-.41.42A.42.42,0,0,1,82.66,37.71Zm-.34,1.12H83v2.69h-.69Z" transform="translate(-10.23 -10.31)"/><path d="M86.65,40.43H85v0c0,.25.24.45.61.45a1.84,1.84,0,0,0,.86-.22l.21.61a2,2,0,0,1-1.07.27,1.2,1.2,0,0,1-1.33-1.36v-.07c0-1,.48-1.39,1.2-1.39s1.19.4,1.19,1.39ZM85,39.92h1v0a.48.48,0,1,0-1,0Z" transform="translate(-10.23 -10.31)"/><path d="M88,40.69a1.91,1.91,0,0,0,.89.22c.21,0,.49,0,.49-.18s-.25-.22-.5-.26c-.42-.07-1-.2-1-.86s.59-.86,1.15-.86A2.1,2.1,0,0,1,90,39l-.21.62a1.53,1.53,0,0,0-.83-.22c-.23,0-.44.05-.44.17s.28.17.43.2c.77.13,1.1.47,1.1,1,0,.71-.72.81-1.2.81a2.25,2.25,0,0,1-1.1-.27Z" transform="translate(-10.23 -10.31)"/><path d="M93.12,38h.72v2.82H95.4v.67H93.12Z" transform="translate(-10.23 -10.31)"/><path d="M96.44,38h.72v2.82h1.56v.67H96.44Z" transform="translate(-10.23 -10.31)"/><path d="M100.38,39.89c0,.77.36,1,.91,1a1.45,1.45,0,0,0,.88-.29l.27.62a2,2,0,0,1-1.15.34,1.5,1.5,0,0,1-1.63-1.71v-.23a1.5,1.5,0,0,1,1.63-1.72,2.06,2.06,0,0,1,1.15.34l-.27.62a1.74,1.74,0,0,0-.88-.29c-.55,0-.91.28-.91,1Z" transform="translate(-10.23 -10.31)"/></g></g></g></svg></a>
+  <nav aria-label="Main">
+    <button class="menu-button" type="button" popovertarget="menu-links" aria-controls="menu-links" aria-label="Menu"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="bars" d="M3 7H25M3 14H25M3 21H25"/><path class="cross" d="M5 5 23 23M23 5 5 23"/></svg></button> <!-- phones only -->
+    <ul id="menu-links" popover>
+      <li><a href="Case_Studies.html">Case Studies</a></li>
+      <li><a href="https://blog.swapp.solutions">News</a></li>
+      <li><a href="FAQs.html">FAQs</a></li>
+      <li><a href="index.html#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+  <a class="portal" href="https://swapptech-client-portal.hbportal.co/app/">Client Portal</a>
+</header>
+
+<main class="mundry">
+
+<!-- ========== TITLE ==========
+     The big shape is a vessel holding four pieces of one household. Its words are ordinary text. -->
+<section class="mu-title">
+  <div class="mu-words">
+    <p class="mu-name"><img src="images/mundryos/mark.svg" alt="" width="64" height="64">MundryOS</p>
+    <h1>A memory for the whole house</h1>
+    <p>Whose turn it is, what the label lists, what dinner cost last time and what everyone agreed to. MundryOS keeps it in one place, on a computer in your home.</p>
+    <p class="mu-status">Swapp is building it now. A 30-day trial at home comes next.</p>
+    <div class="buttons"><a class="button" href="https://mundryos.com">Visit site</a></div>
+  </div>
+  <div class="mu-vessel">
+    <ul>
+      <li>Your turn<b>Empty the dishwasher</b></li>
+      <li>Large pizza<b class="data">$24.50</b><span class="data">23 Dec 2026</span></li>
+      <li>Quiet hours<b class="data"><span>10 PM</span> <span>to 7 AM</span></b></li>
+      <li>Jar 7, trail mix<b class="data">label lists: peanut</b></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== WHY ========== -->
+<section class="mu-why">
+  <blockquote>“I mainly wanted to use it myself… might as well make it a product”</blockquote>
+  <p>Ola Bamisaiye founded Swapp Technologies, which designs, builds and owns MundryOS. It’s made for people who share a home. There’s no cloud account to make.</p>
+</section>
+
+<!-- ========== CHORES ========== -->
+<section class="mu-chores">
+  <div class="mu-text">
+    <h2>A turn ends when the chore is done</h2>
+    <p>A chart that follows the calendar moves on even when nobody did the work. Here the turn stays put until the work is finished, and whoever did it gets the credit.</p>
+    <p>Need to trade? The other person has to say yes, and you take their next turn in return.</p>
+  </div>
+  <picture><source media="(max-width: 640px)" srcset="images/mundryos/turns-phone.webp" width="716" height="1180"><img class="mu-turns" src="images/mundryos/turns.webp" alt="The Your turns panel in MundryOS. It is Maya’s turn to empty the dishwasher and Sam is next, with buttons to mark it done, skip this time or ask to swap." width="1270" height="988"></picture>
+  <figure>
+    <img src="images/mundryos/tag.webp" alt="The page a dishwasher sticker opens on a phone. It says whose turn it is and has one large Mark done button." width="780" height="680" loading="lazy">
+    <figcaption><b>A sticker on the dishwasher opens its chore.</b> Tapping the sticker never marks it done. A person has to press the button.</figcaption>
+  </figure>
+  <p class="mu-note">The screens on this page are the real app with a made-up household. The people, prices and labels are samples.</p>
+</section>
+
+<!-- ========== PANTRY ========== -->
+<section class="mu-pantry">
+  <img class="mu-phone" src="images/mundryos/guest.webp" alt="The guest view on a phone. Jar 7 holds trail mix, filled 12 December 2026, with a photo of its nutrition label and two tags: label lists peanut, label lists tree nut." width="780" height="1740" loading="lazy">
+  <div class="mu-text">
+    <h2>It shows the label. You decide.</h2>
+    <p>Once food goes into a jar, the box with the ingredients is gone. MundryOS keeps a photo of the original label with the jar, and the date the photo was taken.</p>
+    <p>It repeats what the label lists and stops there. It never tells anyone that a food is fine to eat, and it says so when a jar has no label photo.</p>
+    <p class="mu-choice">That rule shaped the design. There is no green check mark anywhere in MundryOS, because someone with an allergy could read one as a promise.</p>
+    <h3>Guests can look, too</h3>
+    <p>A link or a door sticker opens a small page for visitors, with no account to make, and it expires. This part is built, but it stays switched off until it passes a test on a real guest Wi-Fi network.</p>
+  </div>
+</section>
+
+<!-- ========== PRICES ========== -->
+<section class="mu-prices">
+  <h2>Same pizza, three receipts</h2>
+  <ol>
+    <li><span class="data">21 Jun 2026</span><b class="data">$21.50</b></li>
+    <li><span class="data">23 Sep 2026</span><b class="data">$22.95</b></li>
+    <li><span class="data">23 Dec 2026</span><b class="data">$24.50</b></li>
+  </ol>
+  <div class="mu-proof">
+    <div class="mu-text">
+      <p>Add an order confirmation and MundryOS reads the items and prices. It compares the same item, from the same place, bought the same way, and keeps fees, tax and tip apart.</p>
+      <p>Every price links back to its receipt, so nobody has to take the app’s word for it.</p>
+    </div>
+    <picture><source media="(max-width: 640px)" srcset="images/mundryos/prices-phone.webp" width="716" height="772"><img src="images/mundryos/prices.webp" alt="The food prices page in MundryOS: a large whole pizza from Harbor Brick Pizza at three dates, each with a View receipt link." width="1376" height="604" loading="lazy"></picture>
+  </div>
+</section>
+
+<!-- ========== THE NAME ========== -->
+<section class="mu-mark">
+  <img src="images/mundryos/mark.svg" alt="The MundryOS mark: a dark teal vessel with a rounded top, holding four fitted squares in cyan, two pale blues and coral." width="400" height="400" loading="lazy">
+  <div class="mu-text">
+    <h2>An old word for keeping a household</h2>
+    <p><i>Mund</i> is Old English for the protection a householder owed everyone under the roof. The ending comes from the rooms where the work happens: pantry, laundry.</p>
+    <p>The mark says the same thing. The vessel holds, and the pieces fit. Screens follow it too, with tiles that sit close together like cut parts.</p>
+  </div>
+</section>
+
+<!-- ========== WHERE IT STANDS ========== -->
+<section class="mu-state">
+  <div>
+    <h2>Working now</h2>
+    <ul>
+      <li>Chores with turns, swaps and stickers</li>
+      <li>Pantry jars with label photos</li>
+      <li>Prices from digital food orders</li>
+      <li>House rules, with who has read each version</li>
+      <li>Roommates’ payment QR pictures in one place. MundryOS never holds or moves money.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Still to come</h2>
+    <ul>
+      <li>The 30-day trial at home</li>
+      <li>Guest access on a real guest network</li>
+      <li>Reading photos of paper receipts</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== BUILT WITH ==========
+     One <li> per tool: a logo from images/tools, then the name.
+     Show a logo only where the company allows it, and write the other tools as text. -->
+<section class="built-with" id="built-with">
+  <h2>Built with</h2>
+  <ul>
+    <li><img class="wide" src="images/tools/python.svg" alt="Python" loading="lazy"></li>
+    <li><a href="https://www.djangoproject.com/"><img class="wide" src="images/tools/django.svg" alt="Django" loading="lazy"></a></li>
+    <li><img class="wide" src="images/tools/pytest.svg" alt="pytest" loading="lazy"></li>
+    <li><img src="images/tools/html5.svg" alt="" width="64" height="64">HTML5</li>
+    <li><img src="images/tools/css.svg" alt="" width="64" height="64">CSS</li>
+    <li><img src="images/tools/javascript.svg" alt="" width="64" height="64">JavaScript</li>
+  </ul>
+  <p>Also SQLite, Gunicorn, Docker, Pillow, pypdf and Playwright. The typefaces are Bricolage Grotesque, Instrument Sans and IBM Plex Mono.</p>
+  <p class="credit">HTML5 Logo by W3C. “Python” and the Python logos are trademarks of the Python Software Foundation. The Django logo is a trademark of the Django Software Foundation. pytest logo © Vasily Kuznetsov and others, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. MundryOS isn’t affiliated with or endorsed by the makers of these tools.</p>
+</section>
+
+<!-- ========== NEXT CASE STUDY ========== -->
+<nav class="next next-vsignal" aria-label="More case studies">
+  <a class="next-one" href="versionsignal.html"><span>Next case study</span><b>VersionSignal</b><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M1 1 19 12 1 23Z"/></svg></a>
+  <a class="next-all" href="Case_Studies.html">All case studies</a>
+</nav>
+
+</main>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+  <div>
+    <h2>Work on a solution with Swapp</h2>
+    <p class="ways"><a href="mailto:hello@swapp.solutions">hello@swapp.solutions</a><a href="tel:+14433129832">(443) 312-9832</a></p>
+  </div>
+  <div class="ola">
+    <img src="images/ola.png" alt="Illustration of Ola Bamisaiye" width="198" height="283">
+    <p><b>You’ll work with Ola Bamisaiye,</b> who founded Swapp Technologies and is an AACC Ratcliffe Entrepreneurship Scholar, programmer and problem-solver. <a href="https://www.linkedin.com/in/ola-bamisaiye/">Ola on LinkedIn</a></p>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <nav aria-label="Social and legal">
+    <a href="https://www.instagram.com/swapp_tech_llc/">Instagram</a>
+    <a href="https://www.linkedin.com/company/swapp-technologies-llc/">LinkedIn</a>
+    <a href="https://www.facebook.com/swappTech/">Facebook</a>
+    <a href="https://twitter.com/SwappTechLLC">X</a>
+    <a href="terms.html">Terms</a>
+    <a href="policy.html">Privacy</a>
+  </nav>
+  <p>© 2026 Swapp Technologies LLC. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

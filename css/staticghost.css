@@ -1,0 +1,49 @@
+/* StaticGhost's own look. Only its case study uses this file. */
+.staticghost { --ground: #ffffff; --ink: #0c1829; --deep: #2297c9; --deep-ink: #06121e; --night: #0c1829; --sea: #2f95cb; --ice: #d6f1fb; --head: Inter, sans-serif; --weight: 800; --tight: -.045em; --body: Inter, sans-serif; color: #fff; font-family: var(--body); font-size: 19px; }
+.staticghost h2 { font-size: clamp(36px, 5vw, 76px); }
+
+/* Title: the ship from the logo, on a sea that runs off the page */
+.sg-title { position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 24px clamp(20px, 3vw, 56px); align-items: center; padding-block: clamp(36px, 4vw, 64px) 0; background: linear-gradient(var(--night) calc(100% - 7vw), var(--sea) 0); }
+.sg-title > div { display: grid; justify-items: start; gap: 26px; padding-bottom: 9vw; }
+.sg-title h1 { font-size: clamp(44px, 6.4vw, 104px); line-height: .98; }
+.sg-title p { max-width: 30em; font-size: 22px; }
+.sg-title .button { --ground: #06121e; --ink: #4abbe0; }
+.sg-title .button.outline { background: transparent; color: #fff; }
+.sg-title .button:hover { background: #fff; color: #06121e; }
+.sg-title > img { width: 104%; max-width: none; margin-left: -4%; }
+@media (prefers-reduced-motion: no-preference) {
+  .sg-title > img { animation: bob 6s ease-in-out infinite; transform-origin: 50% 90%; }
+  @keyframes bob { 0%, 100% { transform: rotate(-.8deg); } 50% { transform: rotate(.8deg) translateY(-6px); } }
+}
+
+/* The cargo: containers on a deck */
+.sg-cargo { padding-block: clamp(56px, 7vw, 104px) 0; background: linear-gradient(var(--sea) 40%, #1b6f9f); color: #06121e; }
+.sg-cargo ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: clamp(32px, 4vw, 60px) clamp(0px, 5vw, 90px) 0; }
+.sg-cargo li { padding: 26px 28px 30px; border: 5px solid #06121e; font-size: 18px; line-height: 1.45; background: var(--box, #d3dde2) repeating-linear-gradient(90deg, rgb(6 18 30 / .13) 0 3px, transparent 3px 22px); }
+.sg-cargo li b { display: block; margin-bottom: 8px; font-size: clamp(23px, 2vw, 30px); letter-spacing: -.03em; line-height: 1.1; }
+.sg-cargo li:nth-child(2), .sg-cargo li:nth-child(3) { --box: #68c6e4; }
+.sg-cargo li:nth-child(4) { --box: #fff; }
+.sg-hull { margin-top: 6px; padding: clamp(30px, 4vw, 56px) 14vw clamp(44px, 6vw, 88px); background: #06121e; color: #fff; font-size: clamp(22px, 2.6vw, 38px); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; text-align: center; clip-path: polygon(0 0, 100% 0, 91% 100%, 7% 100%); }
+
+/* The ports */
+.sg-ports { padding-block: clamp(56px, 7vw, 104px); background: #1b6f9f; }
+.sg-ports ul { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
+.sg-ports li { display: flex; align-items: center; gap: 14px; padding: 12px 22px 12px 14px; background: #06121e; font-size: clamp(22px, 2.4vw, 34px); font-weight: 700; letter-spacing: -.03em; }
+.sg-ports li::before { content: ""; width: 0; border: 11px solid transparent; border-left: 18px solid #4abbe0; border-right: 0; }
+
+/* The app */
+.sg-app { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 36px clamp(28px, 5vw, 80px); align-items: center; padding-block: var(--band-space); padding-right: 0; background: var(--night); overflow: hidden; }
+.sg-app > div { display: grid; gap: 20px; }
+.sg-app img { width: 100%; }
+
+/* Open source */
+.sg-open { display: grid; justify-items: start; gap: 24px; padding-block: var(--band-space); background: var(--ice); color: #06121e; }
+.sg-open p { max-width: 34em; font-size: 21px; }
+
+@media (max-width: 1000px) {
+  .sg-title, .sg-app { grid-template-columns: minmax(0, 1fr); }
+  .sg-title > div { padding-bottom: 0; padding-right: 40px; }
+  .sg-title > img { width: 100%; margin: 0; }
+  .sg-cargo ul { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: 0; }
+}
+@media (max-width: 640px) { .sg-cargo ul { grid-template-columns: minmax(0, 1fr); } .sg-hull { padding-inline: 11vw; } }

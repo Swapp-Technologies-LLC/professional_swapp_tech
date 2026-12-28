@@ -1,0 +1,108 @@
+/* MundryOS's own look. Only its case study uses this file.
+   Colors and rules come from the MundryOS design system: no green, no shadows, no gradients,
+   coral only for "label lists", and dates and prices always in IBM Plex Mono.
+   Bricolage 800 and Instrument Sans load in 3-pages.css, because the Case Studies tile uses them too. */
+@font-face { font-family: Bricolage; src: url(../fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Plex Mono"; src: url(../fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+
+.mundry {
+  --petrol: #005363; --cyan: #15cfd3; --ice: #bef4f6; --coral: #ffb1ae; --console: #0d2a30; --paper: #f2fdfd;
+  --kerf: 6px;        /* the thin gap between fitted tiles */
+  --head: Bricolage, sans-serif; --weight: 800; --wide: 100%; --tight: -.03em; --body: "Instrument Sans", sans-serif;
+  color: var(--petrol); background: var(--paper); font-family: var(--body); font-size: 20px;
+}
+.mundry h2 { font-size: clamp(36px, 4.8vw, 76px); }
+.mundry h3 { margin-top: 20px; font: 700 clamp(24px, 2vw, 30px)/1.15 var(--head); letter-spacing: -.02em; }
+.mundry .data { font-family: "Plex Mono", monospace; font-weight: 500; letter-spacing: -.03em; }
+.mu-text { display: grid; gap: 20px; align-content: center; }
+.mu-text p { max-width: 33em; }
+
+/* Title: the vessel stands on the edge of the next block */
+.mu-title { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 32px clamp(28px, 5vw, 88px); align-items: end; padding-block: clamp(36px, 4vw, 64px) 0; background: var(--ice); }
+.mu-words { display: grid; gap: 24px; align-self: center; padding-bottom: clamp(36px, 5vw, 80px); }
+.mu-name { display: flex; align-items: center; gap: 14px; font: 700 30px/1 var(--head); letter-spacing: -.02em; }
+.mu-name img { width: 52px; height: 52px; }
+.mu-title h1 { font-size: clamp(46px, 6.4vw, 108px); line-height: .96; }
+.mu-title p { max-width: 31em; }
+.mu-words > p:nth-of-type(2) { font-size: 22px; }
+.mu-title .mu-status { font-weight: 600; }
+.mu-title .button { background: var(--deep); color: #fff; }
+.mu-title .button:hover { background: var(--ink); box-shadow: none; }
+.mu-vessel { container-type: inline-size; width: 100%; max-width: 720px; justify-self: end; padding: 17% 8% 8%; background: var(--petrol); border-radius: 50% 50% 0 0 / 40% 40% 0 0; }
+.mu-vessel ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--kerf); }
+.mu-vessel li { aspect-ratio: 1; display: flex; flex-direction: column; justify-content: flex-end; padding: 7cqi; border-radius: 20px; background: var(--ice); font-size: clamp(15px, 3.6cqi, 21px); line-height: 1.25; }
+.mu-vessel b { margin-top: 4px; font: 700 clamp(20px, 6.4cqi, 40px)/1.05 var(--head); letter-spacing: -.02em; }
+.mu-vessel b.data { font-family: "Plex Mono", monospace; font-weight: 500; font-size: clamp(18px, 5.6cqi, 36px); letter-spacing: -.06em; }
+.mu-vessel b span { white-space: nowrap; }
+.mu-vessel li:nth-child(1) { background: var(--cyan); color: var(--console); border-top-left-radius: 40%; }
+.mu-vessel li:nth-child(2) { border-top-right-radius: 40%; }
+.mu-vessel li:nth-child(4) { background: var(--coral); }
+@media (prefers-reduced-motion: no-preference) {
+  /* The four pieces close up once, when the page opens */
+  .mu-vessel li { animation: fit .7s cubic-bezier(.2, .8, .2, 1) backwards; }
+  .mu-vessel li:nth-child(1) { --from: -14px -14px; }
+  .mu-vessel li:nth-child(2) { --from: 14px -14px; }
+  .mu-vessel li:nth-child(3) { --from: -14px 14px; }
+  .mu-vessel li:nth-child(4) { --from: 14px 14px; }
+  @keyframes fit { from { translate: var(--from); } }
+}
+
+/* Why */
+.mu-why { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 32px clamp(28px, 5vw, 88px); align-items: end; padding-block: var(--band-space); background: var(--petrol); color: #fff; }
+.mu-why blockquote { font: 700 clamp(34px, 4.6vw, 72px)/1.05 var(--head); letter-spacing: -.03em; text-wrap: balance; }
+
+/* Chores */
+.mu-chores { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(40px, 5vw, 72px) clamp(28px, 5vw, 88px); align-items: center; padding-block: var(--band-space); }
+.mu-turns { width: 100%; border-radius: 20px; }
+.mu-chores figure { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 390px) minmax(0, 1fr); gap: 24px clamp(28px, 4vw, 64px); align-items: center; }
+.mu-chores figure img { width: 100%; max-width: 390px; border: 2px solid var(--petrol); border-radius: 20px; }
+.mu-chores figcaption { max-width: 24em; font-size: clamp(21px, 1.9vw, 27px); line-height: 1.35; }
+
+.mu-note { grid-column: 1 / -1; font-size: 18px; }
+
+/* Pantry */
+.mu-pantry { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px clamp(28px, 6vw, 110px); align-items: center; padding-block: var(--band-space); background: #fff; }
+.mu-phone { width: 100%; max-width: 390px; justify-self: center; border: 2px solid var(--petrol); border-radius: 28px; }
+.mundry .mu-choice { padding: 24px 28px; border-radius: 18px; background: var(--ice); font-size: 22px; line-height: 1.4; }
+
+/* Prices: three fitted tiles, oldest first */
+.mu-prices { padding-block: var(--band-space); background: var(--console); color: #fff; }
+.mu-prices ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--kerf); align-items: end; margin-block: clamp(32px, 4vw, 56px); }
+.mu-prices li { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; padding: clamp(16px, 2vw, 30px); border-radius: 20px; background: var(--ice); color: var(--petrol); min-height: clamp(130px, 14vw, 210px); font-size: clamp(14px, 1.4vw, 20px); }
+.mu-prices li b { font-size: clamp(25px, 5.2vw, 84px); line-height: 1; letter-spacing: -.07em; }
+.mu-prices li:last-child { background: var(--cyan); color: var(--console); }
+.mu-proof { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px clamp(28px, 5vw, 88px); align-items: center; }
+.mu-proof img { width: 100%; border-radius: 20px; }
+
+/* The name */
+.mu-mark { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 32px clamp(28px, 6vw, 110px); align-items: center; padding-block: var(--band-space); background: #fff; }
+.mu-mark > img { width: 100%; max-width: 380px; }
+
+/* Where it stands */
+.mu-state { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--kerf); padding-block: var(--band-space); }
+.mu-state > div { padding: clamp(26px, 3.4vw, 52px); border-radius: 20px; background: var(--petrol); color: #fff; }
+.mu-state > div + div { background: var(--ice); color: var(--petrol); }
+.mu-state h2 { font-size: clamp(32px, 3.4vw, 52px); }
+.mu-state ul { display: grid; gap: 14px; margin-top: 26px; }
+.mu-state li { padding-left: 30px; background: linear-gradient(currentColor, currentColor) 0 .42em / 14px 14px no-repeat; }
+
+@media (max-width: 1000px) {
+  .mu-title, .mu-why, .mu-chores, .mu-proof { grid-template-columns: minmax(0, 1fr); }
+  .mu-words { padding-bottom: 0; }
+  .mu-vessel { justify-self: center; max-width: 600px; }
+}
+@media (max-width: 760px) {
+  .mu-pantry, .mu-mark, .mu-state, .mu-chores figure { grid-template-columns: minmax(0, 1fr); }
+  .mu-pantry .mu-text { order: -1; }
+  .mu-mark > img { width: 180px; }
+}
+@media (max-width: 640px) {
+  .mundry { font-size: 18px; }
+  .mu-vessel { padding: 19% 6% 6%; }
+  .mu-vessel li { padding: 5cqi; border-radius: 16px; font-size: 4.2cqi; }
+  .mu-vessel b { font-size: 6cqi; }
+  .mu-vessel b.data { font-size: 5.6cqi; }
+  .mu-prices ol { grid-template-columns: minmax(0, 1fr); }
+  .mu-prices li { flex-direction: row; align-items: baseline; min-height: 0; padding: 20px; font-size: 16px; }
+  .mu-prices li b { font-size: 34px; }
+}

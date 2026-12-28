@@ -1,0 +1,125 @@
+/* VersionSignal's own look. Only its case study uses this file.
+   Colors and rules come from the VersionSignal design system: no gradients, glows or glass,
+   amber only for a version that moved, and versions and times always in IBM Plex Mono. */
+/* IBM Plex Sans loads in 3-pages.css, because the Case Studies tile uses it too. */
+@font-face { font-family: "Plex Mono"; src: url(../fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+
+.vsignal {
+  --night: #0b0f19; --panel: #0e1420; --light: #e6eaf2; --soft: #a3afc2; --cyan: #22d3ee; --paper: #f7f9fc; --amber: #fbbf24; --rule: #56657c;
+  --head: "Plex Sans", Arial, sans-serif; --weight: 700; --wide: 100%; --tight: -.03em; --body: "Plex Sans", Arial, sans-serif;
+  color: var(--light); background: var(--night); font-family: var(--body); font-size: 20px;
+}
+.vsignal > section { padding-block: var(--band-space); }
+.vsignal h2 { font-size: clamp(36px, 4.6vw, 72px); line-height: 1.03; text-wrap: balance; }
+.vs-text { display: grid; gap: 20px; align-content: center; }
+.vs-text p { max-width: 33em; }
+.vsignal .vs-note { font-size: 18px; color: var(--soft); }
+
+/* Title: the pipe runs in from the left edge and the parcel drops beside the words */
+.vsignal > .vs-title { --tap: clamp(300px, 40vw, 620px); position: relative; overflow: hidden; padding-top: calc(var(--tap) * .06); padding-bottom: clamp(44px, 5vw, 80px); }
+.vs-tap { position: absolute; right: var(--gutter); top: calc(var(--tap) * .06); width: var(--tap); height: var(--tap); overflow: visible; }
+.vs-tap .ink { fill: var(--light); }
+.vs-tap .parcel { fill: var(--cyan); }
+.vs-words { position: relative; display: grid; gap: 22px; max-width: calc(100% - var(--tap) * .36); padding-top: calc(var(--tap) * .48 + clamp(28px, 3.4vw, 56px)); }
+.vs-name { font-size: 30px; font-weight: 700; letter-spacing: -.02em; line-height: 1; }
+.vs-title h1 { max-width: 13em; font-size: clamp(42px, 5.4vw, 88px); line-height: 1; text-wrap: balance; }
+.vs-words p { max-width: 32em; }
+.vs-words > p:nth-of-type(2) { font-size: 22px; }
+.vs-title .vs-status { font-weight: 600; color: var(--cyan); }
+@media (prefers-reduced-motion: no-preference) {
+  /* One parcel drops, once, when the page opens */
+  .vs-tap .parcel { animation: drip 1s .5s cubic-bezier(.5, 0, .3, 1.25) backwards; }
+  @keyframes drip { from { transform: translateY(-38px); } }
+}
+
+/* Why */
+.vs-why { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 32px clamp(28px, 5vw, 88px); align-items: center; background: var(--cyan); color: var(--night); }
+.vs-gap { display: grid; gap: 26px; }
+.vs-gap li { padding-block: 14px; border-top: 2px solid; font-size: clamp(21px, 1.8vw, 26px); font-weight: 600; line-height: 1.25; }
+
+/* The app */
+.vs-app { display: grid; gap: clamp(32px, 4vw, 56px); }
+.vs-app .vs-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px clamp(28px, 5vw, 88px); align-items: start; }
+.vs-app h2 { grid-row: span 2; }
+.vs-app img { width: 100%; max-width: 1195px; margin-inline: auto; border: 1px solid var(--rule); border-radius: 10px; }
+.vs-app .vs-note { width: 100%; max-width: 1195px; margin: -16px auto 0; }
+
+/* A check */
+.vs-check { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 40px clamp(28px, 5vw, 88px); align-items: center; background: #060910; }
+.vs-check ol { font: 500 clamp(15px, 1.35vw, 20px)/1.3 "Plex Mono", monospace; letter-spacing: -.02em; color: var(--soft); }
+.vs-check li { display: grid; grid-template-columns: 4em auto minmax(0, 1fr); gap: clamp(10px, 1.6vw, 24px); align-items: baseline; padding-block: 18px; border-bottom: 1px solid var(--rule); }
+.vs-check b { font-size: clamp(40px, 5.4vw, 88px); font-weight: 500; line-height: 1; letter-spacing: -.07em; }
+.vs-check .moved { color: var(--amber); }
+
+/* The logo */
+.vs-logo { display: grid; gap: clamp(36px, 4.5vw, 64px); background: var(--paper); color: var(--night); }
+.vs-states { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 5vw, 88px); }
+.vs-states img { width: 100%; max-width: 330px; height: auto; }
+.vs-states b { display: block; margin-top: 18px; padding-top: 14px; border-top: 2px solid; font-size: clamp(17px, 1.8vw, 26px); line-height: 1.2; }
+.vs-how { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px clamp(28px, 5vw, 88px); }
+.vs-how a { font-weight: 600; }
+
+/* The ones we didn't pick. The drawings carry this ground color inside them, so change both together. */
+.vs-unpicked { display: grid; gap: clamp(36px, 4.5vw, 64px); background: #e6eaf2; color: var(--night); }
+.vs-unpicked .vs-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px clamp(28px, 5vw, 88px); align-items: start; }
+.vs-unpicked ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 36px clamp(20px, 3vw, 48px); }
+.vs-unpicked li { font-size: 18px; line-height: 1.35; }
+.vs-unpicked img { width: 100%; max-width: 200px; height: auto; }
+.vs-unpicked b { display: block; margin: 18px 0 4px; font-size: 20px; line-height: 1.2; }
+
+/* Waiting */
+.vs-waits { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 36px clamp(28px, 5vw, 88px); align-items: center; }
+.vs-waits ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.vs-waits li { color: var(--soft); font-size: 18px; }
+.vs-waits img { width: 112px; height: 112px; }
+.vs-waits b { display: block; margin-top: 18px; color: var(--light); font-size: 21px; }
+
+/* The report */
+.vs-report { display: grid; gap: clamp(32px, 4vw, 56px); border-top: 1px solid var(--rule); }
+.vs-report .vs-text { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 16px clamp(28px, 5vw, 88px); align-items: start; }
+.vs-report h2 { grid-row: span 2; }
+.vs-mail { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-inline: calc(var(--gutter) * -1); margin-bottom: calc(var(--band-space) * -1); }
+.vs-mail img { width: 100%; height: auto; }
+
+/* The website: the ground matches the picture's own */
+.vs-site { display: grid; gap: clamp(24px, 3vw, 44px); background: #0e1420; }
+.vs-site .vs-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 16px clamp(28px, 5vw, 88px); align-items: start; }
+.vs-site h2 { grid-row: span 2; }
+.vs-site img { width: 100%; max-width: 1240px; height: auto; margin-inline: auto; }
+
+/* Our own use */
+.vs-own { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px clamp(28px, 5vw, 88px); align-items: center; background: var(--cyan); color: var(--night); }
+.vs-sixty { font-size: 22px; font-weight: 600; }
+.vs-sixty b { display: block; font: 500 clamp(150px, 25vw, 400px)/.8 "Plex Mono", monospace; letter-spacing: -.1em; margin: 0 0 .1em -.04em; }
+
+/* Where it stands */
+.vs-state { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px clamp(28px, 5vw, 88px); }
+.vs-state h2 { font-size: clamp(32px, 3.4vw, 52px); }
+.vs-state ul { margin-top: 24px; }
+.vs-state li { padding-block: 14px; border-top: 1px solid var(--rule); }
+
+@media (max-width: 1000px) {
+  .vs-unpicked ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .vs-why, .vs-check, .vs-waits, .vs-own, .vs-app .vs-text, .vs-report .vs-text, .vs-site .vs-text, .vs-unpicked .vs-text { grid-template-columns: minmax(0, 1fr); }
+  .vs-app h2, .vs-report h2, .vs-site h2 { grid-row: auto; }
+  .vs-how { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .vs-unpicked ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .vsignal { font-size: 18px; }
+  .vsignal > .vs-title { --tap: 270px; }
+  .vs-words { max-width: none; padding-top: calc(var(--tap) * 1.06); }
+  .vs-name { position: absolute; top: calc(var(--tap) * .7); }
+  .vs-title h1 { font-size: 40px; }
+  .vs-words > p:nth-of-type(2) { font-size: 20px; }
+  .vs-app img { max-width: 390px; }
+  .vs-app .vs-note { max-width: 390px; }
+  .vs-site picture { margin-inline: calc(var(--gutter) * -1); }
+  .vs-site img { max-width: 430px; }
+  .vs-how, .vs-state, .vs-mail { grid-template-columns: minmax(0, 1fr); }
+  .vs-states { gap: 16px; }
+  .vs-waits ul { grid-template-columns: minmax(0, 1fr); }
+  .vs-waits li { display: grid; grid-template-columns: 84px minmax(0, 1fr); column-gap: 20px; }
+  .vs-waits img { width: 84px; height: 84px; grid-row: span 2; }
+  .vs-waits b { margin-top: 8px; align-self: end; }
+}

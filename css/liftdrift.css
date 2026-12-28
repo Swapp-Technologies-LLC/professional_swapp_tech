@@ -1,0 +1,116 @@
+/* LiftDrift's own look. Only its case study uses this file.
+   Colors and type come from the LiftDrift design tokens: brushed metal, Barlow,
+   flame orange for lift and azure for drift.
+   Barlow itself loads in 3-pages.css, because the Case Studies tile uses it too. */
+
+.liftdrift {
+  --metal: #10110f; --plate: #1c1e21; --light: #ecebe6; --soft: #b0b0a8; --flame: #f5a524; --azure: #4abbe0; --paper: #f4f4f4; --dark: #282124; --rule: #55564f;
+  --head: Barlow, Arial, sans-serif; --weight: 700; --wide: 100%; --tight: -.025em; --body: Barlow, Arial, sans-serif;
+  color: var(--light); background: var(--metal); font-family: var(--body); font-size: 21px;
+}
+.liftdrift > section { padding-block: var(--band-space); }
+.liftdrift h2 { font-size: clamp(38px, 5vw, 78px); line-height: 1; text-wrap: balance; }
+.ld-text { display: grid; gap: 20px; align-content: center; }
+.ld-text p { max-width: 33em; }
+.ld-keep { white-space: nowrap; }
+.liftdrift .ld-note { font-size: 18px; color: var(--soft); }
+.liftdrift .ld-note.on-paper { color: #595959; }
+
+/* Title: the wordmark is the flight. The flame climbs, then the parachute drifts down. */
+.liftdrift > .ld-title { overflow: hidden; padding-top: clamp(16px, 2vw, 32px); background: #1e201d url(../images/liftdrift/metal-brushed.svg) center / cover; border-bottom: 6px solid var(--flame); }
+.ld-flight { display: block; width: 100%; max-width: 1500px; height: auto; margin-inline: auto; overflow: visible; }
+.ld-words { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px clamp(28px, 5vw, 88px); align-items: start; margin-top: clamp(20px, 3vw, 48px); }
+.ld-title h1 { font-size: clamp(44px, 6.4vw, 104px); line-height: .95; text-wrap: balance; }
+.ld-words div { display: grid; gap: 18px; }
+.ld-words p { max-width: 30em; font-size: 23px; }
+.ld-title .ld-status { font-size: 21px; font-weight: 600; color: var(--flame); }
+.ld-climb { fill: none; stroke: #fff; stroke-width: 44; }
+@media (prefers-reduced-motion: no-preference) {
+  /* One flight, once, when the page opens */
+  .ld-climb { stroke-dasharray: 100; animation: climb 1.3s .3s cubic-bezier(.3, 0, .3, 1) backwards; }
+  .ld-drift { animation: drift 1.6s 1.6s linear backwards; }
+  .ld-top { animation: appear .2s 1.5s backwards; }
+  .ld-chute { animation: land 1.2s 2.7s ease-out backwards; }
+  @keyframes climb { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+  @keyframes drift { from { transform: scaleX(0); } }
+  @keyframes appear { from { opacity: 0; } }
+  @keyframes land { from { opacity: 0; transform: translate(-34px, -13px); } }
+}
+
+/* Why */
+.ld-why { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px clamp(28px, 5vw, 88px); align-items: center; background: var(--flame); color: var(--metal); }
+.liftdrift .ld-why h2 { font-size: clamp(42px, 6.4vw, 104px); line-height: .95; }
+
+/* The queue */
+.ld-queue { display: grid; gap: clamp(32px, 4vw, 56px); background: var(--paper); color: var(--dark); }
+.ld-queue .ld-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px clamp(28px, 5vw, 88px); align-items: start; }
+.ld-queue h2 { grid-row: span 2; }
+.ld-queue picture { display: block; width: 100%; max-width: 1200px; margin-inline: auto; }
+.ld-queue img { width: 100%; border: 2px solid var(--dark); }
+.ld-queue .ld-note { width: 100%; max-width: 1200px; margin: -16px auto 0; }
+
+/* Help */
+.ld-help { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 40px clamp(28px, 5vw, 88px); align-items: center; background: var(--plate); }
+.ld-help .form { width: 100%; max-width: 390px; justify-self: center; }
+.ld-help .urgent { display: block; margin-top: 16px; }
+.ld-help .urgent img { width: 100%; }
+
+/* What it refuses */
+.ld-refuse { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px clamp(28px, 5vw, 88px); align-items: center; }
+.ld-refuse ul { font-size: clamp(72px, 12.5vw, 200px); font-weight: 700; line-height: .92; letter-spacing: -.045em; color: #8d8e85; }
+.ld-refuse s { text-decoration-color: var(--flame); text-decoration-thickness: .07em; }
+
+/* Power */
+.ld-power { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px clamp(28px, 5vw, 88px); align-items: center; background: var(--azure); color: var(--metal); }
+.ld-count { font-size: 24px; font-weight: 600; line-height: 1.25; }
+.ld-count b { display: block; margin: 0 0 .06em -.04em; font-size: clamp(170px, 27vw, 430px); line-height: .76; letter-spacing: -.07em; }
+
+/* The logo */
+.ld-logo { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 40px clamp(28px, 5vw, 88px); align-items: center; }
+.ld-mark { width: 100%; max-width: 360px; height: auto; justify-self: center; }
+.ld-logo figure { display: grid; gap: 14px; justify-items: start; margin-top: 20px; padding-top: 28px; border-top: 1px solid var(--rule); }
+.ld-logo figure img { width: min(100%, 380px); }
+
+/* Logos that weren't chosen */
+.ld-unused { display: grid; gap: clamp(36px, 4.5vw, 64px); background: var(--plate); }
+.ld-unused .ld-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 16px clamp(28px, 5vw, 88px); align-items: center; }
+.ld-unused ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px clamp(24px, 4vw, 72px); }
+.ld-unused li { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 10px; color: var(--soft); }
+.ld-unused img { width: 100%; align-self: end; margin-bottom: 12px; }
+.ld-unused b { padding-top: 16px; border-top: 2px solid var(--rule); color: var(--light); font-size: 24px; line-height: 1.2; }
+
+/* Patches */
+.ld-patches { display: grid; gap: clamp(32px, 4vw, 56px); background: var(--paper); color: var(--dark); }
+.ld-patches .ld-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 16px clamp(28px, 5vw, 88px); align-items: start; }
+.ld-patches h2 { grid-row: span 2; }
+.ld-patches ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 4vw, 72px); }
+.ld-patches img { width: 100%; }
+.ld-patches li { font-size: clamp(17px, 1.8vw, 26px); font-weight: 600; line-height: 1.2; text-align: center; }
+.ld-patches li img { margin-bottom: 18px; }
+
+/* Where it stands */
+.ld-state { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 40px clamp(28px, 5vw, 88px); }
+.liftdrift .ld-state h2 { font-size: clamp(32px, 3.6vw, 56px); }
+.ld-state ul { margin-top: 24px; }
+.ld-state li { padding-block: 14px; border-top: 2px solid var(--flame); }
+.ld-state div + div li { border-top: 2px dashed var(--azure); }
+
+@media (max-width: 1000px) {
+  .ld-words, .ld-why, .ld-refuse, .ld-power, .ld-queue .ld-text, .ld-unused .ld-text, .ld-patches .ld-text { grid-template-columns: minmax(0, 1fr); }
+  .ld-queue h2, .ld-patches h2 { grid-row: auto; }
+}
+@media (max-width: 760px) {
+  .liftdrift { font-size: 19px; }
+  .ld-words p { font-size: 20px; }
+  .ld-help, .ld-logo, .ld-state { grid-template-columns: minmax(0, 1fr); }
+  .ld-unused ul { grid-template-columns: minmax(0, 1fr); }
+  .ld-unused img { max-width: 360px; }
+  .ld-help .ld-text { order: -1; }
+  .ld-mark { max-width: 220px; justify-self: start; }
+}
+@media (max-width: 640px) {
+  .ld-queue picture, .ld-queue .ld-note { max-width: 390px; }
+}
+
+/* Tool logos that already spell out the name. Never recolor or stretch them. */
+.built-with .wide { width: auto; height: 58px; }

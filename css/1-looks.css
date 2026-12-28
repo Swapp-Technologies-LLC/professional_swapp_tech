@@ -1,0 +1,61 @@
+/* THE LOOKS. Each look is one block of names below.
+   --ground / --ink       the main color and its words
+   --deep / --deep-ink    the second color and its words
+   --pop                  arrows, lines and dots on the second color
+   --head, --body         headline and text fonts
+   To add a look: copy a block, add a button in the swap bar and a picture in the hero. */
+
+@font-face { font-family: Archivo; src: url(../fonts/archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: Poppins; src: url(../fonts/poppins-400.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Poppins; src: url(../fonts/poppins-800.woff2) format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Lilita One"; src: url(../fonts/lilita-one.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: Nunito; src: url(../fonts/nunito.woff2) format("woff2"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: Inter; src: url(../fonts/inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Fraunces; src: url(../fonts/fraunces.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+
+/* Swapp */
+:root {
+  color-scheme: light;
+  --ground: #4abbe0; --ink: #0d1a22;
+  --deep: #0d1a22;   --deep-ink: #ffffff; --pop: #4abbe0;
+  --head: Archivo, "Arial Black", sans-serif; --weight: 800; --wide: 112%; --tight: -.035em; --scale: 1;
+  --body: Archivo, Arial, sans-serif;
+  --link: #0b6596;    /* links on white or pale backgrounds only */
+  --quiet: #4a5a64;   /* small gray text on white */
+}
+/* Agape Youth Center */
+:root:has(#look-agape:checked) {
+  --ground: #ffffff; --ink: #1d1a1b;
+  --deep: #2e439a;   --deep-ink: #ffffff; --pop: #ffe500;
+  --head: Poppins, sans-serif; --weight: 800; --wide: 100%; --tight: -.035em; --scale: .87;
+  --body: Poppins, sans-serif;
+}
+/* Fragile-ish */
+:root:has(#look-fragile:checked) {
+  --ground: #1c6b5f; --ink: #ffffff;
+  --deep: #ffd25e;   --deep-ink: #2a1d18; --pop: #d23f2a;
+  --head: "Lilita One", "Arial Black", sans-serif; --weight: 400; --wide: 100%; --tight: 0em; --scale: 1.06;
+  --body: Nunito, sans-serif;
+}
+/* StaticGhost */
+:root:has(#look-staticghost:checked) {
+  --ground: #0c1829; --ink: #ffffff;
+  --deep: #2297c9;   --deep-ink: #06121e; --pop: #06121e;
+  --head: Inter, sans-serif; --weight: 800; --wide: 100%; --tight: -.045em; --scale: 1;
+  --body: Inter, sans-serif;
+}
+/* Tips by OB */
+:root:has(#look-tips:checked) {
+  --ground: #efeeea; --ink: #16130f;
+  --deep: #f15a24;   --deep-ink: #16130f; --pop: #16130f;
+  --head: Fraunces, Georgia, serif; --weight: 800; --wide: 100%; --tight: -.025em; --scale: 1.02;
+  --body: Fraunces, Georgia, serif;
+}
+
+/* Show the words and picture that belong to the chosen look */
+[class*="for-"] { display: none; }
+:root:has(#look-swapp:checked) .for-swapp,
+:root:has(#look-agape:checked) .for-agape,
+:root:has(#look-fragile:checked) .for-fragile,
+:root:has(#look-staticghost:checked) .for-staticghost,
+:root:has(#look-tips:checked) .for-tips { display: block; }

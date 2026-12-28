@@ -1,0 +1,100 @@
+/* Agape Youth Center's own look. Only the Agape case study uses this file.
+   Swapp's menu, contact and footer stay the same. */
+
+@font-face { font-family: "Crimson Text"; src: url(../fonts/crimson-text-latin-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+
+.agape {
+  --ground: #ffffff; --ink: #1d1a1b;   /* the buttons */
+  /* From Agape's logo and website */
+  --ag-blue: #2d4198;        /* the bar under the logo: keep it the same as the picture */
+  --ag-red: #a31d21;
+  --ag-yellow: #ffe500;
+  --ag-black: #1d1a1b;
+  --ag-font: "Poppins", "Century Gothic", sans-serif;
+  --ag-script: "Crimson Text", Georgia, serif;
+  --top: clamp(64px, 8vw, 120px);
+  font-family: var(--ag-font);
+  font-size: 18px;
+  color: var(--ag-black);
+}
+.agape h1, .agape h2 { font-family: var(--ag-font); font-weight: 800; color: inherit; letter-spacing: -.025em; text-wrap: balance; }
+.agape h2 { font-size: clamp(30px, 4.2vw, 56px); line-height: 1.08; }
+.agape p { line-height: 1.6; }
+.agape .button { font-family: var(--ag-font); }
+
+/* ---------- Title ---------- */
+.ag-title { background: #fff; padding: clamp(44px, 6vw, 84px) var(--gutter) 0; }
+.ag-title-words { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px clamp(28px, 5vw, 80px); align-items: start; }
+.ag-title h1 { font-size: clamp(36px, 5vw, 68px); line-height: 1.04; }
+.ag-title .buttons { margin-top: 24px; }
+.ag-logo { display: block; width: 100%; height: auto; margin-top: clamp(36px, 5vw, 72px); }
+
+/* ---------- The six rooms ---------- */
+.ag-rooms { position: relative; background: var(--ag-blue); color: #fff; padding: clamp(40px, 5vw, 72px) var(--gutter) calc(var(--top) + 12vw); }
+.ag-rooms .ag-motto { font-family: var(--ag-script); font-style: italic; font-size: clamp(27px, 3.3vw, 44px); line-height: 1.2; }
+.ag-rooms h2 { margin-top: clamp(40px, 5vw, 72px); }
+.ag-rooms ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 32px 20px; margin: 40px 0 0; padding: 0; list-style: none; }
+.ag-rooms li { font-size: 17px; line-height: 1.45; }
+.ag-rooms b { display: block; margin-bottom: 4px; font-size: 20px; line-height: 1.25; }
+.ag-window { --across: 6; position: relative; display: block; aspect-ratio: 200 / 400; margin-bottom: 20px; background: #fff;
+  clip-path: polygon(0.0% 35.7%, 0.7% 31.0%, 2.9% 26.4%, 6.3% 22.0%, 11.0% 17.7%, 16.8% 13.6%, 23.7% 9.8%, 31.6% 6.2%, 40.4% 2.9%, 50.0% 0.0%, 59.6% 2.9%, 68.4% 6.2%, 76.3% 9.8%, 83.2% 13.6%, 89.0% 17.7%, 93.7% 22.0%, 97.1% 26.4%, 99.3% 31.0%, 100.0% 35.7%, 100.0% 100.0%, 0.0% 100.0%); }
+.ag-window::before, .ag-window::after { content: ""; position: absolute; inset: 0; }
+.ag-window::before { background: url(../images/agape/ribbons.svg) calc(var(--n) * 100% / (var(--across) - 1)) 50% / calc(var(--across) * 100%) 86% no-repeat; }
+.ag-window::after { background: url(../images/agape/window-bars.svg) center / 100% 100% no-repeat; }
+.ag-rooms li:nth-child(1) { --n: 0; }
+.ag-rooms li:nth-child(2) { --n: 1; }
+.ag-rooms li:nth-child(3) { --n: 2; }
+.ag-rooms li:nth-child(4) { --n: 3; }
+.ag-rooms li:nth-child(5) { --n: 4; }
+.ag-rooms li:nth-child(6) { --n: 5; }
+
+/* The ribbons that cross from the blue section into the white one */
+.ag-ribbons { position: absolute; z-index: 1; left: 0; right: 0; bottom: -11vw; height: 22vw; pointer-events: none; }
+.ag-ribbons::before { content: ""; position: absolute; inset: 0; background: url(../images/agape/ribbons.svg) center / 100% 100% no-repeat; }
+
+/* When they're first scrolled to, the ribbons run through the six windows from
+   left to right, then across the page. js/play-once.js sets the two classes. */
+.waiting .ag-window::before, .ag-ribbons.waiting::before { clip-path: inset(0 100% 0 0); }
+.playing .ag-window::before { animation: ag-run .42s linear backwards; }
+.playing li:nth-child(2) .ag-window::before { animation-delay: .42s; }
+.playing li:nth-child(3) .ag-window::before { animation-delay: .84s; }
+.playing li:nth-child(4) .ag-window::before { animation-delay: 1.26s; }
+.playing li:nth-child(5) .ag-window::before { animation-delay: 1.68s; }
+.playing li:nth-child(6) .ag-window::before { animation-delay: 2.1s; }
+.ag-ribbons.playing::before { animation: ag-run 1.8s cubic-bezier(.4, 0, .3, 1) backwards; }
+@keyframes ag-run { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+
+/* ---------- The website ---------- */
+.ag-site { background: #fff; padding: calc(var(--top) + 9vw) var(--gutter) var(--top); }
+.ag-site .inside { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 36px clamp(28px, 5vw, 80px); align-items: center; }
+.ag-site img { width: 100%; height: auto; border: 1px solid #d3d3d3; }
+.ag-site p { margin-top: 20px; max-width: 48ch; }
+
+/* ---------- Ways to help ---------- */
+.ag-help { background: var(--ag-yellow); padding: var(--top) var(--gutter); }
+.ag-help dl { margin: clamp(28px, 4vw, 52px) 0 0; }
+.ag-help dl > div { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 4px clamp(28px, 5vw, 80px); align-items: center; padding-block: 14px; border-top: 4px solid var(--ag-black); }
+.ag-help dt { font-size: clamp(44px, 7.4vw, 104px); font-weight: 800; line-height: 1.05; letter-spacing: -.035em; }
+.ag-help dd { margin: 0; font-size: 21px; line-height: 1.45; }
+.ag-help .inside > p { padding-top: 24px; border-top: 4px solid var(--ag-black); max-width: none; }
+
+/* ---------- Tablets and phones ---------- */
+@media (max-width: 900px) {
+  .ag-title-words, .ag-site .inside, .ag-help dl > div { grid-template-columns: minmax(0, 1fr); }
+  .ag-rooms ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ag-window { --across: 3; }
+  .ag-rooms li:nth-child(4) { --n: 0; }
+  .ag-rooms li:nth-child(5) { --n: 1; }
+  .ag-rooms li:nth-child(6) { --n: 2; }
+}
+@media (max-width: 640px) {
+  .agape { font-size: 17px; }
+  .ag-title { padding-inline: 0; }
+  .ag-title-words { padding-inline: var(--gutter); }
+  .ag-rooms ul { gap: 28px 12px; }
+  .ag-rooms li { font-size: 16px; }
+  .ag-rooms b { font-size: 17px; }
+  .ag-rooms { padding-bottom: calc(var(--top) + 26vw); }
+  .ag-ribbons { height: 44vw; bottom: -22vw; }
+  .ag-site { padding-top: calc(var(--top) + 18vw); }
+}
