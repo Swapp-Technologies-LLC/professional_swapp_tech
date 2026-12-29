@@ -38,15 +38,15 @@ section, .menu, .footer { padding-inline: max(20px, 4vw); }
 .hero { position: relative; display: grid; align-items: center; min-height: max(600px, calc(100svh - 68px)); margin-top: -86px; padding-block: 120px 56px; overflow: hidden; }
 .hero-words { position: relative; z-index: 1; display: grid; justify-items: start; gap: 24px; max-width: min(62vw, 1000px); }
 .hero h1 { font-size: calc(clamp(42px, 6.5vw, 112px) * var(--scale)); line-height: .97; }
-.hero p { font-size: 23px; line-height: 1.4; max-width: 32em; }
-.hero .notes p { font-size: 19px; max-width: 36em; }
+.hero p { font-size: 23px; line-height: 1.4; max-width: min(32em, 47vw); }   /* 47vw stops the lines before the pictures and shapes on the right */
+.hero .notes p { font-size: 19px; max-width: min(36em, 47vw); }
 .hero .notes a { font-weight: 700; white-space: nowrap; }
 .art { position: absolute; }
 .art img, .art svg { display: block; }
 .art.for-swapp { inset: 0 0 0 auto; width: 52vw; }
 .art.for-swapp svg { width: 100%; height: 100%; max-width: none; }
 /* Agape and Tips by OB sit inside the triangle from Swapp's logo */
-.art.for-agape, .art.for-tips { inset: 92px 0 0 auto; width: 47vw; clip-path: polygon(0 48%, 100% 0, 100% 108%); }
+.art.for-agape, .art.for-tips { inset: 92px 0 0 auto; width: 41vw; clip-path: polygon(0 48%, 100% 0, 100% 108%); }
 .art.for-agape { background: #2e439a; }
 .art.for-agape img { position: absolute; inset: 14% 0 14% -30%; width: 130%; height: 72%; max-width: none; }
 .art.for-staticghost { left: 66vw; top: 50%; width: 62vw; translate: 0 -50%; }
@@ -167,8 +167,8 @@ section, .menu, .footer { padding-inline: max(20px, 4vw); }
   .hero h1 { font-size: calc(clamp(42px, 8vw, 80px) * var(--scale)); }
   .hero { align-items: start; min-height: calc(100svh - 178px); margin-top: 0; padding-block: 28px 300px; }
   .hero-words { max-width: none; gap: 18px; }
-  .hero p { font-size: 20px; }
-  .hero .notes p { font-size: 18px; }
+  .hero p { font-size: 20px; max-width: 32em; }
+  .hero .notes p { font-size: 18px; max-width: 36em; }
   .art.for-swapp { inset: auto 0 0 14vw; width: auto; height: 280px; }
   .art.for-agape, .art.for-tips { inset: auto 0 0 10vw; width: auto; height: 280px; }
   .art.for-staticghost { top: auto; bottom: -40px; left: 20px; width: 460px; translate: none; }
