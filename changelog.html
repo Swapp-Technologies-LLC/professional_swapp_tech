@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Code by OB changelog case study | Swapp Technologies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How a page of code changes was written so that anyone can follow it.">
+  <link rel="canonical" href="https://www.swapp.solutions/changelog.html">
+  <meta property="og:title" content="Code by OB changelog case study | Swapp Technologies">
+  <meta property="og:description" content="How a page of code changes was written so that anyone can follow it.">
+  <meta property="og:url" content="https://www.swapp.solutions/changelog.html">
+  <meta property="og:image" content="https://www.swapp.solutions/images/site/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#4abbe0">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/1-looks.css"> <!-- colors and fonts -->
+  <link rel="stylesheet" href="css/2-blocks.css"> <!-- menu, homepage blocks, contact and footer -->
+  <link rel="stylesheet" href="css/3-pages.css"> <!-- case studies and the other inside pages -->
+  <link rel="stylesheet" href="css/changelog.css"> <!-- the site’s own look, used only on this page -->
+  <script defer src="js/menu.js"></script> <!-- closes the phone menu after a tap on a link -->
+</head>
+<body>
+<!-- ========== MENU ========== -->
+<header class="menu">
+  <a class="logo" href="index.html" aria-label="Swapp Technologies, home"><svg class="swapp-logo" fill="currentColor" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 123.47 37.08"><g><g><path d="M10.23,28.67v.49a3.27,3.27,0,0,0,1.85,2.41L39.18,47.15l.1,0a5,5,0,0,0,1.39.21,3.27,3.27,0,0,0,1.85-.54,4.4,4.4,0,0,0,1.7-2.94V13.79a4.4,4.4,0,0,0-1.7-2.94,3.74,3.74,0,0,0-3.24-.32l-.1,0-.09,0-27,15.52a3.27,3.27,0,0,0-1.85,2.41Zm1.76.08a1.56,1.56,0,0,1,.84-1l.09-.05L39.87,12.19a2,2,0,0,1,1.67.12A2.61,2.61,0,0,1,42.46,14v14.2H35.91a2.24,2.24,0,1,0,0,1.41h6.55V43.75a2.59,2.59,0,0,1-.92,1.64,2,2,0,0,1-1.67.12L12.88,30l-.05,0A1.53,1.53,0,0,1,12,29ZM33.78,30a1.19,1.19,0,0,1,0-2.38,1.19,1.19,0,0,1,0,2.38Z" transform="translate(-10.23 -10.31)"/><path d="M16,28.85a1.88,1.88,0,0,0,1,1.65L38.3,42.79a1.88,1.88,0,0,0,1.91,0,1.9,1.9,0,0,0,.95-1.65V32.08H37.68l-2.14,2.14H30.61a1.42,1.42,0,1,0,0,.7h5.23L38,32.78h2.48v8.36a1.2,1.2,0,0,1-1.8,1L17.28,29.89a1.18,1.18,0,0,1-.55-.69h9.41a2.07,2.07,0,1,0,0-.7H16.73a1.21,1.21,0,0,1,.55-.69L38.65,15.52a1.22,1.22,0,0,1,1.2,0,1.19,1.19,0,0,1,.6,1V25.3H38l-2.3-2.48h-5a1.4,1.4,0,0,0-1.37-1.09,1.42,1.42,0,1,0,0,2.83,1.41,1.41,0,0,0,1.36-1h4.74L37.64,26h3.52V16.56a1.91,1.91,0,0,0-2.86-1.65L16.93,27.2A1.88,1.88,0,0,0,16,28.85Zm14-5.7a.71.71,0,1,1-.71-.72A.71.71,0,0,1,30,23.15Zm-3.14,5.7a1.37,1.37,0,1,1,1.37,1.37A1.36,1.36,0,0,1,26.81,28.85ZM30,34.56a.71.71,0,1,1-.71-.72A.71.71,0,0,1,30,34.56Z" transform="translate(-10.23 -10.31)"/></g><g><g><path d="M52.43,30.21a11.82,11.82,0,0,0,6,1.5c2.11,0,3.47-.64,3.47-1.78,0-1.39-1.33-1.94-3.86-2.5-2.8-.72-6.46-2-6.46-6.05S55,16.25,58.4,16.25A13.54,13.54,0,0,1,65.45,18L64,21.19a10.45,10.45,0,0,0-5.61-1.47c-1.63,0-3.11.41-3.11,1.66,0,1.58,2.25,1.92,3.45,2.31,4.6,1.24,6.88,2.8,6.88,6.24,0,4.53-4.22,5.25-7.22,5.25A15.09,15.09,0,0,1,51,33.37Z" transform="translate(-10.23 -10.31)"/><path d="M73.17,30.07,76,20.85h3.75l2.8,9.22,2.8-9.22h3.75L84.42,34.73H80.64l-2.8-8.3-2.78,8.3H71.29L66.62,20.85h3.75Z" transform="translate(-10.23 -10.31)"/><path d="M102.44,33.9a14.12,14.12,0,0,1-6.25,1.28c-3,0-6.11-1.56-6.11-4.94v-.17c0-2.72,2.45-4.25,6.75-4.36l2-.05v-.53c0-1-1.11-1.31-2.83-1.31a10.64,10.64,0,0,0-4.2.87L90.61,21.8a11.38,11.38,0,0,1,5.66-1.39c3.5,0,6.17,1.36,6.17,5.27Zm-3.61-5.44-2,0c-2,0-3.14.58-3.14,1.58v.17c0,1.08,1.17,1.52,2.58,1.52a9.14,9.14,0,0,0,2.56-.3Z" transform="translate(-10.23 -10.31)"/><path d="M105.94,21.69a12.39,12.39,0,0,1,5.63-1.28c4,0,6.75,2.44,6.75,7.22V28c0,4.94-2.89,7.22-6.75,7.22a5.54,5.54,0,0,1-2-.34v6.83h-3.61Zm8.74,5.94c0-3.11-1.19-3.81-3.25-3.81a4,4,0,0,0-1.88.37V31.4a3.47,3.47,0,0,0,1.74.36c2,0,3.39-.61,3.39-3.8Z" transform="translate(-10.23 -10.31)"/><path d="M121.32,21.69A12.39,12.39,0,0,1,127,20.41c4,0,6.75,2.44,6.75,7.22V28c0,4.94-2.89,7.22-6.75,7.22a5.54,5.54,0,0,1-2-.34v6.83h-3.61Zm8.74,5.94c0-3.11-1.19-3.81-3.25-3.81a4,4,0,0,0-1.88.37V31.4a3.49,3.49,0,0,0,1.75.36c2,0,3.38-.61,3.38-3.8Z" transform="translate(-10.23 -10.31)"/></g><g><path d="M51,38h3v.67H52.86v2.82h-.73V38.7H51Z" transform="translate(-10.23 -10.31)"/><path d="M57.33,40.43H55.65v0c0,.25.25.45.62.45a1.84,1.84,0,0,0,.86-.22l.21.61a2,2,0,0,1-1.07.27,1.2,1.2,0,0,1-1.33-1.36v-.07c0-1,.48-1.39,1.19-1.39s1.2.4,1.2,1.39Zm-1.68-.51h1v0a.45.45,0,0,0-.48-.48.45.45,0,0,0-.48.48Z" transform="translate(-10.23 -10.31)"/><path d="M58.42,40.14a1.21,1.21,0,0,1,1.31-1.39,1.84,1.84,0,0,1,1,.26l-.25.62a1.31,1.31,0,0,0-.72-.22c-.36,0-.61.17-.61.73v0c0,.55.25.73.61.73a1.39,1.39,0,0,0,.72-.22l.25.61a1.76,1.76,0,0,1-1,.27,1.21,1.21,0,0,1-1.31-1.39Z" transform="translate(-10.23 -10.31)"/><path d="M61.79,37.76h.7v1a4.07,4.07,0,0,1,.5,0c.68,0,1.19.44,1.19,1.39v1.38h-.69V40.09c0-.52-.22-.68-.56-.68a1.18,1.18,0,0,0-.44.06v2.05h-.7Z" transform="translate(-10.23 -10.31)"/><path d="M65.41,39a2.81,2.81,0,0,1,1.2-.24c.68,0,1.19.44,1.19,1.39v1.38h-.69V40.09c0-.52-.22-.68-.56-.68a1.18,1.18,0,0,0-.44.06v2.05h-.7Z" transform="translate(-10.23 -10.31)"/><path d="M68.94,40.14c0-1,.52-1.39,1.2-1.39s1.19.4,1.19,1.39v0c0,1-.52,1.39-1.19,1.39s-1.2-.41-1.2-1.39Zm1.69,0c0-.57-.18-.73-.49-.73s-.5.16-.5.73v0c0,.57.18.73.5.73s.49-.16.49-.73Z" transform="translate(-10.23 -10.31)"/><path d="M72.56,37.76h.7v2.79c0,.27.14.36.34.36A.66.66,0,0,0,74,40.8l.21.61a1.26,1.26,0,0,1-.67.16c-.53,0-.93-.27-.93-1Z" transform="translate(-10.23 -10.31)"/><path d="M75.05,40.14c0-1,.52-1.39,1.2-1.39s1.19.4,1.19,1.39v0c0,1-.52,1.39-1.19,1.39s-1.2-.41-1.2-1.39Zm1.69,0c0-.57-.18-.73-.49-.73s-.5.16-.5.73v0c0,.57.18.73.5.73s.49-.16.49-.73Z" transform="translate(-10.23 -10.31)"/><path d="M81,41.68a1.12,1.12,0,0,1-1.24,1.18,2.21,2.21,0,0,1-1.1-.26l.21-.61a1.83,1.83,0,0,0,.89.21.48.48,0,0,0,.54-.52v-.16a1,1,0,0,1-.44.08c-.72,0-1.25-.47-1.25-1.42v0a1.24,1.24,0,0,1,1.26-1.39A2.33,2.33,0,0,1,81,39Zm-1.69-1.5c0,.63.26.76.66.76a.57.57,0,0,0,.33-.08V39.48a.65.65,0,0,0-.33-.07c-.4,0-.66.13-.66.73Z" transform="translate(-10.23 -10.31)"/><path d="M82.66,37.71a.42.42,0,1,1-.41.42A.42.42,0,0,1,82.66,37.71Zm-.34,1.12H83v2.69h-.69Z" transform="translate(-10.23 -10.31)"/><path d="M86.65,40.43H85v0c0,.25.24.45.61.45a1.84,1.84,0,0,0,.86-.22l.21.61a2,2,0,0,1-1.07.27,1.2,1.2,0,0,1-1.33-1.36v-.07c0-1,.48-1.39,1.2-1.39s1.19.4,1.19,1.39ZM85,39.92h1v0a.48.48,0,1,0-1,0Z" transform="translate(-10.23 -10.31)"/><path d="M88,40.69a1.91,1.91,0,0,0,.89.22c.21,0,.49,0,.49-.18s-.25-.22-.5-.26c-.42-.07-1-.2-1-.86s.59-.86,1.15-.86A2.1,2.1,0,0,1,90,39l-.21.62a1.53,1.53,0,0,0-.83-.22c-.23,0-.44.05-.44.17s.28.17.43.2c.77.13,1.1.47,1.1,1,0,.71-.72.81-1.2.81a2.25,2.25,0,0,1-1.1-.27Z" transform="translate(-10.23 -10.31)"/><path d="M93.12,38h.72v2.82H95.4v.67H93.12Z" transform="translate(-10.23 -10.31)"/><path d="M96.44,38h.72v2.82h1.56v.67H96.44Z" transform="translate(-10.23 -10.31)"/><path d="M100.38,39.89c0,.77.36,1,.91,1a1.45,1.45,0,0,0,.88-.29l.27.62a2,2,0,0,1-1.15.34,1.5,1.5,0,0,1-1.63-1.71v-.23a1.5,1.5,0,0,1,1.63-1.72,2.06,2.06,0,0,1,1.15.34l-.27.62a1.74,1.74,0,0,0-.88-.29c-.55,0-.91.28-.91,1Z" transform="translate(-10.23 -10.31)"/></g></g></g></svg></a>
+  <nav aria-label="Main">
+    <button class="menu-button" type="button" popovertarget="menu-links" aria-controls="menu-links" aria-label="Menu"><svg viewBox="0 0 28 28" aria-hidden="true"><path class="bars" d="M3 7H25M3 14H25M3 21H25"/><path class="cross" d="M5 5 23 23M23 5 5 23"/></svg></button> <!-- phones only -->
+    <ul id="menu-links" popover>
+      <li><a href="Case_Studies.html">Case Studies</a></li>
+      <li><a href="https://blog.swapp.solutions">News</a></li>
+      <li><a href="FAQs.html">FAQs</a></li>
+      <li><a href="index.html#contact">Contact Us</a></li>
+    </ul>
+  </nav>
+  <a class="portal" href="https://swapptech-client-portal.hbportal.co/app/">Client Portal</a>
+</header>
+
+<main class="changelog">
+
+<!-- ========== TITLE ========== -->
+<section class="cl-title">
+  <img src="images/changelog/title.webp" alt="Changelog, folded from orange ribbon, with a Git branch in front of it" width="2215" height="272">
+  <div>
+    <h1>What changed in the code, in words anyone can follow</h1>
+    <div class="cl-intro">
+      <p>Code by OB is the changelog of Ola Bamisaiye, who founded Swapp Technologies. One page gathers what was built, broken and fixed across Ola’s projects, one plain line at a time.</p>
+      <div class="buttons"><a class="button" href="https://changelog.olab.dev">Visit site</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== THE SWITCH ==========
+     The page's one idea: the same four changes, said two ways. It works without a script.
+     .cl-code is the commit message exactly as it is on GitHub, typo included. .cl-plain is the line on the changelog. -->
+<section class="cl-switch">
+  <div class="cl-text">
+    <h2>The same work, said two ways</h2>
+    <p>Every saved change to code comes with a short note, written for whoever works on it next. The changelog says it again for everyone else. Try the switch.</p>
+  </div>
+  <fieldset>
+    <legend>Show</legend>
+    <label><input type="radio" name="say" id="say-code" checked><span>The note in the code</span></label>
+    <label><input type="radio" name="say" id="say-plain"><span>The line on the page</span></label>
+  </fieldset>
+  <ol>
+    <li>
+      <p class="cl-meta"><time datetime="2026-12-25">Dec 25, 2026</time> <b>StaticGhost</b> <a href="https://github.com/Swapp-Technologies-LLC/staticGhost/commit/104e83f3c9bf663dc24a5bd9c2422b7c5a11664e" aria-label="Commit 104e83f on GitHub">104e83f</a></p>
+      <p class="cl-code">Support Ghost 6 and blogs with over 100 posts</p>
+      <p class="cl-plain"><img src="images/changelog/bug-patch-squashed.svg" alt="Bug patch:" width="1485" height="318"> blogs with more than 100 posts now export in full.</p>
+    </li>
+    <li>
+      <p class="cl-meta"><time datetime="2026-12-23">Dec 23, 2026</time> <b>Changelog Action</b> <a href="https://github.com/hola-there/swapp-tech-blog/commit/1ae5eeed36267540629b43a94e6ffe4d4effed1a" aria-label="Commit 1ae5eee on GitHub">1ae5eee</a></p>
+      <p class="cl-code">Update the changelog post for GitHub&#39;s trimmed events feed</p>
+      <p class="cl-plain"><img src="images/changelog/bug-patch-x-eyes.svg" alt="Bug patch:" width="1485" height="318"> the recipe works again after GitHub trimmed its activity feed.</p>
+    </li>
+    <li>
+      <p class="cl-meta"><time datetime="2026-11-22">Nov 22, 2026</time> <b>AI safety notebook</b> <a href="https://github.com/hola-there/ai-safety-notebook/commit/a4a9691af1cf8b242e3f98f802e1949af8e24dfc" aria-label="Commit a4a9691 on GitHub">a4a9691</a></p>
+      <p class="cl-code">Experiment 1: local monitor eval on SLEIGHT-Bench (v3, blind frozen prompt)</p>
+      <p class="cl-plain"><img src="images/changelog/added.webp" alt="Added:" width="1000" height="285"> experiment 1, can a small local model spot another AI misbehaving?</p>
+    </li>
+    <li>
+      <p class="cl-meta"><time datetime="2021-10-16">Oct 16, 2021</time> <b>Rock, Paper, Scissors 2.0</b> <a href="https://github.com/hola-there/old_html_only_rps/commit/60467781d29c7a7698f5ef89c4b0ebf8f9ce9135" aria-label="Commit 6046778 on GitHub">6046778</a></p>
+      <p class="cl-code">More eidts to get it displayed with github pages</p>
+      <p class="cl-plain"><img src="images/changelog/bug-patch-x-eyes.svg" alt="Bug patch:" width="1485" height="318"> moved the pages around until GitHub Pages would show them.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- ========== THE PAGE ========== -->
+<section class="cl-page">
+  <div class="cl-text">
+    <h2>Every project in one list</h2>
+    <p>Pick a project, or search them all. This search is for “blog”. The oldest lines go back to 2018, and anyone who’d rather not keep checking can follow by RSS.</p>
+  </div>
+  <picture><source media="(max-width: 640px)" srcset="images/changelog/page-phone.webp" width="780" height="1688"><img src="images/changelog/page.webp" alt="The changelog searched for the word blog. Projects are listed down one side. Beside them, a ribbon runs past dated lines about StaticGhost, each with a link to its commit." width="1800" height="1209" loading="lazy"></picture>
+</section>
+
+<!-- ========== THE LABELS ========== -->
+<section class="cl-labels">
+  <h2>Even the labels are folded</h2>
+  <ul>
+    <li><img src="images/changelog/added.webp" alt="Added" width="1000" height="285" loading="lazy"><p>Something new.</p></li>
+    <li><img src="images/changelog/bug-patch-x-eyes.svg" alt="Bug patch, with a bug that has X’s for eyes" width="1485" height="318" loading="lazy"><img src="images/changelog/bug-patch-squashed.svg" alt="Bug patch, with a squashed bug" width="1485" height="318" loading="lazy"><p>Something that was broken and now works. Ola liked both dead bugs, so each fix gets one of the two, and keeps it.</p></li>
+    <li><img src="images/changelog/noted.svg" alt="Noted, with a pencil" width="970" height="318" loading="lazy"><p>Worth writing down, like a first commit or a new license.</p></li>
+  </ul>
+</section>
+
+<!-- ========== THE PROOF ========== -->
+<section class="cl-proof">
+  <h2>Public code comes with its proof</h2>
+  <div>
+    <p>When the code is public, the line links to the exact change behind it. A check confirms that each linked change is real, public and dated correctly.</p>
+    <p>Some work is on private code. Those lines carry no link, and some say only “A private project”. Ola approves each line about a private project before it appears.</p>
+  </div>
+</section>
+
+<!-- ========== EVERY HOUR ========== -->
+<section class="cl-hourly">
+  <img src="images/changelog/history.svg" alt="" width="108" height="108" loading="lazy">
+  <div class="cl-text">
+    <h2>One part keeps itself up to date</h2>
+    <p>Once an hour, a small job asks GitHub for the newest public commits and saves the answer. Visitors read the saved copy, so a busy day doesn’t run into GitHub’s limit on requests.</p>
+    <p>The plain lines don’t update by themselves; someone still has to write each one. Ola explained the hourly idea in an August 2026 article, for anyone who wants to build their own.</p>
+    <a class="button" href="https://blog.swapp.solutions/building-an-automated-rate-limit-free-github-changelog-for-static-sites-using-github-actions.html">Read the article</a>
+  </div>
+</section>
+
+<!-- ========== WHERE IT STANDS ========== -->
+<section class="cl-state">
+  <div>
+    <h2>Working now</h2>
+    <ul>
+      <li>Search, and a filter for each project</li>
+      <li>The newest public commits, checked every hour</li>
+      <li>An RSS feed</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Still to come</h2>
+    <ul>
+      <li><img src="images/changelog/bugs.svg" alt="Bugs, with a bug under a magnifying glass" width="852" height="318" loading="lazy">A label for bugs that are found but not fixed yet. It’s drawn, and no line has needed it so far.</li>
+      <li>A link from the home page of Ola’s own site</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== BUILT WITH ==========
+     One <li> per tool: a logo from images/tools, then the name.
+     Show a logo only where the company allows it, and write the other tools as text. -->
+<section class="built-with" id="built-with">
+  <h2>Built with</h2>
+  <ul>
+    <li><a href="https://astro.build/"><img class="wide" src="images/tools/astro.svg" alt="Astro" loading="lazy"></a></li>
+    <li><img src="images/tools/html5.svg" alt="" width="64" height="64">HTML5</li>
+    <li><img src="images/tools/css.svg" alt="" width="64" height="64">CSS</li>
+    <li><img src="images/tools/javascript.svg" alt="" width="64" height="64">JavaScript</li>
+  </ul>
+  <p>Also Cloudflare Workers, the GitHub API, Google Fonts (Comfortaa and Space Mono) and Adobe Illustrator.</p>
+  <p class="credit">HTML5 Logo by W3C. The Astro logo belongs to the Astro project. This site isn’t affiliated with or endorsed by the makers of these tools.</p>
+</section>
+
+<!-- ========== NEXT CASE STUDY ========== -->
+<nav class="next next-agape" aria-label="More case studies">
+  <a class="next-one" href="agape_youth_center.html"><span>Next case study</span><b>Agape Youth Center</b><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M1 1 19 12 1 23Z"/></svg></a>
+  <a class="next-all" href="Case_Studies.html">All case studies</a>
+</nav>
+
+</main>
+
+<!-- ========== CONTACT ========== -->
+<section class="contact" id="contact">
+  <div>
+    <h2>Work on a solution with Swapp</h2>
+    <p class="ways"><a href="mailto:hello@swapp.solutions">hello@swapp.solutions</a><a href="tel:+14433129832">(443) 312-9832</a></p>
+  </div>
+  <div class="ola">
+    <img src="images/ola.png" alt="Illustration of Ola Bamisaiye" width="198" height="283">
+    <p><b>You’ll work with Ola Bamisaiye,</b> who founded Swapp Technologies and is an AACC Ratcliffe Entrepreneurship Scholar, programmer and problem-solver. <a href="https://www.linkedin.com/in/ola-bamisaiye/">Ola on LinkedIn</a></p>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <nav aria-label="Social and legal">
+    <a href="https://www.instagram.com/swapp_tech_llc/">Instagram</a>
+    <a href="https://www.linkedin.com/company/swapp-technologies-llc/">LinkedIn</a>
+    <a href="https://www.facebook.com/swappTech/">Facebook</a>
+    <a href="https://twitter.com/SwappTechLLC">X</a>
+    <a href="terms.html">Terms</a>
+    <a href="policy.html">Privacy</a>
+  </nav>
+  <p>© 2026 Swapp Technologies LLC. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

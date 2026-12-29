@@ -59,6 +59,9 @@ main .button { border: 2px solid transparent; }
 .t-whither { background: #1f5a4a; color: #fff; font-family: Atkinson; }
 .t-whither h2 { font-family: Bricolage; font-weight: 700; font-stretch: 100%; letter-spacing: -.03em; }
 .study-tile.t-whither .tile-picture img { width: auto; height: clamp(260px, 52cqw, 420px); margin: 0 auto clamp(24px, 6cqw, 56px); }
+.t-changelog { background: #14110e; color: #e8e2d8; font-family: Comfortaa; font-weight: 500; }
+.t-changelog h2 { font-family: Comfortaa; font-weight: 700; letter-spacing: -.03em; }
+.t-changelog .links a { color: #f15a24; }
 .t-lift { background: #10110f; color: #ecebe6; font-family: Barlow; }
 .t-lift h2 { font-family: Barlow; font-weight: 700; letter-spacing: -.025em; }
 .study-tile.t-lift .tile-picture img { width: auto; height: clamp(260px, 52cqw, 420px); margin: 0 auto clamp(24px, 6cqw, 56px); }
@@ -105,6 +108,7 @@ main .built-with h2 { font: 800 clamp(34px, 4.4vw, 64px)/1 Archivo; font-stretch
 .next-vsignal { --n-ground: #0b0f19; --n-ink: #e6eaf2; --n-font: "Plex Sans"; --n-weight: 700; }
 .next-usher { --n-ground: #0b6f9e; --n-ink: #fff; --n-font: Barlow; --n-weight: 600; }
 .next-whither { --n-ground: #1f5a4a; --n-ink: #fff; --n-font: Bricolage; --n-weight: 700; }
+.next-changelog { --n-ground: #14110e; --n-ink: #f15a24; --n-font: Comfortaa; --n-weight: 700; }
 .next-lift { --n-ground: #10110f; --n-ink: #ecebe6; --n-font: Barlow; --n-weight: 700; }
 .next-egalilo { --n-ground: #110c08; --n-ink: #ebe7e2; --n-font: "Instrument Sans"; --n-weight: 700; }
 .next-ribbon { --n-ground: #0c3441; --n-ink: #fff; --n-font: "Chakra Petch"; --n-weight: 600; }
