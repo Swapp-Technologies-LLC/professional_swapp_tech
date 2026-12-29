@@ -74,7 +74,7 @@
 /* Where it stands */
 .cl-state { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px clamp(28px, 5vw, 88px); border-top: 1px solid var(--rule); }
 .changelog .cl-state h2 { font-size: clamp(30px, 3.2vw, 48px); }
-.cl-state ul { margin-top: 24px; }
+.cl-state ul { margin-top: 0; }
 .cl-state li { padding-block: 16px; border-top: 1px solid var(--rule); }
 .cl-state img { width: 190px; margin-bottom: 10px; }
 
