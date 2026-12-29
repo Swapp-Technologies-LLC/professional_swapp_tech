@@ -1,0 +1,157 @@
+/* Whitherly's own look. Only its case study uses this file.
+   Colors and fonts come from the Whitherly design system: ink on paper, one lobby green, no gradients or shadows. */
+@font-face { font-family: Bricolage; src: url(../fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2"); font-weight: 700 800; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2"); font-weight: 600 700; font-display: swap; }
+
+.whitherly {
+  --paper: #f4f3ef; --ink: #111; --lobby: #1f5a4a; --mint: #5fb39a; --soft: #50534f; --rule: #c9c6bb;
+  --head: Bricolage, Arial, sans-serif; --weight: 700; --wide: 100%; --tight: -.03em; --body: Atkinson, Arial, sans-serif;
+  color: var(--ink); background: var(--paper); font-family: var(--body); font-size: 21px;
+  overflow-wrap: anywhere; /* with very large text, a long word breaks instead of running off the screen */
+}
+.whitherly > section { padding-block: var(--band-space); }
+.whitherly h2 { font-size: clamp(36px, 4.8vw, 76px); line-height: 1; }
+.wh-text { display: grid; gap: 20px; align-content: center; }
+.wh-text p { max-width: 32em; }
+.whitherly .wh-note { font-size: 18px; color: var(--soft); }
+.wh-mark { fill: none; stroke: currentColor; stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
+.wh-mark .tip { fill: currentColor; stroke-width: 4; }
+.wh-mark .here { fill: var(--lobby); stroke: none; }
+
+/* Title: the mark is a walk, from "you are here" to where you're going */
+.whitherly > .wh-title { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px clamp(28px, 4vw, 72px); align-items: center; padding-block: clamp(28px, 3vw, 48px); }
+.wh-words { display: grid; gap: 24px; }
+.wh-name { font: 700 34px/1 var(--head); letter-spacing: -.02em; }
+.wh-title h1 { font-size: clamp(44px, 6.3vw, 104px); line-height: .96; }
+.wh-words p { max-width: 30em; }
+.wh-title .wh-status { font-weight: 700; color: var(--lobby); }
+.wh-walk { width: 100%; max-height: 720px; }
+.wh-walk text { font: 700 9px var(--body); fill: var(--lobby); stroke: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .wh-walk .way { stroke-dasharray: 1; animation: walk 1.6s .3s ease-in-out backwards; }
+  .wh-walk .tip { animation: arrive .2s 1.8s backwards; }
+  @keyframes walk { from { stroke-dashoffset: 1; } }
+  @keyframes arrive { from { opacity: 0; } }
+}
+
+/* Why a marker */
+.wh-why { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px clamp(28px, 5vw, 88px); align-items: end; background: var(--lobby); color: #fff; }
+.wh-why h2 { font-size: clamp(42px, 6vw, 98px); }
+.wh-why li { padding-block: 14px; border-top: 2px solid; font-weight: 700; }
+.wh-why div ul { margin-top: 24px; }
+
+/* A report */
+.wh-report { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px clamp(28px, 5vw, 88px); align-items: center; }
+.wh-slip { background: #fff; border: 3px solid; border-radius: 20px; }
+.wh-slip > * { padding: clamp(20px, 2.4vw, 36px); }
+.wh-spot { display: flex; align-items: center; gap: 20px; border-bottom: 3px solid; font: 700 clamp(24px, 2.6vw, 38px)/1.08 var(--head); letter-spacing: -.02em; }
+.wh-spot svg { flex: none; width: clamp(64px, 7vw, 104px); }
+.wh-slip dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px 28px; }
+.wh-slip dt { color: var(--soft); }
+.wh-slip dd { font-weight: 700; }
+.wh-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding-top: 0 !important; font-size: 18px; }
+.wh-steps li { position: relative; padding-top: 32px; }
+.wh-steps li::before { content: ""; position: absolute; top: 9px; left: 0; right: 0; border-top: 3px solid; }
+.wh-steps li:last-child::before { display: none; }
+.wh-steps li::after { content: ""; position: absolute; top: 0; left: 0; width: 21px; height: 21px; border: 3px solid; border-radius: 50%; background: #fff; }
+.wh-steps li:first-child { font-weight: 700; }
+.wh-steps li:first-child::after { background: var(--ink); }
+
+/* Directions: pick a place, and the map and steps change. The three routes are Whitherly's own answers. */
+.wh-go { background: var(--ink); color: var(--paper); }
+.wh-go .wh-note { color: #b9bdb9; }
+.wh-go .wh-text { grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 20px clamp(28px, 5vw, 88px); align-items: start; }
+.wh-pick { display: flex; flex-wrap: wrap; gap: 12px; margin: clamp(32px, 4vw, 56px) 0 28px; padding: 0; border: 0; }
+.wh-pick legend { float: left; margin-right: 12px; padding: 12px 0; font-weight: 700; }
+.wh-pick label { position: relative; padding: 12px 22px; border: 2px solid; border-radius: 14px; font-weight: 700; line-height: 1.3; cursor: pointer; }
+.wh-pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.wh-pick label:hover { background: #2b2d2b; }
+.wh-pick label:has(:checked) { background: var(--paper); border-color: var(--paper); color: var(--ink); }
+.wh-pick label:has(:focus-visible) { outline: 3px solid var(--mint); outline-offset: 4px; }
+.wh-maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px clamp(20px, 3vw, 48px); }
+.wh-maps figcaption { font: 700 24px var(--head); }
+.wh-maps svg { display: block; width: 100%; }
+.wh-maps .hall { fill: none; stroke: #4a4d4a; stroke-width: 34; stroke-linejoin: round; }
+.wh-maps .room { fill: #4a4d4a; }
+.wh-maps .way { fill: none; stroke: var(--paper); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#wh-tip); }
+.wh-maps text { font: 700 19px var(--body); fill: var(--paper); }
+.wh-maps .here { fill: var(--mint); }
+.wh-maps .say { fill: var(--mint); }
+[class*="to-"] { display: none; }
+.wh-go:has(#pick-stairs:checked) .to-stairs, .wh-go:has(#pick-flat:checked) .to-flat, .wh-go:has(#pick-gym:checked) .to-gym { display: block; }
+.wh-turns { margin-top: 20px; font-size: clamp(20px, 1.7vw, 25px); min-height: 13em; }
+.wh-go > .wh-note { margin-top: 24px; }
+.wh-turns li { padding-block: 12px; border-top: 1px solid #5d615d; }
+
+/* Privacy */
+.wh-door { background: var(--lobby); color: #fff; }
+.wh-door blockquote { margin: 0; max-width: 17em; font: 700 clamp(38px, 5.6vw, 92px)/1.02 var(--head); letter-spacing: -.03em; text-wrap: balance; }
+.wh-door .by { margin: 24px 0 clamp(36px, 5vw, 72px); }
+.wh-door > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px clamp(28px, 5vw, 88px); }
+
+/* Counting first: the two bars are drawn to scale, 28 days and 30 days */
+.wh-count h2 { max-width: 13em; }
+.wh-count ol { display: grid; grid-template-columns: 28fr 30fr; gap: 8px; margin-top: clamp(32px, 4vw, 60px); }
+.wh-count b { display: flex; align-items: center; height: clamp(88px, 10vw, 150px); margin-bottom: 18px; padding-inline: clamp(14px, 2vw, 32px); border: 3px solid var(--ink); font: 700 clamp(24px, 4.4vw, 68px)/1 var(--head); letter-spacing: -.03em; }
+.wh-count li:last-child b { background: var(--ink); color: var(--paper); }
+.wh-count li p { max-width: 24em; padding-right: 16px; }
+
+/* The sign sheet */
+.wh-signs { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px clamp(28px, 5vw, 88px); align-items: center; background: #dcd8cc; padding-bottom: 0 !important; }
+.wh-signs .wh-text { padding-bottom: var(--band-space); }
+.wh-signs img { width: 100%; max-width: 720px; align-self: end; margin-inline: auto; }
+
+/* The mark */
+.wh-logo { overflow-x: clip; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 40px clamp(28px, 5vw, 88px); align-items: center; }
+/* The magnifying glass: --p is how far along the row it is, --d its size, --z how much bigger it shows things */
+.wh-glass { --d: clamp(150px, 17vw, 250px); --z: 7; position: relative; container-type: inline-size; height: calc(var(--d) * 1.5); }
+.wh-row { display: flex; align-items: center; justify-content: space-between; width: 100cqw; height: 100%; padding-inline: 5cqw calc(20cqw - 6px); }
+.wh-row svg { flex: none; }
+.wh-lens { position: absolute; top: 50%; left: calc(var(--p) * 100cqw); width: var(--d); height: var(--d); translate: -50% -50%; }
+.wh-lens::before { content: ""; position: absolute; top: 82%; right: 78%; width: calc(var(--d) * .1); height: calc(var(--d) * .5); border-radius: 12px; background: var(--ink); transform-origin: 50% 0; rotate: 45deg; }
+.wh-lens::after { content: ""; position: absolute; inset: 0; border: calc(var(--d) * .05) solid var(--ink); border-radius: 50%; }
+.wh-lens .wh-row { position: absolute; top: -4px; left: -4px; height: calc(var(--d) * 1.5); transform-origin: 0 0; transform: translate(calc(var(--d) / 2 - var(--z) * var(--p) * 100cqw), calc(var(--d) / 2 - var(--z) * var(--d) * .75)) scale(var(--z)); }
+.wh-window { position: absolute; inset: 4px; border-radius: 50%; overflow: hidden; background: #fff; }
+.wh-glass input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: grab; touch-action: pan-y; }
+.wh-glass:has(:focus-visible) .wh-lens::after { outline: 3px solid var(--lobby); outline-offset: 4px; }
+
+/* The other seven logos: a wall of tiles, edge to edge */
+.whitherly > .wh-others { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 0; }
+.wh-others h2 { align-self: center; padding: clamp(28px, 4vw, 72px) max(20px, 4vw); font-size: clamp(36px, 4.2vw, 72px); }
+.wh-others article { display: grid; gap: 28px; align-content: start; padding: clamp(24px, 2.8vw, 48px); font-size: 19px; line-height: 1.45; }
+.wh-others svg { overflow: visible; width: 100%; max-width: 210px; }
+.wh-others h3 { margin-bottom: 12px; font: 700 clamp(26px, 2.1vw, 34px)/1.1 var(--head); letter-spacing: -.02em; }
+.wh-others p + p { margin-top: 12px; }
+
+/* Where it stands */
+.wh-state { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px clamp(28px, 5vw, 88px); background: var(--ink); color: var(--paper); }
+.wh-state h2 { font-size: clamp(32px, 3.4vw, 52px); }
+.wh-state ul { margin-top: 24px; }
+.wh-state li { padding-block: 14px; border-top: 1px solid #5d615d; }
+.wh-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 16px 36px; font-weight: 700; }
+
+/* Tool logos that already spell out the name. Never recolor or stretch them. */
+.built-with .wide { width: auto; height: 58px; }
+
+@media (max-width: 1100px) {
+  .whitherly > .wh-others { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 1000px) {
+  .wh-why, .wh-report, .wh-signs, .wh-logo, .wh-go .wh-text { grid-template-columns: minmax(0, 1fr); }
+  .wh-signs .wh-text { padding-bottom: 0; }
+}
+@media (max-width: 760px) {
+  .whitherly > .wh-others { grid-template-columns: minmax(0, 1fr); }
+  .wh-others article { grid-template-columns: 96px minmax(0, 1fr); gap: 22px; padding: 28px 20px; font-size: 18px; }
+  .whitherly { font-size: 19px; }
+  .whitherly > .wh-title { grid-template-columns: minmax(0, 1fr); }
+  .wh-walk { order: -1; max-height: 330px; }
+  .wh-maps, .wh-door > div, .wh-state { grid-template-columns: minmax(0, 1fr); }
+  .wh-maps text { font-size: 23px; }
+  .wh-pick label { flex: 1 1 100%; }
+  .wh-pick legend { padding-bottom: 0; }
+  .wh-steps { font-size: 16px; }
+  .wh-slip dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .wh-slip dd { margin-bottom: 12px; }
+}

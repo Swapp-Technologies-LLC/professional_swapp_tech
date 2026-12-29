@@ -23,8 +23,8 @@ main .button { border: 2px solid transparent; }
 .study-tile.wide { grid-column: 1 / -1; }
 .study-tile[hidden] { display: none; }
 .tile { display: grid; grid-template-rows: auto 1fr; gap: 32px; padding: clamp(24px, 6cqw, 56px); padding-bottom: 0; }
-.tile-words { display: grid; justify-items: start; align-content: start; gap: 14px; }
-.tile h2 { margin: 0; font-size: clamp(34px, 7cqw, 60px); }
+.tile-words { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; align-content: start; gap: 14px; }
+.tile h2 { margin: 0; max-width: 100%; font-size: clamp(34px, 7cqw, 60px); }
 .tile p { max-width: 34em; }
 .tile .kind { font-size: 17px; }
 .tile .links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 4px; }
@@ -56,6 +56,9 @@ main .button { border: 2px solid transparent; }
 .t-vsignal h2 { font-family: "Plex Sans"; font-weight: 700; letter-spacing: -.03em; }
 .t-usher { background: #0b6f9e; color: #fff; font-family: Barlow; }
 .t-usher h2 { font-family: Barlow; font-weight: 600; letter-spacing: -.015em; }
+.t-whither { background: #1f5a4a; color: #fff; font-family: Atkinson; }
+.t-whither h2 { font-family: Bricolage; font-weight: 700; font-stretch: 100%; letter-spacing: -.03em; }
+.study-tile.t-whither .tile-picture img { width: auto; height: clamp(260px, 52cqw, 420px); margin: 0 auto clamp(24px, 6cqw, 56px); }
 .t-lift { background: #10110f; color: #ecebe6; font-family: Barlow; }
 .t-lift h2 { font-family: Barlow; font-weight: 700; letter-spacing: -.025em; }
 .study-tile.t-lift .tile-picture img { width: auto; height: clamp(260px, 52cqw, 420px); margin: 0 auto clamp(24px, 6cqw, 56px); }
@@ -101,11 +104,15 @@ main .built-with h2 { font: 800 clamp(34px, 4.4vw, 64px)/1 Archivo; font-stretch
 .next-agape { --n-ground: #2d4198; --n-ink: #fff; --n-font: Poppins; }
 .next-vsignal { --n-ground: #0b0f19; --n-ink: #e6eaf2; --n-font: "Plex Sans"; --n-weight: 700; }
 .next-usher { --n-ground: #0b6f9e; --n-ink: #fff; --n-font: Barlow; --n-weight: 600; }
+.next-whither { --n-ground: #1f5a4a; --n-ink: #fff; --n-font: Bricolage; --n-weight: 700; }
 .next-lift { --n-ground: #10110f; --n-ink: #ecebe6; --n-font: Barlow; --n-weight: 700; }
 .next-egalilo { --n-ground: #110c08; --n-ink: #ebe7e2; --n-font: "Instrument Sans"; --n-weight: 700; }
 .next-ribbon { --n-ground: #0c3441; --n-ink: #fff; --n-font: "Chakra Petch"; --n-weight: 600; }
 .next-mundry { --n-ground: #005363; --n-ink: #fff; --n-font: Bricolage; }
 @font-face { font-family: Bricolage; src: url(../fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: Bricolage; src: url(../fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Instrument Sans"; src: url(../fonts/instrument-sans-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Instrument Sans"; src: url(../fonts/instrument-sans-latin-600-normal.woff2) format("woff2"); font-weight: 600 700; font-display: swap; }
 /* The narrower cut, for Egalilo's name */
