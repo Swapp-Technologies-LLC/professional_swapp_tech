@@ -1,0 +1,69 @@
+/* THE LINKS PAGE (www.swapp.solutions/links). Colors and fonts come from 1-looks.css, the same file as the rest of the site. */
+*, ::before, ::after { box-sizing: border-box; min-width: 0; margin: 0; }
+body { position: relative; min-height: 100vh; background: var(--ground); color: var(--ink); font: 1.0625rem/1.45 var(--body); overflow-wrap: break-word; }
+main { position: relative; width: min(100% - 40px, 640px); margin: 0 auto; padding: 22px 0 290px; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+a:hover { text-decoration-thickness: 4px; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--head); font-weight: var(--weight); font-stretch: var(--wide); letter-spacing: var(--tight); line-height: 1.05; text-wrap: balance; }
+ul, ol { list-style: none; padding: 0; }
+.for-readers { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Signature touch: the triangle and circuit lines from the logo. Under the links on phones and tablets,
+   beside them on computers. It never sits behind words or links. */
+.triangle { position: absolute; inset: auto 0 0 auto; width: 234px; height: 260px; }
+.triangle svg { display: block; width: 100%; height: 100%; }
+/* On computers the drawing keeps its shape, centered up and down */
+
+/* Logo and one line */
+.logo { display: inline-block; padding-block: 6px; }
+.logo svg { display: block; width: 168px; height: auto; }
+h1 { max-width: 13em; margin-top: 14px; font-size: clamp(1.5rem, 5.6vw, 2.25rem); }
+
+/* Main links */
+.main-links { display: grid; gap: 8px; margin-top: 20px; }
+.main-links a { display: grid; grid-template-columns: minmax(0, 1fr) 14px; gap: 2px 14px; align-items: center; padding: 11px 16px; background: #fff; text-decoration: none; }
+.main-links b { font-weight: 750; font-size: 1.1875rem; line-height: 1.2; }
+.main-links span { grid-column: 1; font-size: .9375rem; line-height: 1.3; color: var(--quiet); text-wrap: balance; }
+.main-links svg { grid-area: 1 / 2 / span 2; width: 14px; fill: currentColor; transition: translate .15s; }
+.main-links li:first-child a { background: var(--deep); color: var(--deep-ink); }
+.main-links li:first-child span { color: inherit; }
+.main-links li:first-child svg { fill: var(--pop); }
+.main-links a:hover b { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.main-links a:hover svg { translate: 4px; }
+
+/* Posts: the whole section stays hidden until there is at least one row */
+.posts { margin-top: 28px; }
+.posts:not(:has(.post)) { display: none; }
+h2 { margin-bottom: 12px; font-size: 1.5rem; }
+.posts ol { display: grid; gap: 10px; }
+.post { position: relative; display: grid; grid-template-columns: 36% minmax(0, 1fr); align-items: start; background: #fff; }
+.post img { display: block; width: 100%; height: auto; aspect-ratio: var(--picture, 4 / 5); object-fit: cover; }
+.post div { display: grid; justify-items: start; gap: 5px; padding: 14px 16px; }
+.post time, .post p { font-size: .9375rem; line-height: 1.35; color: var(--quiet); }
+.post h3 { font-size: 1.1875rem; line-height: 1.12; }
+.post h3 a { text-decoration: none; }
+.post h3 a::after { content: ""; position: absolute; inset: 0; }       /* the whole row opens the main link */
+.post h3 a:focus-visible { outline: none; }
+.post:has(h3 a:focus-visible) { outline: 3px solid var(--ink); outline-offset: 3px; }
+.post:hover h3 a { text-decoration: underline; text-decoration-thickness: 3px; }
+.go { font-size: .9375rem; font-weight: 600; color: var(--link); text-decoration: underline; overflow-wrap: anywhere; }
+a.go { position: relative; z-index: 1; padding-block: 12px; }           /* a second link stays tappable */
+
+/* End */
+footer { margin-top: 28px; }
+footer a { display: inline-block; max-width: 100%; overflow-wrap: anywhere; padding: 11px 18px 11px 0; font-weight: 600; }
+footer p { margin-top: 6px; font-size: .9375rem; }
+
+@media (min-width: 700px) {
+  main { padding-top: 40px; }
+  .post { grid-template-columns: 200px minmax(0, 1fr); }
+  .post div { padding: 22px; }
+  .post h3 { font-size: 1.5rem; }
+}
+@media (min-width: 1040px) {
+  main { padding-bottom: 48px; }
+  .triangle { position: fixed; top: 0; width: min(50vw - 352px, 90vh); height: 100%; }
+  .triangle svg { position: absolute; top: 50%; height: auto; translate: 0 -50%; }
+}
+@media (prefers-reduced-motion: reduce) { .main-links svg { transition: none; } }
