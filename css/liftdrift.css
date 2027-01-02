@@ -24,6 +24,9 @@
 .ld-words div { display: grid; gap: 18px; }
 .ld-words p { max-width: 30em; font-size: 23px; }
 .ld-title .ld-status { font-size: 21px; font-weight: 600; color: var(--flame); }
+.ld-words .buttons { display: flex; margin-top: 6px; }
+.liftdrift .button { background: var(--light); color: var(--metal); }
+.liftdrift .button:hover { background: var(--azure); color: var(--metal); }
 .ld-climb { fill: none; stroke: #fff; stroke-width: 44; }
 @media (prefers-reduced-motion: no-preference) {
   /* One flight, once, when the page opens */
